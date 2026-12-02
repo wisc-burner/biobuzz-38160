@@ -84,3 +84,7 @@ shotcam/
 drivelog/
 
 .claude/settings.local.json
+
+# Slide decks and Office lock files stay local.
+*.pptx
+~$*
