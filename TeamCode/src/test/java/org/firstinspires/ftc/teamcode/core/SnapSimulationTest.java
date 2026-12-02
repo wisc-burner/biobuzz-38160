@@ -70,11 +70,41 @@ public class SnapSimulationTest {
     }
 
     private static void assertClearOfFrame(Pose2d pose) {
-        // Half the robot's width: anything closer means the side of the robot hit a frame leg.
-        double margin = Constants.ROBOT_WIDTH_IN / 2;
-        boolean besideLeg = Math.abs(pose.x) < 19.5 + margin;
-        boolean atLeg = Math.abs(Math.abs(pose.y) - 24.73) < margin;
-        assertTrue("hit Hive frame at " + pose, !(besideLeg && atLeg));
+        assertTrue("hit Hive frame at " + pose, !overlapsFrame(pose));
+    }
+
+    /** Every drive may start by turning on the spot, so a start must leave room to swing the corners. */
+    private static boolean canTurnInPlace(Pose2d pose) {
+        double sweep = Math.hypot(Constants.ROBOT_LENGTH_IN, Constants.ROBOT_WIDTH_IN) / 2 + 0.5;
+        for (double legY : new double[] {-24.73, 24.73}) {
+            double nearestX = Math.max(-19.5, Math.min(19.5, pose.x));
+            if (Math.hypot(pose.x - nearestX, pose.y - legY) < sweep) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /**
+     * Does any point of a frame leg fall inside the robot's outline (plus half an inch)? A box
+     * around the robot's center was stricter than the robot near the legs' ends.
+     */
+    static boolean overlapsFrame(Pose2d pose) {
+        double cos = Math.cos(pose.heading);
+        double sin = Math.sin(pose.heading);
+        for (double legY : new double[] {-24.73, 24.73}) {
+            for (double x = -19.5; x <= 19.5; x += 0.25) {
+                double dx = x - pose.x;
+                double dy = legY - pose.y;
+                double along = dx * cos + dy * sin;
+                double side = -dx * sin + dy * cos;
+                if (Math.abs(along) < Constants.ROBOT_LENGTH_IN / 2 + 0.5
+                        && Math.abs(side) < Constants.ROBOT_WIDTH_IN / 2 + 0.5) {
+                    return true;
+                }
+            }
+        }
+        return false;
     }
 
     private static List<Pose2d> startGrid() {
@@ -85,7 +115,10 @@ public class SnapSimulationTest {
                 boolean nearLeg = Math.abs(x) < 26 && Math.abs(Math.abs(y) - 24.73) < 11;
                 if (!nearLeg) {
                     for (double degrees = 0; degrees < 360; degrees += 90) {
-                        starts.add(new Pose2d(point.x, point.y, Math.toRadians(degrees)));
+                        Pose2d start = new Pose2d(point.x, point.y, Math.toRadians(degrees));
+                        if (canTurnInPlace(start)) {
+                            starts.add(start);
+                        }
                     }
                 }
             }
@@ -124,10 +157,18 @@ public class SnapSimulationTest {
 
     @Test
     public void robotAlreadyInRangeJustTurns() {
-        Pose2d robot = new Pose2d(16.45 + Constants.SHOT_DISTANCE_IN - 2, -12.75 + 5, 1.0);
+        Pose2d robot = new Pose2d(16.45 + Constants.SHOT_DISTANCE_IN + 1, -12.75 + 5, 1.0);
         Pose2d goal = SnapGoals.bestShot(robot, Cell.RED_AUDIENCE, false);
         assertEquals(robot.x, goal.x, 1e-9);
         assertEquals(robot.y, goal.y, 1e-9);
+    }
+
+    @Test
+    public void tooCloseBacksUpRatherThanShooting() {
+        // Nothing scores from 40 in or closer, so 39 in straight on must not count as in range.
+        Pose2d robot = new Pose2d(16.45 + 39, -12.75, 0);
+        Pose2d goal = SnapGoals.bestShot(robot, Cell.RED_AUDIENCE, false);
+        assertEquals(Constants.SHOT_DISTANCE_IN, SnapGoals.shotDistance(goal, Cell.RED_AUDIENCE), 1e-9);
     }
 
     @Test

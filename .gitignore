@@ -79,3 +79,8 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 # lint/reports/
+# Shot camera frames and videos pulled off the hub (tools/robot-wifi.sh).
+shotcam/
+drivelog/
+
+.claude/settings.local.json

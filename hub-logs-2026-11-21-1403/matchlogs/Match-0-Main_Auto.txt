@@ -1,0 +1,931 @@
+--------- beginning of main
+11-21 13:53:11.877  5597  5839 V Robocol : received command: CMD_SET_MATCH_NUMBER(10170) 0
+11-21 13:53:11.879  5597  5839 V Robocol : received command: CMD_INIT_OP_MODE(10171) Main Auto
+11-21 13:53:11.903  5597  5903 V RobotCore: thread: ...terminating 'OpModeThread'
+11-21 13:53:11.907  5597  5876 I RobotCore: Attempting to switch to OpMode Main Auto
+11-21 13:53:11.916  5597  5876 I RobotCore: ******************** START - OPMODE Main Auto ********************
+11-21 13:53:12.025  5597  5876 D HardwareMap: Clearing which device instances have been retrieved
+11-21 13:53:12.028  5597  5904 V RobotCore: thread: 'OpModeThread' starting...
+11-21 13:53:12.053  5597  5842 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(1760), attempt: 0
+11-21 13:53:12.068  5597  5904 I I2C     : Automatically initializing I2C device BHI260IMU (BHI260 IMU on USB (embedded); module 173; bus 0; addr7=0x28)
+11-21 13:53:12.070  5597  5904 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-21 13:53:12.073  5597  5904 V BHI260IMU: Found BHI260AP IMU
+11-21 13:53:12.096  5597  5904 D BHI260IMU: Firmware version: 20
+11-21 13:53:12.113  5597  5904 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-21 13:53:12.117  5597  5904 V BHI260IMU: Found BHI260AP IMU
+11-21 13:53:12.140  5597  5904 D BHI260IMU: Firmware version: 20
+11-21 13:53:12.174  5597  5904 I System.out: AprilTag plugin v2.1.0
+11-21 13:53:12.177  5597  5904 D AprilTagDetectorJNI: Creating 36h11 tag family
+11-21 13:53:12.177  5597  5904 D AprilTagDetectorJNI: Initializing april tag detector
+11-21 13:53:12.302  5597  5904 I System.out: OpenCvCameraBase ctor: EasyOpenCV version 1.7.3
+11-21 13:53:12.307  5597  5905 D CameraManager: doOpenCamera()...
+11-21 13:53:12.308  5597  5905 D CameraManager: requesting permission for camera: Webcam(0DB557EF)
+11-21 13:53:12.316  5597  5905 D WebcamNameImpl: requesting permission for /dev/bus/usb/003/004
+11-21 13:53:12.316  5597  5905 V WebcamNameImpl: asyncRequestUsbPermission()...
+11-21 13:53:12.319  5597  5905 D WebcamNameImpl: permission already available for /dev/bus/usb/003/004
+11-21 13:53:12.320  5597  5655 D WebcamNameImpl: permission for /dev/bus/usb/003/004=true
+11-21 13:53:12.320  5597  5655 D CameraManager: permission granted for camera: Webcam(0DB557EF)
+11-21 13:53:12.321  5597  5655 D CameraManager: asyncOpenCamera(Webcam(0DB557EF))...
+11-21 13:53:12.321  5597  5655 D CameraManager: asyncOpenWebcam(Webcam(0DB557EF))...
+11-21 13:53:12.322  5597  5655 V UsbResiliantWebcam: construct(0x01f29d93)
+11-21 13:53:12.322  5597  5905 V WebcamNameImpl: ...asyncRequestUsbPermission()
+11-21 13:53:12.322  5597  5905 D ContinuationSynchronizer: awaiting(camera open)...
+11-21 13:53:12.324  5597  5655 D UsbResiliantWebcam: openAssumingPermission()...
+11-21 13:53:12.327  5597  5655 D UvcContext: found webcam: usbPath=/dev/bus/usb/003/004 vid=0x46D pid=0x8E5 serial=0DB557EF product=HD Pro Webcam C920
+11-21 13:53:12.330  5597  5655 D Uvc     : [jni_context.cpp:120] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()...
+11-21 13:53:12.330  5597  5655 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: enter...
+11-21 13:53:12.331  5597  5655 D libusb  : [ 8.164599] [00001617] libusb: debug [op_create] op_create: szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4
+11-21 13:53:12.331  5597  5655 D libusb  : [ 8.164781] [00001617] libusb: debug [initialize_device] initialize_device(szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4)
+11-21 13:53:12.331  5597  5655 D libusb  : [ 8.165108] [00001617] libusb: debug [initialize_device] initialize_device(szUsbPath=(null) szSysfsDir=3-1)
+11-21 13:53:12.332  5597  5655 E libusb  : [ 8.165417] [00001617] libusb: error [initialize_device] unable to open serial number sysfs; error ignored
+11-21 13:53:12.332  5597  5655 D libusb  : [ 8.165683] [00001617] libusb: debug [initialize_device] initialize_device(szUsbPath=(null) szSysfsDir=usb3)
+11-21 13:53:12.333  5597  5842 V Robocol : sending CMD_STREAM_CHANGE(1815), attempt: 0
+11-21 13:53:12.333  5597  5655 D Uvc     : [device.cpp:613] uvc_create_uvc_device()...
+11-21 13:53:12.333  5597  5655 D Uvc     : [libuvc_internal.h:276] uvc_device::uvc_device()...
+11-21 13:53:12.333  5597  5655 D Uvc     : [libuvc_internal.h:305] acquired vid=1133 & pid=2277
+11-21 13:53:12.333  5597  5655 D Uvc     : [libuvc_internal.h:276] ...uvc_device::uvc_device()
+11-21 13:53:12.333  5597  5655 D Uvc     : [device.cpp:613] ...uvc_create_uvc_device() rc=0
+11-21 13:53:12.333  5597  5655 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: ...exit
+11-21 13:53:12.333  5597  5655 D Uvc     : [jni_context.cpp:120] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()
+11-21 13:53:12.334  5597  5655 V UvcDevice: construct(pointer=0x7788766d40|null)
+11-21 13:53:12.335  5597  5655 D Uvc     : [jni_device.cpp:108] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()...
+11-21 13:53:12.335  5597  5655 D Uvc     : [jni_device.cpp:108] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()
+11-21 13:53:12.336  5597  5655 V LibUsbDevice: construct(pointer=0x7782336cc0)
+11-21 13:53:12.336  5597  5655 D UvcContext: usb device is *not* UVC compatible, /dev/bus/usb/003/003
+11-21 13:53:12.341  5597  5655 D UvcDevice: open()...
+11-21 13:53:12.398  5597  5655 D Uvc     : [jni_device.cpp:50] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeSetUsbDeviceInfo()...
+11-21 13:53:12.398  5597  5655 D Uvc     : [jni_device.cpp:50] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeSetUsbDeviceInfo()
+11-21 13:53:12.399  5597  5655 D Uvc     : [jni_device.cpp:233] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle()...
+11-21 13:53:12.400  5597  5655 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle: enter...
+11-21 13:53:12.400  5597  5655 D Uvc     : [device.cpp:279] uvc_open()...
+11-21 13:53:12.400  5597  5655 D Uvc     : [libuvc_internal.h:286] uvc_device::open()...
+11-21 13:53:12.400  5597  5655 D libusb  : [ 8.233263] [00001617] libusb: debug [op_open] op_open: szUsbPath=/dev/bus/usb/003/004
+11-21 13:53:12.400  5597  5655 D Uvc     : [libuvc_internal.h:286] ...uvc_device::open() rc=0
+11-21 13:53:12.400  5597  5655 D Uvc     : [device.cpp:295] calling libusb_reset_device()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:303] ...libusb_reset_device() called
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:311] libusb_open() = 0
+11-21 13:53:13.681  5597  5655 D Uvc     : [libuvc_internal.h:658] uvc_device_handle::uvc_device_handle()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [libuvc_internal.h:658] ...uvc_device_handle::uvc_device_handle()
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:386] uvc_get_device_info()...
+11-21 13:53:13.681  5597  5655 D libusb  : [ 9.514389] [00001617] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:53:13.681  5597  5655 D libusb  : [ 9.514437] [00001617] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:986] uvc_scan_control()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1041] uvc_parse_vc_header()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1284] uvc_scan_streaming()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1340] uvc_parse_vs_input_header()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1340] ...uvc_parse_vs_input_header() rc=0
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1389] uvc_parse_vs_format_uncompressed()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1389] ...uvc_parse_vs_format_uncompressed() rc=0
+11-21 13:53:13.681  5597  5655 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1449] uvc_parse_vs_format_mjpeg()...
+11-21 13:53:13.681  5597  5655 D Uvc     : [device.cpp:1449] ...uvc_parse_vs_format_mjpeg() rc=0
+11-21 13:53:13.682  5597  5655 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1284] ...uvc_scan_streaming() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1041] ...uvc_parse_vc_header() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1083] uvc_parse_vc_input_terminal()...
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1083] ...uvc_parse_vc_input_terminal() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1156] uvc_parse_vc_processing_unit()...
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:1156] ...uvc_parse_vc_processing_unit() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:986] ...uvc_scan_control() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:386] ...uvc_get_device_info() rc=0
+11-21 13:53:13.682  5597  5655 D Uvc     : [device.cpp:326] claiming control interface 0
+11-21 13:53:13.682  5597  5655 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=0)...
+11-21 13:53:13.682  5597  5655 D UvcDevice: claimInterface(0)
+11-21 13:53:13.683  5597  5655 D UvcDevice: claimInterface(0) succeeded
+11-21 13:53:13.683  5597  5655 D Uvc     : [libuvc_internal.h:705] claimInterface(0) succeeded
+11-21 13:53:13.683  5597  5655 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:53:13.683  5597  5655 D Uvc     : [device.cpp:279] ...uvc_open() rc=0
+11-21 13:53:13.683  5597  5655 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle: ...exit
+11-21 13:53:13.683  5597  5655 D Uvc     : [jni_device.cpp:233] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle()
+11-21 13:53:13.684  5597  5655 V UvcDeviceHandle: construct(pointer=0x778233a1c0)
+11-21 13:53:13.685  5597  5655 V CameraImpl: construct(0x040c84ce)
+11-21 13:53:13.686  5597  5655 D UsbResiliantWebcam.InterveningStateCallback: onOpened() camera=CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))...
+11-21 13:53:13.687  5597  5655 D UsbResiliantWebcam: changeDelegatedCamera(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:53:13.689  5597  5655 D UvcApiFocusControl: isModeSupported(Auto)...
+11-21 13:53:13.691  5597  5655 D UvcApiFocusControl: ...isModeSupported(Auto): false
+11-21 13:53:13.691  5597  5655 D UvcApiFocusControl: isModeSupported(ContinuousAuto)...
+11-21 13:53:13.694  5597  5655 D UvcApiFocusControl: ...isModeSupported(ContinuousAuto): true
+11-21 13:53:13.694  5597  5655 D UvcApiFocusControl: isModeSupported(Macro)...
+11-21 13:53:13.695  5597  5655 D UvcApiFocusControl: ...isModeSupported(Macro): false
+11-21 13:53:13.695  5597  5655 D UvcApiFocusControl: isModeSupported(Infinity)...
+11-21 13:53:13.695  5597  5655 D UvcApiFocusControl: ...isModeSupported(Infinity): false
+11-21 13:53:13.695  5597  5655 D UvcApiFocusControl: isModeSupported(Fixed)...
+11-21 13:53:13.696  5597  5655 D UvcApiFocusControl: ...isModeSupported(Fixed): true
+11-21 13:53:13.696  5597  5655 D UvcApiFocusControl: isFocusLengthSupported...
+11-21 13:53:13.697  5597  5655 D UvcApiFocusControl: ...isFocusLengthSupported: true
+11-21 13:53:13.698  5597  5655 D UvcApiFocusControl: getMinFocusLength()...
+11-21 13:53:13.699  5597  5655 D UvcApiFocusControl: ...getMinFocusLength(): 0.0
+11-21 13:53:13.699  5597  5655 D UvcApiFocusControl: getMaxFocusLength()...
+11-21 13:53:13.701  5597  5655 D UvcApiFocusControl: ...getMaxFocusLength(): 250.0
+11-21 13:53:13.703  5597  5655 D UvcApiFocusControl: getFocusLength()...
+11-21 13:53:13.704  5597  5655 D UvcDeviceHandle: [jni_devicehandle.cpp:1068] focusLength=0
+11-21 13:53:13.704  5597  5655 D UvcApiFocusControl: ...getFocusLength(): 0.0
+11-21 13:53:13.705  5597  5655 D CachingExposureControl: onCameraChanged(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:53:13.705  5597  5655 D UvcApiExposureControl: isModeSupported(Auto)...
+11-21 13:53:13.706  5597  5655 D UvcApiExposureControl: ...isModeSupported(Auto): false
+11-21 13:53:13.707  5597  5655 D UvcApiExposureControl: isModeSupported(ContinuousAuto)...
+11-21 13:53:13.707  5597  5655 D UvcApiExposureControl: ...isModeSupported(ContinuousAuto): false
+11-21 13:53:13.707  5597  5655 D UvcApiExposureControl: isModeSupported(Manual)...
+11-21 13:53:13.708  5597  5655 D UvcApiExposureControl: ...isModeSupported(Manual): true
+11-21 13:53:13.708  5597  5655 D UvcApiExposureControl: isModeSupported(ShutterPriority)...
+11-21 13:53:13.709  5597  5655 D UvcApiExposureControl: ...isModeSupported(ShutterPriority): false
+11-21 13:53:13.709  5597  5655 D UvcApiExposureControl: isModeSupported(AperturePriority)...
+11-21 13:53:13.710  5597  5655 D UvcApiExposureControl: ...isModeSupported(AperturePriority): true
+11-21 13:53:13.710  5597  5655 D UvcApiExposureControl: isExposureSupported()...
+11-21 13:53:13.711  5597  5655 D UvcApiExposureControl: ...isExposureSupported(): true
+11-21 13:53:13.712  5597  5655 D UvcApiExposureControl: getMinExposure(NANOSECONDS)...
+11-21 13:53:13.712  5597  5655 D Uvc     : [jni_devicehandle.cpp:654] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinExposure()...
+11-21 13:53:13.712  5597  5655 D Uvc     : [jni_devicehandle.cpp:654] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinExposure()
+11-21 13:53:13.713  5597  5655 D UvcApiExposureControl: ...getMinExposure(NANOSECONDS): 300000
+11-21 13:53:13.713  5597  5655 D UvcApiExposureControl: getMaxExposure(NANOSECONDS)...
+11-21 13:53:13.716  5597  5655 D UvcApiExposureControl: ...getMaxExposure(NANOSECONDS): 204700000
+11-21 13:53:13.716  5597  5655 D UvcApiExposureControl: getMode()...
+11-21 13:53:13.718  5597  5655 D Uvc     : [jni_devicehandle.cpp:502] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetExposureModeId()...
+11-21 13:53:13.718  5597  5655 D Uvc     : [jni_devicehandle.cpp:502] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetExposureModeId()
+11-21 13:53:13.718  5597  5655 D UvcApiExposureControl: ...getMode(): AperturePriority
+11-21 13:53:13.720  5597  5655 D CachingExposureControl: ...onCameraChanged(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:53:13.720  5597  5655 D UvcApiPtzControl: getMinZoom()...
+11-21 13:53:13.722  5597  5655 D UvcApiPtzControl: ...getMinZoom(): 100
+11-21 13:53:13.723  5597  5655 D UvcApiPtzControl: getMaxZoom()...
+11-21 13:53:13.724  5597  5655 D UvcApiPtzControl: ...getMaxZoom(): 500
+11-21 13:53:13.724  5597  5655 D UvcApiPtzControl: getMinPanTilt()...
+11-21 13:53:13.726  5597  5655 D UvcApiPtzControl: ...getMinPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@8d3b03d
+11-21 13:53:13.726  5597  5655 D UvcApiPtzControl: getMaxPanTilt()...
+11-21 13:53:13.727  5597  5655 D UvcApiPtzControl: ...getMaxPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@e02d032
+11-21 13:53:13.728  5597  5655 D UvcApiPtzControl: getZoom()...
+11-21 13:53:13.729  5597  5655 D UvcApiPtzControl: ...getZoom(): 100
+11-21 13:53:13.729  5597  5655 D UvcApiPtzControl: getPanTilt()...
+11-21 13:53:13.731  5597  5655 D UvcApiPtzControl: ...getPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@b4e1183
+11-21 13:53:13.731  5597  5655 D UvcApiGainControl: getMinGain()...
+11-21 13:53:13.732  5597  5655 D Uvc     : [jni_devicehandle.cpp:903] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinGain()...
+11-21 13:53:13.732  5597  5655 D Uvc     : [jni_devicehandle.cpp:903] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinGain()
+11-21 13:53:13.732  5597  5655 D UvcApiGainControl: ...getMinGain(): 0
+11-21 13:53:13.733  5597  5655 D UvcApiGainControl: getMaxGain()...
+11-21 13:53:13.733  5597  5655 D Uvc     : [jni_devicehandle.cpp:926] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxGain()...
+11-21 13:53:13.734  5597  5655 D Uvc     : [jni_devicehandle.cpp:926] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxGain()
+11-21 13:53:13.734  5597  5655 D UvcApiGainControl: ...getMaxGain(): 255
+11-21 13:53:13.734  5597  5655 D UvcApiGainControl: getGain()...
+11-21 13:53:13.735  5597  5655 D Uvc     : [jni_devicehandle.cpp:949] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetGain()...
+11-21 13:53:13.735  5597  5655 D Uvc     : [jni_devicehandle.cpp:949] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetGain()
+11-21 13:53:13.736  5597  5655 D UvcApiGainControl: ...getGain(): 0
+11-21 13:53:13.736  5597  5655 D UvcApiWhiteBalanceControl: getMinWhiteBalanceTemperature()...
+11-21 13:53:13.737  5597  5655 D Uvc     : [jni_devicehandle.cpp:735] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinWhiteBalanceTemperature()...
+11-21 13:53:13.737  5597  5655 D Uvc     : [jni_devicehandle.cpp:735] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinWhiteBalanceTemperature()
+11-21 13:53:13.737  5597  5655 D UvcApiWhiteBalanceControl: ...getMinWhiteBalanceTemperature(): 2000
+11-21 13:53:13.738  5597  5655 D UvcApiWhiteBalanceControl: getMaxWhiteBalanceTemperature()...
+11-21 13:53:13.738  5597  5655 D Uvc     : [jni_devicehandle.cpp:757] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxWhiteBalanceTemperature()...
+11-21 13:53:13.739  5597  5655 D Uvc     : [jni_devicehandle.cpp:757] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxWhiteBalanceTemperature()
+11-21 13:53:13.739  5597  5655 D UvcApiWhiteBalanceControl: ...getMaxWhiteBalanceTemperature(): 6500
+11-21 13:53:13.739  5597  5655 D UvcApiWhiteBalanceControl: getWhiteBalanceTemperature()...
+11-21 13:53:13.740  5597  5655 D Uvc     : [jni_devicehandle.cpp:802] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetWhiteBalanceTemperature()...
+11-21 13:53:13.740  5597  5655 D Uvc     : [jni_devicehandle.cpp:802] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetWhiteBalanceTemperature()
+11-21 13:53:13.741  5597  5655 D UvcApiWhiteBalanceControl: ...getWhiteBalanceTemperature(): 4000
+11-21 13:53:13.741  5597  5655 D UsbResiliantWebcam: ...changeDelegatedCamera(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:53:13.741  5597  5655 D UsbResiliantWebcam: openSelfAndReport()...
+11-21 13:53:13.741  5597  5655 V CameraImpl: construct(0x07e58f00)
+11-21 13:53:13.742  5597  5655 D UsbResiliantWebcam: ...openSelfAndReport()
+11-21 13:53:13.742  5597  5655 D UsbResiliantWebcam.InterveningStateCallback: ...onOpened() camera=CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))
+11-21 13:53:13.742  5597  5655 D UvcDevice: ...open()
+11-21 13:53:13.742  5597  5858 D CameraManager: camera reports opened: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 13:53:13.742  5597  5655 D UsbResiliantWebcam: ...openAssumingPermission()
+11-21 13:53:13.742  5597  5655 D CameraManager: ...asyncOpenWebcam(Webcam(0DB557EF))
+11-21 13:53:13.742  5597  5655 D CameraManager: ...asyncOpenCamera(Webcam(0DB557EF))
+11-21 13:53:13.743  5597  5858 D ContinuationSynchronizer: finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))...
+11-21 13:53:13.743  5597  5905 D ContinuationSynchronizer: ...awaiting(camera open)
+11-21 13:53:13.743  5597  5858 D ContinuationSynchronizer: ...finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))
+11-21 13:53:13.743  5597  5905 D CameraManager: ...doOpenCamera()
+11-21 13:53:13.746  5597  5905 D UvcContext: found webcam: usbPath=/dev/bus/usb/003/004 vid=0x46D pid=0x8E5 serial=0DB557EF product=HD Pro Webcam C920
+11-21 13:53:13.746  5597  5905 D Uvc     : [jni_context.cpp:120] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()...
+11-21 13:53:13.746  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: enter...
+11-21 13:53:13.747  5597  5905 D libusb  : [ 9.580809] [00001711] libusb: debug [op_create] op_create: szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4
+11-21 13:53:13.747  5597  5905 D Uvc     : [device.cpp:613] uvc_create_uvc_device()...
+11-21 13:53:13.747  5597  5905 D Uvc     : [libuvc_internal.h:276] uvc_device::uvc_device()...
+11-21 13:53:13.747  5597  5905 D Uvc     : [libuvc_internal.h:305] acquired vid=1133 & pid=2277
+11-21 13:53:13.747  5597  5905 D Uvc     : [libuvc_internal.h:276] ...uvc_device::uvc_device()
+11-21 13:53:13.747  5597  5905 D Uvc     : [device.cpp:613] ...uvc_create_uvc_device() rc=0
+11-21 13:53:13.747  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: ...exit
+11-21 13:53:13.747  5597  5905 D Uvc     : [jni_context.cpp:120] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()
+11-21 13:53:13.748  5597  5905 V UvcDevice: construct(pointer=0x7782342180|null)
+11-21 13:53:13.748  5597  5905 D Uvc     : [jni_device.cpp:108] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()...
+11-21 13:53:13.748  5597  5905 D Uvc     : [jni_device.cpp:108] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()
+11-21 13:53:13.748  5597  5905 V LibUsbDevice: construct(pointer=0x7782336cc0)
+11-21 13:53:13.749  5597  5905 D UvcContext: usb device is *not* UVC compatible, /dev/bus/usb/003/003
+11-21 13:53:13.749  5597  5905 V UvcApiCameraCharacteristicsBuilder: construct(0x08501339)
+11-21 13:53:13.751  5597  5905 D Uvc     : [jni_device.cpp:290] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()...
+11-21 13:53:13.751  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: enter...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:386] uvc_get_device_info()...
+11-21 13:53:13.751  5597  5905 D libusb  : [ 9.584724] [00001711] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:53:13.751  5597  5905 D libusb  : [ 9.584767] [00001711] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:986] uvc_scan_control()...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1041] uvc_parse_vc_header()...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1284] uvc_scan_streaming()...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1340] uvc_parse_vs_input_header()...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1340] ...uvc_parse_vs_input_header() rc=0
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1389] uvc_parse_vs_format_uncompressed()...
+11-21 13:53:13.751  5597  5905 D Uvc     : [device.cpp:1389] ...uvc_parse_vs_format_uncompressed() rc=0
+11-21 13:53:13.752  5597  5905 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1449] uvc_parse_vs_format_mjpeg()...
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1449] ...uvc_parse_vs_format_mjpeg() rc=0
+11-21 13:53:13.752  5597  5905 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1284] ...uvc_scan_streaming() rc=0
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1041] ...uvc_parse_vc_header() rc=0
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1083] uvc_parse_vc_input_terminal()...
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1083] ...uvc_parse_vc_input_terminal() rc=0
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1156] uvc_parse_vc_processing_unit()...
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:1156] ...uvc_parse_vc_processing_unit() rc=0
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:986] ...uvc_scan_control() rc=0
+11-21 13:53:13.752  5597  5905 D Uvc     : [device.cpp:386] ...uvc_get_device_info() rc=0
+11-21 13:53:13.752  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: ...exit
+11-21 13:53:13.752  5597  5905 D Uvc     : [jni_device.cpp:290] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()
+11-21 13:53:13.752  5597  5905 V UvcDeviceInfo: construct(pointer=0x778231d760)
+11-21 13:53:13.755  5597  5905 V UvcStreamingInterface: construct(pointer=0x7782342280)
+11-21 13:53:13.879  5597  5905 V UvcStreamingInterface: destroy(pointer=0x7782342280)
+11-21 13:53:13.880  5597  5905 V UvcDeviceInfo: destroy(pointer=0x778231d760)
+11-21 13:53:13.880  5597  5905 D Uvc     : [jni_deviceinfo.cpp:63] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()...
+11-21 13:53:13.880  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: enter...
+11-21 13:53:13.880  5597  5905 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 13:53:13.881  5597  5905 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 13:53:13.881  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: ...exit
+11-21 13:53:13.881  5597  5905 D Uvc     : [jni_deviceinfo.cpp:63] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()
+11-21 13:53:13.881  5597  5905 V UvcApiCameraCharacteristicsBuilder: destroy(hash=0x08501339)
+11-21 13:53:13.881  5597  5905 V UvcDevice: destroy(pointer=0x7782342180|/dev/bus/usb/003/004)
+11-21 13:53:13.882  5597  5905 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 13:53:13.882  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 13:53:13.882  5597  5905 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 13:53:13.882  5597  5905 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 13:53:13.882  5597  5905 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 13:53:13.882  5597  5905 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 13:53:13.883  5597  5905 V LibUsbDevice: destroy(pointer=0x7782336cc0)
+11-21 13:53:13.883  5597  5905 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 13:53:13.883  5597  5905 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 13:53:13.916  5597  5905 D CameraCalibrationManager: CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:53:13.917  5597  5905 D CameraCalibrationManager: getCameraCalibration(): CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:53:13.919  5597  5905 D UsbResiliantWebcam: createCaptureSession()...
+11-21 13:53:13.920  5597  5905 V DelCaptureSession: construct(0x08949b2c)
+11-21 13:53:13.922  5597  5905 D UsbResiliantWebcam|DelCaptureSession: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:53:13.922  5597  5905 D UsbResiliantWebcam|DelCaptureSession: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:53:13.923  5597  5905 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:53:13.923  5597  5905 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:53:13.923  5597  5905 D UsbResiliantWebcam: ...createCaptureSession()
+11-21 13:53:13.924  5597  5907 D UsbResiliantWebcam|DelCaptureSession: startCapture()...
+11-21 13:53:13.925  5597  5907 V DelCaptureSequence: construct(0x0800338a)
+11-21 13:53:13.927  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:53:13.928  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: pauseStreaming(Stopped)...
+11-21 13:53:13.928  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...pauseStreaming(Stopped)
+11-21 13:53:13.929  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: resumeStreaming(Stopped)...
+11-21 13:53:13.929  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...resumeStreaming(Stopped)
+11-21 13:53:13.929  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:53:13.929  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: startStreaming(Stopped)...
+11-21 13:53:13.930  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: doStreaming()...
+11-21 13:53:13.931  5597  5907 V UvcApiCaptureSession: construct(0x0e862dfb)
+11-21 13:53:13.932  5597  5858 D UsbResiliantWebcam|DelCaptureSession: camera session is configured: Webcam(0DB557EF)
+11-21 13:53:13.933  5597  5907 V UvcApiCameraCaptureSequence: construct(0x0c463e18)
+11-21 13:53:13.933  5597  5907 D UvcDeviceHandle: getStreamControl(640x480 30)...
+11-21 13:53:13.935  5597  5907 V UvcStreamCtrl: construct(0x0f63f071)
+11-21 13:53:13.938  5597  5907 D Uvc     : [jni_devicehandle.cpp:114] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()...
+11-21 13:53:13.938  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: enter...
+11-21 13:53:13.938  5597  5907 D Uvc     : [stream.cpp:373] uvc_get_stream_ctrl_format_size()...
+11-21 13:53:13.938  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:53:13.938  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:53:13.939  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:53:13.939  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:53:13.939  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:53:13.939  5597  5907 D UvcStream: [stream.cpp:412] 640x480 30fps
+11-21 13:53:13.939  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:53:13.940  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:53:13.940  5597  5907 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 13:53:13.940  5597  5907 D UvcDevice: releaseInterface(1)
+11-21 13:53:13.941  5597  5907 D UvcDevice: releaseInterface(1) succeeded
+11-21 13:53:13.941  5597  5907 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 13:53:13.941  5597  5907 D Uvc     : [stream.cpp:523] uvc_probe_stream_ctrl()...
+11-21 13:53:13.941  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:53:13.941  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:53:13.941  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:53:13.941  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:53:13.941  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:53:13.941  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:53:13.942  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:53:13.942  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:53:13.942  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:53:13.942  5597  5907 D Uvc     : [stream.cpp:523] ...uvc_probe_stream_ctrl() rc=0
+11-21 13:53:13.942  5597  5907 D Uvc     : [stream.cpp:373] ...uvc_get_stream_ctrl_format_size() rc=0
+11-21 13:53:13.942  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: ...exit
+11-21 13:53:13.942  5597  5907 D Uvc     : [jni_devicehandle.cpp:114] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()
+11-21 13:53:13.943  5597  5907 D UvcDeviceHandle: ...getStreamControl(640x480 30)
+11-21 13:53:13.944  5597  5907 D Uvc     : [jni_streamcontrol.cpp:101] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()...
+11-21 13:53:13.944  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: enter...
+11-21 13:53:13.944  5597  5907 D Uvc     : [devicehandle.cpp:46] uvc_device_handle::openStreamControl()...
+11-21 13:53:13.944  5597  5907 D Uvc     : [streamhandle.cpp:58] uvc_stream_handle::claimInterface()...
+11-21 13:53:13.944  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:53:13.944  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:53:13.945  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:53:13.945  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:53:13.945  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:53:13.945  5597  5907 D Uvc     : [streamhandle.cpp:58] ...uvc_stream_handle::claimInterface() rc=0
+11-21 13:53:13.945  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:53:13.946  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:53:13.946  5597  5907 D Uvc     : [devicehandle.cpp:46] ...uvc_device_handle::openStreamControl() rc=0
+11-21 13:53:13.946  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: ...exit
+11-21 13:53:13.946  5597  5907 D Uvc     : [jni_streamcontrol.cpp:101] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()
+11-21 13:53:13.946  5597  5907 V UvcStreamHandle: construct(pointer=0x7782341000)
+11-21 13:53:13.948  5597  5907 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:53:13.948  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:53:13.948  5597  5907 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:53:13.948  5597  5907 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:53:13.948  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:53:13.948  5597  5907 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:53:13.948  5597  5907 V UvcFrameCallback: construct(0x0935fe56)
+11-21 13:53:13.950  5597  5907 V UvcFrameCallbackData: construct(pointer=0x77822f4400)
+11-21 13:53:13.951  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: enter...
+11-21 13:53:13.951  5597  5907 D Uvc     : [stream.cpp:970] uvc_stream_start_bandwidth()...
+11-21 13:53:13.951  5597  5907 D Uvc     : [stream.cpp:1173] uvc_stream_handle::startIsochronousStreaming()...
+11-21 13:53:13.952  5597  5907 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=6))...
+11-21 13:53:13.952  5597  5907 D UvcDevice: setInterfaceAltSetting(1,6)
+11-21 13:53:14.551  5597  5907 D UvcDevice: setInterfaceAltSetting(1,6) succeeded
+11-21 13:53:14.551  5597  5907 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 13:53:14.551  5597  5907 D Uvc     : [stream.cpp:1173] ...uvc_stream_handle::startIsochronousStreaming() rc=0
+11-21 13:53:14.551  5597  5907 D Uvc     : [stream.cpp:1201] uvc_stream_handle::startUserCallbackThread()...
+11-21 13:53:14.551  5597  5908 D UvcStream: [stream.cpp:1265] User Callback thread started
+11-21 13:53:14.552  5597  5907 D Uvc     : [stream.cpp:1201] ...uvc_stream_handle::startUserCallbackThread() rc=0
+11-21 13:53:14.552  5597  5907 D Uvc     : [stream.cpp:1221] uvc_stream_handle::submitTransfers()...
+11-21 13:53:14.552  5597  5907 D Uvc     : [stream.cpp:1221] ...uvc_stream_handle::submitTransfers() rc=0
+11-21 13:53:14.552  5597  5907 D Uvc     : [stream.cpp:970] ...uvc_stream_start_bandwidth() rc=0
+11-21 13:53:14.552  5597  5907 D UvcStreamHandle: [jni_streamhandle.cpp:150] successfully started streaming
+11-21 13:53:14.552  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: ...exit
+11-21 13:53:14.553  5597  5907 V UvcStreamCtrl: destroy(pointer=0x7782348c40)
+11-21 13:53:14.555  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...doStreaming()
+11-21 13:53:14.556  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...startStreaming(Stopped)
+11-21 13:53:14.556  5597  5907 D UsbResiliantWebcam|DelCaptureSession: ...startCapture()
+11-21 13:53:14.556  5597  5907 I System.out: OpenCvWebcam: onConfigured
+11-21 13:53:14.556  5597  5905 I System.out: OpenCvWebcam: streaming started
+11-21 13:53:14.560  5597  5871 D UvcStream: [stream.cpp:729] this is the UVC processTransfer() stream processing thread
+11-21 13:53:14.564  5597  5904 D CachingExposureControl: isModeSupported(Manual)...
+11-21 13:53:14.564  5597  5904 D CachingExposureControl: ...isModeSupported(Manual): true
+11-21 13:53:14.564  5597  5904 D UvcApiExposureControl: setMode(Manual)...
+11-21 13:53:14.566  5597  5904 D UvcApiExposureControl: ...setMode(Manual): true
+11-21 13:53:14.566  5597  5904 D UvcApiExposureControl: setExposure(10 MILLISECONDS)...
+11-21 13:53:14.567  5597  5904 D UvcApiExposureControl: ...setExposure(10 MILLISECONDS): true
+11-21 13:53:14.568  5597  5904 D UvcApiGainControl: setGain(150)...
+11-21 13:53:14.569  5597  5904 D UvcApiGainControl: ...setGain(150): true
+11-21 13:53:14.570  5597  5904 D UvcApiFocusControl: setMode(Fixed)...
+11-21 13:53:14.571  5597  5904 D UvcApiFocusControl: ...setMode(Fixed): true
+11-21 13:53:14.572  5597  5904 D UvcApiFocusControl: setFocusLength(0.0)...
+11-21 13:53:14.573  5597  5904 D UvcApiFocusControl: ...setFocusLength(0.0): true
+11-21 13:53:14.604  5597  5908 D AprilTagProcessorImpl: User did not provide a camera calibration; but we DO have a built in calibration we can use.
+11-21 13:53:14.604  5597  5908 D AprilTagProcessorImpl:  [640x480] (NOT scaled) VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5)
+11-21 13:53:14.604  5597  5908 D AprilTagProcessorImpl: fx=622.001 fy=622.001 cx=319.803 cy=241.251
+11-21 13:53:14.995  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10224) 
+11-21 13:53:15.213  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2381), attempt: 0
+11-21 13:53:15.214  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2382), attempt: 0
+11-21 13:53:15.215  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2383), attempt: 0
+11-21 13:53:15.216  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2384), attempt: 0
+11-21 13:53:15.218  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2385), attempt: 0
+11-21 13:53:15.219  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2387), attempt: 0
+11-21 13:53:15.220  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2388), attempt: 0
+11-21 13:53:15.222  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2389), attempt: 0
+11-21 13:53:15.223  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2390), attempt: 0
+11-21 13:53:15.225  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2391), attempt: 0
+11-21 13:53:15.226  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2393), attempt: 0
+11-21 13:53:15.227  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2394), attempt: 0
+11-21 13:53:15.228  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2395), attempt: 0
+11-21 13:53:15.230  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2396), attempt: 0
+11-21 13:53:15.232  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2397), attempt: 0
+11-21 13:53:15.233  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2398), attempt: 0
+11-21 13:53:15.234  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2400), attempt: 0
+11-21 13:53:15.236  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2401), attempt: 0
+11-21 13:53:15.241  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2402), attempt: 0
+11-21 13:53:15.242  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2403), attempt: 0
+11-21 13:53:15.244  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2404), attempt: 0
+11-21 13:53:15.716  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10259) 
+11-21 13:53:15.853  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2553), attempt: 0
+11-21 13:53:15.853  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2555), attempt: 0
+11-21 13:53:15.855  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2556), attempt: 0
+11-21 13:53:15.856  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2557), attempt: 0
+11-21 13:53:15.857  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2558), attempt: 0
+11-21 13:53:15.858  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2560), attempt: 0
+11-21 13:53:15.881  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10270) 
+11-21 13:53:15.893  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2561), attempt: 0
+11-21 13:53:15.894  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2562), attempt: 0
+11-21 13:53:15.896  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2563), attempt: 0
+11-21 13:53:15.898  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2564), attempt: 0
+11-21 13:53:15.899  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2566), attempt: 0
+11-21 13:53:15.901  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2567), attempt: 0
+11-21 13:53:15.902  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2568), attempt: 0
+11-21 13:53:15.904  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2569), attempt: 0
+11-21 13:53:15.905  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2571), attempt: 0
+11-21 13:53:15.907  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2572), attempt: 0
+11-21 13:53:15.909  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2573), attempt: 0
+11-21 13:53:15.910  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2574), attempt: 0
+11-21 13:53:15.912  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2575), attempt: 0
+11-21 13:53:15.924  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2577), attempt: 0
+11-21 13:53:15.926  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2578), attempt: 0
+11-21 13:53:16.035  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10292) 
+11-21 13:53:16.053  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2639), attempt: 0
+11-21 13:53:16.054  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2640), attempt: 0
+11-21 13:53:16.055  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2641), attempt: 0
+11-21 13:53:16.056  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2642), attempt: 0
+11-21 13:53:16.057  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2643), attempt: 0
+11-21 13:53:16.058  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2644), attempt: 0
+11-21 13:53:16.060  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2645), attempt: 0
+11-21 13:53:16.093  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2646), attempt: 0
+11-21 13:53:16.094  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2647), attempt: 0
+11-21 13:53:16.096  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2648), attempt: 0
+11-21 13:53:16.098  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2649), attempt: 0
+11-21 13:53:16.099  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2650), attempt: 0
+11-21 13:53:16.101  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2651), attempt: 0
+11-21 13:53:16.104  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2652), attempt: 0
+11-21 13:53:16.105  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2653), attempt: 0
+11-21 13:53:16.106  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2654), attempt: 0
+11-21 13:53:16.108  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2655), attempt: 0
+11-21 13:53:16.110  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2656), attempt: 0
+11-21 13:53:16.111  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2657), attempt: 0
+11-21 13:53:16.112  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2658), attempt: 0
+11-21 13:53:16.114  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2659), attempt: 0
+11-21 13:53:16.195  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10318) 
+11-21 13:53:16.253  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2710), attempt: 0
+11-21 13:53:16.253  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2711), attempt: 0
+11-21 13:53:16.254  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2712), attempt: 0
+11-21 13:53:16.256  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2713), attempt: 0
+11-21 13:53:16.257  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2714), attempt: 0
+11-21 13:53:16.259  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2715), attempt: 0
+11-21 13:53:16.260  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2716), attempt: 0
+11-21 13:53:16.261  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2717), attempt: 0
+11-21 13:53:16.263  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2718), attempt: 0
+11-21 13:53:16.264  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2719), attempt: 0
+11-21 13:53:16.266  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2720), attempt: 0
+11-21 13:53:16.267  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2721), attempt: 0
+11-21 13:53:16.268  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2723), attempt: 0
+11-21 13:53:16.269  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2724), attempt: 0
+11-21 13:53:16.274  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2725), attempt: 0
+11-21 13:53:16.275  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2726), attempt: 0
+11-21 13:53:16.281  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2727), attempt: 0
+11-21 13:53:16.282  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2728), attempt: 0
+11-21 13:53:16.284  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2729), attempt: 0
+11-21 13:53:16.285  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2730), attempt: 0
+11-21 13:53:16.286  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2731), attempt: 0
+11-21 13:53:16.453  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2790), attempt: 0
+11-21 13:53:16.453  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2792), attempt: 0
+11-21 13:53:16.454  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2793), attempt: 0
+11-21 13:53:16.455  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2794), attempt: 0
+11-21 13:53:16.457  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2795), attempt: 0
+11-21 13:53:16.458  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2796), attempt: 0
+11-21 13:53:16.459  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2797), attempt: 0
+11-21 13:53:16.460  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2799), attempt: 0
+11-21 13:53:16.461  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2800), attempt: 0
+11-21 13:53:16.462  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2801), attempt: 0
+11-21 13:53:16.463  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2802), attempt: 0
+11-21 13:53:16.465  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2803), attempt: 0
+11-21 13:53:16.466  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2804), attempt: 0
+11-21 13:53:16.468  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2806), attempt: 0
+11-21 13:53:16.469  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2807), attempt: 0
+11-21 13:53:16.472  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2808), attempt: 0
+11-21 13:53:16.473  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2810), attempt: 0
+11-21 13:53:16.493  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2812), attempt: 0
+11-21 13:53:16.494  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2813), attempt: 0
+11-21 13:53:16.495  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2814), attempt: 0
+11-21 13:53:16.496  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2815), attempt: 0
+11-21 13:53:16.558  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10370) 
+11-21 13:53:16.733  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2888), attempt: 0
+11-21 13:53:16.733  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2890), attempt: 0
+11-21 13:53:16.734  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2891), attempt: 0
+11-21 13:53:16.735  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2892), attempt: 0
+11-21 13:53:16.737  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2893), attempt: 0
+11-21 13:53:16.738  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2894), attempt: 0
+11-21 13:53:16.739  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2896), attempt: 0
+11-21 13:53:16.740  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2898), attempt: 0
+11-21 13:53:16.743  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2899), attempt: 0
+11-21 13:53:16.745  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2900), attempt: 0
+11-21 13:53:16.746  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2901), attempt: 0
+11-21 13:53:16.747  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2902), attempt: 0
+11-21 13:53:16.750  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2904), attempt: 0
+11-21 13:53:16.751  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2905), attempt: 0
+11-21 13:53:16.753  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2906), attempt: 0
+11-21 13:53:16.755  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2907), attempt: 0
+11-21 13:53:16.757  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2908), attempt: 0
+11-21 13:53:16.758  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2910), attempt: 0
+11-21 13:53:16.761  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2911), attempt: 0
+11-21 13:53:16.762  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2912), attempt: 0
+11-21 13:53:16.763  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2913), attempt: 0
+11-21 13:53:16.797  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10390) 
+11-21 13:53:16.933  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(2974), attempt: 0
+11-21 13:53:16.934  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2976), attempt: 0
+11-21 13:53:16.935  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2977), attempt: 0
+11-21 13:53:16.936  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2978), attempt: 0
+11-21 13:53:16.937  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2979), attempt: 0
+11-21 13:53:16.938  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2980), attempt: 0
+11-21 13:53:16.939  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2981), attempt: 0
+11-21 13:53:16.961  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10408) 
+11-21 13:53:16.973  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2983), attempt: 0
+11-21 13:53:16.974  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2984), attempt: 0
+11-21 13:53:16.975  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2985), attempt: 0
+11-21 13:53:16.975  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2986), attempt: 0
+11-21 13:53:16.977  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2987), attempt: 0
+11-21 13:53:16.978  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2990), attempt: 0
+11-21 13:53:16.979  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2991), attempt: 0
+11-21 13:53:16.980  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2992), attempt: 0
+11-21 13:53:16.981  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2993), attempt: 0
+11-21 13:53:16.983  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2994), attempt: 0
+11-21 13:53:16.984  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2995), attempt: 0
+11-21 13:53:16.985  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2996), attempt: 0
+11-21 13:53:16.987  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2998), attempt: 0
+11-21 13:53:16.988  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(2999), attempt: 0
+11-21 13:53:17.133  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3054), attempt: 0
+11-21 13:53:17.133  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3055), attempt: 0
+11-21 13:53:17.134  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3056), attempt: 0
+11-21 13:53:17.136  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3057), attempt: 0
+11-21 13:53:17.137  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3059), attempt: 0
+11-21 13:53:17.138  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3060), attempt: 0
+11-21 13:53:17.139  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3061), attempt: 0
+11-21 13:53:17.145  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3062), attempt: 0
+11-21 13:53:17.147  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3063), attempt: 0
+11-21 13:53:17.148  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3064), attempt: 0
+11-21 13:53:17.152  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3066), attempt: 0
+11-21 13:53:17.153  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3067), attempt: 0
+11-21 13:53:17.154  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3068), attempt: 0
+11-21 13:53:17.156  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3069), attempt: 0
+11-21 13:53:17.158  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3070), attempt: 0
+11-21 13:53:17.159  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3071), attempt: 0
+11-21 13:53:17.160  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3073), attempt: 0
+11-21 13:53:17.161  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3074), attempt: 0
+11-21 13:53:17.161  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10436) 
+11-21 13:53:17.162  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3075), attempt: 0
+11-21 13:53:17.163  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3076), attempt: 0
+11-21 13:53:17.164  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3077), attempt: 0
+11-21 13:53:17.333  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3135), attempt: 0
+11-21 13:53:17.333  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3136), attempt: 0
+11-21 13:53:17.334  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3137), attempt: 0
+11-21 13:53:17.335  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3138), attempt: 0
+11-21 13:53:17.336  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3139), attempt: 0
+11-21 13:53:17.338  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3141), attempt: 0
+11-21 13:53:17.342  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3142), attempt: 0
+11-21 13:53:17.345  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3143), attempt: 0
+11-21 13:53:17.346  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3144), attempt: 0
+11-21 13:53:17.347  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3145), attempt: 0
+11-21 13:53:17.348  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3147), attempt: 0
+11-21 13:53:17.350  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3149), attempt: 0
+11-21 13:53:17.350  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3150), attempt: 0
+11-21 13:53:17.351  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3151), attempt: 0
+11-21 13:53:17.353  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3153), attempt: 0
+11-21 13:53:17.354  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3154), attempt: 0
+11-21 13:53:17.355  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3155), attempt: 0
+11-21 13:53:17.356  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3156), attempt: 0
+11-21 13:53:17.358  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3157), attempt: 0
+11-21 13:53:17.361  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3159), attempt: 0
+11-21 13:53:17.361  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10462) 
+11-21 13:53:17.363  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3160), attempt: 0
+11-21 13:53:17.533  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3219), attempt: 0
+11-21 13:53:17.534  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3221), attempt: 0
+11-21 13:53:17.535  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3222), attempt: 0
+11-21 13:53:17.536  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3223), attempt: 0
+11-21 13:53:17.537  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3224), attempt: 0
+11-21 13:53:17.539  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3225), attempt: 0
+11-21 13:53:17.540  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3227), attempt: 0
+11-21 13:53:17.541  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3228), attempt: 0
+11-21 13:53:17.542  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3229), attempt: 0
+11-21 13:53:17.543  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3230), attempt: 0
+11-21 13:53:17.545  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3231), attempt: 0
+11-21 13:53:17.546  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3233), attempt: 0
+11-21 13:53:17.547  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3234), attempt: 0
+11-21 13:53:17.548  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3235), attempt: 0
+11-21 13:53:17.550  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3236), attempt: 0
+11-21 13:53:17.551  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3237), attempt: 0
+11-21 13:53:17.552  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3239), attempt: 0
+11-21 13:53:17.553  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3240), attempt: 0
+11-21 13:53:17.554  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3241), attempt: 0
+11-21 13:53:17.556  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3242), attempt: 0
+11-21 13:53:17.557  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3243), attempt: 0
+11-21 13:53:17.561  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10489) 
+11-21 13:53:17.716  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10515) 
+11-21 13:53:17.733  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3305), attempt: 0
+11-21 13:53:17.733  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3307), attempt: 0
+11-21 13:53:17.734  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3308), attempt: 0
+11-21 13:53:17.735  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3309), attempt: 0
+11-21 13:53:17.737  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3313), attempt: 0
+11-21 13:53:17.738  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3314), attempt: 0
+11-21 13:53:17.739  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3315), attempt: 0
+11-21 13:53:17.740  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3316), attempt: 0
+11-21 13:53:17.741  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3318), attempt: 0
+11-21 13:53:17.743  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3319), attempt: 0
+11-21 13:53:17.744  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3321), attempt: 0
+11-21 13:53:17.745  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3322), attempt: 0
+11-21 13:53:17.746  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3323), attempt: 0
+11-21 13:53:17.773  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3324), attempt: 0
+11-21 13:53:17.775  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3325), attempt: 0
+11-21 13:53:17.776  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3326), attempt: 0
+11-21 13:53:17.778  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3327), attempt: 0
+11-21 13:53:17.779  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3328), attempt: 0
+11-21 13:53:17.781  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3329), attempt: 0
+11-21 13:53:17.783  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3330), attempt: 0
+11-21 13:53:17.784  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3331), attempt: 0
+11-21 13:53:17.916  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10542) 
+11-21 13:53:17.933  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3384), attempt: 0
+11-21 13:53:17.933  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3385), attempt: 0
+11-21 13:53:17.934  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3387), attempt: 0
+11-21 13:53:17.935  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3388), attempt: 0
+11-21 13:53:17.937  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3389), attempt: 0
+11-21 13:53:17.938  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3390), attempt: 0
+11-21 13:53:17.940  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3391), attempt: 0
+11-21 13:53:17.942  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3392), attempt: 0
+11-21 13:53:17.943  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3394), attempt: 0
+11-21 13:53:17.945  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3395), attempt: 0
+11-21 13:53:17.946  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3396), attempt: 0
+11-21 13:53:17.948  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3397), attempt: 0
+11-21 13:53:17.949  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3399), attempt: 0
+11-21 13:53:17.951  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3401), attempt: 0
+11-21 13:53:17.953  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3403), attempt: 0
+11-21 13:53:17.954  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3404), attempt: 0
+11-21 13:53:17.957  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3406), attempt: 0
+11-21 13:53:17.960  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3407), attempt: 0
+11-21 13:53:17.961  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3408), attempt: 0
+11-21 13:53:17.962  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3409), attempt: 0
+11-21 13:53:17.964  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3411), attempt: 0
+11-21 13:53:18.093  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3464), attempt: 0
+11-21 13:53:18.093  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3465), attempt: 0
+11-21 13:53:18.094  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3466), attempt: 0
+11-21 13:53:18.095  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3468), attempt: 0
+11-21 13:53:18.097  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3469), attempt: 0
+11-21 13:53:18.099  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3470), attempt: 0
+11-21 13:53:18.101  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3471), attempt: 0
+11-21 13:53:18.102  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3472), attempt: 0
+11-21 13:53:18.104  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3473), attempt: 0
+11-21 13:53:18.105  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3475), attempt: 0
+11-21 13:53:18.119  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10575) 
+11-21 13:53:18.133  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3477), attempt: 0
+11-21 13:53:18.134  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3478), attempt: 0
+11-21 13:53:18.135  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3479), attempt: 0
+11-21 13:53:18.136  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3481), attempt: 0
+11-21 13:53:18.137  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3482), attempt: 0
+11-21 13:53:18.138  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3483), attempt: 0
+11-21 13:53:18.139  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3484), attempt: 0
+11-21 13:53:18.141  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3486), attempt: 0
+11-21 13:53:18.144  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3487), attempt: 0
+11-21 13:53:18.145  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3488), attempt: 0
+11-21 13:53:18.146  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3489), attempt: 0
+11-21 13:53:18.277  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10597) 
+11-21 13:53:18.293  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3546), attempt: 0
+11-21 13:53:18.293  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3547), attempt: 0
+11-21 13:53:18.294  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3548), attempt: 0
+11-21 13:53:18.295  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3550), attempt: 0
+11-21 13:53:18.296  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3551), attempt: 0
+11-21 13:53:18.297  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3552), attempt: 0
+11-21 13:53:18.298  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3553), attempt: 0
+11-21 13:53:18.299  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3554), attempt: 0
+11-21 13:53:18.300  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3556), attempt: 0
+11-21 13:53:18.302  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3557), attempt: 0
+11-21 13:53:18.303  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3560), attempt: 0
+11-21 13:53:18.304  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3562), attempt: 0
+11-21 13:53:18.305  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3563), attempt: 0
+11-21 13:53:18.307  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3565), attempt: 0
+11-21 13:53:18.308  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3566), attempt: 0
+11-21 13:53:18.310  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3567), attempt: 0
+11-21 13:53:18.311  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3568), attempt: 0
+11-21 13:53:18.312  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3569), attempt: 0
+11-21 13:53:18.313  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3570), attempt: 0
+11-21 13:53:18.314  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3571), attempt: 0
+11-21 13:53:18.315  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3572), attempt: 0
+11-21 13:53:18.437  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10624) 
+11-21 13:53:18.453  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3625), attempt: 0
+11-21 13:53:18.454  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3627), attempt: 0
+11-21 13:53:18.455  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3628), attempt: 0
+11-21 13:53:18.455  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3629), attempt: 0
+11-21 13:53:18.457  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3630), attempt: 0
+11-21 13:53:18.458  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3631), attempt: 0
+11-21 13:53:18.459  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3632), attempt: 0
+11-21 13:53:18.461  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3633), attempt: 0
+11-21 13:53:18.493  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3635), attempt: 0
+11-21 13:53:18.494  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3636), attempt: 0
+11-21 13:53:18.495  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3637), attempt: 0
+11-21 13:53:18.496  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3638), attempt: 0
+11-21 13:53:18.497  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3639), attempt: 0
+11-21 13:53:18.498  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3640), attempt: 0
+11-21 13:53:18.500  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3641), attempt: 0
+11-21 13:53:18.501  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3642), attempt: 0
+11-21 13:53:18.506  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3643), attempt: 0
+11-21 13:53:18.508  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3644), attempt: 0
+11-21 13:53:18.509  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3645), attempt: 0
+11-21 13:53:18.511  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3646), attempt: 0
+11-21 13:53:18.512  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3647), attempt: 0
+11-21 13:53:18.637  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10652) 
+11-21 13:53:18.653  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3700), attempt: 0
+11-21 13:53:18.653  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3701), attempt: 0
+11-21 13:53:18.654  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3702), attempt: 0
+11-21 13:53:18.655  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3703), attempt: 0
+11-21 13:53:18.657  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3704), attempt: 0
+11-21 13:53:18.658  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3706), attempt: 0
+11-21 13:53:18.659  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3707), attempt: 0
+11-21 13:53:18.660  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3708), attempt: 0
+11-21 13:53:18.661  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3709), attempt: 0
+11-21 13:53:18.662  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3710), attempt: 0
+11-21 13:53:18.663  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3712), attempt: 0
+11-21 13:53:18.664  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3713), attempt: 0
+11-21 13:53:18.665  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3714), attempt: 0
+11-21 13:53:18.666  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3715), attempt: 0
+11-21 13:53:18.667  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3716), attempt: 0
+11-21 13:53:18.668  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3717), attempt: 0
+11-21 13:53:18.669  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3719), attempt: 0
+11-21 13:53:18.670  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3720), attempt: 0
+11-21 13:53:18.671  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3721), attempt: 0
+11-21 13:53:18.672  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3722), attempt: 0
+11-21 13:53:18.673  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3723), attempt: 0
+11-21 13:53:18.796  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10680) 
+11-21 13:53:18.813  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3780), attempt: 0
+11-21 13:53:18.813  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3781), attempt: 0
+11-21 13:53:18.814  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3782), attempt: 0
+11-21 13:53:18.815  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3783), attempt: 0
+11-21 13:53:18.817  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3785), attempt: 0
+11-21 13:53:18.818  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3786), attempt: 0
+11-21 13:53:18.819  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3787), attempt: 0
+11-21 13:53:18.820  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3789), attempt: 0
+11-21 13:53:18.821  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3790), attempt: 0
+11-21 13:53:18.822  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3792), attempt: 0
+11-21 13:53:18.824  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3793), attempt: 0
+11-21 13:53:18.825  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3795), attempt: 0
+11-21 13:53:18.826  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3796), attempt: 0
+11-21 13:53:18.827  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3797), attempt: 0
+11-21 13:53:18.828  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3798), attempt: 0
+11-21 13:53:18.829  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3799), attempt: 0
+11-21 13:53:18.830  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3800), attempt: 0
+11-21 13:53:18.831  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3801), attempt: 0
+11-21 13:53:18.832  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3802), attempt: 0
+11-21 13:53:18.833  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3803), attempt: 0
+11-21 13:53:18.834  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3804), attempt: 0
+11-21 13:53:18.893  5597  5839 V Robocol : received command: CMD_REQUEST_FRAME(10705) 
+11-21 13:53:18.973  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3847), attempt: 0
+11-21 13:53:18.973  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3848), attempt: 0
+11-21 13:53:18.975  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3849), attempt: 0
+11-21 13:53:18.976  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3850), attempt: 0
+11-21 13:53:18.977  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3851), attempt: 0
+11-21 13:53:18.979  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3852), attempt: 0
+11-21 13:53:18.981  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3853), attempt: 0
+11-21 13:53:18.983  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3854), attempt: 0
+11-21 13:53:18.985  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3855), attempt: 0
+11-21 13:53:19.013  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3856), attempt: 0
+11-21 13:53:19.014  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3857), attempt: 0
+11-21 13:53:19.015  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3858), attempt: 0
+11-21 13:53:19.017  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3859), attempt: 0
+11-21 13:53:19.018  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3860), attempt: 0
+11-21 13:53:19.019  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3861), attempt: 0
+11-21 13:53:19.021  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3862), attempt: 0
+11-21 13:53:19.022  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3863), attempt: 0
+11-21 13:53:19.024  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3864), attempt: 0
+11-21 13:53:19.025  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3865), attempt: 0
+11-21 13:53:19.026  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3866), attempt: 0
+11-21 13:53:19.028  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3867), attempt: 0
+11-21 13:53:19.173  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_BEGIN(3922), attempt: 0
+11-21 13:53:19.173  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3923), attempt: 0
+11-21 13:53:19.174  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3924), attempt: 0
+11-21 13:53:19.177  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3925), attempt: 0
+11-21 13:53:19.180  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3928), attempt: 0
+11-21 13:53:19.181  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3929), attempt: 0
+11-21 13:53:19.182  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3930), attempt: 0
+11-21 13:53:19.184  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3931), attempt: 0
+11-21 13:53:19.188  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3932), attempt: 0
+11-21 13:53:19.192  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3933), attempt: 0
+11-21 13:53:19.194  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3935), attempt: 0
+11-21 13:53:19.197  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3936), attempt: 0
+11-21 13:53:19.199  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3937), attempt: 0
+11-21 13:53:19.202  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3938), attempt: 0
+11-21 13:53:19.204  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3939), attempt: 0
+11-21 13:53:19.205  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3941), attempt: 0
+11-21 13:53:19.207  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3942), attempt: 0
+11-21 13:53:19.208  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3943), attempt: 0
+11-21 13:53:19.210  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3944), attempt: 0
+11-21 13:53:19.215  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3946), attempt: 0
+11-21 13:53:19.235  5597  5842 V Robocol : sending CMD_RECEIVE_FRAME_CHUNK(3947), attempt: 0
+11-21 13:53:28.076  5597  5839 V Robocol : received command: CMD_RUN_OP_MODE(10878) Main Auto
+11-21 13:53:28.093  5597  5842 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(5695), attempt: 0
+11-21 13:53:28.748  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:53:28.752  5597  5871 D UvcStream: [stream.cpp:666] frame=426: previous frame failed to send EOF
+11-21 13:53:28.780  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:53:28.792  5597  5871 D UvcStream: [stream.cpp:666] frame=427: previous frame failed to send EOF
+11-21 13:53:30.148  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:53:30.152  5597  5871 D UvcStream: [stream.cpp:666] frame=468: previous frame failed to send EOF
+11-21 13:53:30.180  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:53:30.192  5597  5871 D UvcStream: [stream.cpp:666] frame=469: previous frame failed to send EOF
+11-21 13:53:31.446  5597  5904 I Shot    : #1  42.3 in  1280 / 1292
+11-21 13:53:34.303  5597  5904 I Shot    : #2  42.0 in  1280 / 1292
+11-21 13:53:58.119  5597  5839 V Robocol : received command: CMD_INIT_OP_MODE(11297) $Stop$Robot$
+11-21 13:53:58.129  5597  5904 D RobotCore: User runOpModeMethod exited
+11-21 13:53:58.140  5597  5904 V RobotCore: thread: ...terminating 'OpModeThread'
+11-21 13:53:58.148  5597  5876 D UsbResiliantWebcam|DelCaptureSession: stopCapture()...
+11-21 13:53:58.148  5597  5876 D UsbResiliantWebcam|DelCaptureSequence: undoStreaming()...
+11-21 13:53:58.149  5597  5876 D UvcApiCaptureSession: stopCapture()...
+11-21 13:53:58.149  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:53:58.149  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:53:58.149  5597  5876 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:53:58.149  5597  5876 D UvcStream: [stream.cpp:1543] cancelling extant transfers
+11-21 13:53:58.173  5597  5842 V Robocol : sending CMD_STREAM_CHANGE(11582), attempt: 0
+11-21 13:53:58.188  5597  5876 D Uvc     : [stream.cpp:1472] (waitForAllTransfers(waiting for cancelled transfers))...
+11-21 13:53:58.188  5597  5876 D UvcStream: [stream.cpp:1486] no extant active transfers: continuing
+11-21 13:53:58.188  5597  5876 D Uvc     : [stream.cpp:1472] ...()
+11-21 13:53:58.188  5597  5876 D Uvc     : [stream.cpp:1189] uvc_stream_handle::stopIsochronousStreaming()...
+11-21 13:53:58.188  5597  5876 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=0))...
+11-21 13:53:58.189  5597  5876 D UvcDevice: setInterfaceAltSetting(1,0)
+11-21 13:53:58.409  5597  5876 D UvcDevice: setInterfaceAltSetting(1,0) succeeded
+11-21 13:53:58.409  5597  5876 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 13:53:58.409  5597  5876 D Uvc     : [stream.cpp:1189] ...uvc_stream_handle::stopIsochronousStreaming() rc=0
+11-21 13:53:58.409  5597  5876 D UvcStream: [stream.cpp:1559] awakening user thread
+11-21 13:53:58.409  5597  5876 D UvcStream: [stream.cpp:1568] waiting for user callback thread to finish
+11-21 13:53:58.409  5597  5908 D UvcStream: [stream.cpp:1330] user callback thread stopped
+11-21 13:53:58.410  5597  5876 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:53:58.410  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:53:58.410  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:53:58.411  5597  5876 V UvcFrameCallback: destroy(hash=0x0935fe56)
+11-21 13:53:58.412  5597  5876 V UvcFrameCallbackData: destroy(pointer=0x77822f4400)
+11-21 13:53:58.414  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: enter...
+11-21 13:53:58.414  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: ...exit
+11-21 13:53:58.415  5597  5876 V UvcStreamHandle: destroy(pointer=0x7782341000)
+11-21 13:53:58.415  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:53:58.415  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:53:58.415  5597  5876 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:53:58.415  5597  5876 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:53:58.415  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:53:58.415  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:53:58.417  5597  5876 D Uvc     : [jni_streamhandle.cpp:200] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()...
+11-21 13:53:58.417  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: enter...
+11-21 13:53:58.417  5597  5876 D Uvc     : [stream.cpp:1585] uvc_stream_close()...
+11-21 13:53:58.417  5597  5876 D Uvc     : [streamhandle.cpp:45] uvc_stream_handle::~uvc_stream_handle()...
+11-21 13:53:58.417  5597  5876 D Uvc     : [streamhandle.cpp:66] uvc_stream_handle::releaseInterface()...
+11-21 13:53:58.417  5597  5876 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 13:53:58.417  5597  5876 D UvcDevice: releaseInterface(1)
+11-21 13:53:58.418  5597  5876 D UvcDevice: releaseInterface(1) succeeded
+11-21 13:53:58.419  5597  5876 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 13:53:58.419  5597  5876 D Uvc     : [streamhandle.cpp:66] ...uvc_stream_handle::releaseInterface()
+11-21 13:53:58.419  5597  5876 D Uvc     : [streamhandle.cpp:45] ...uvc_stream_handle::~uvc_stream_handle()
+11-21 13:53:58.419  5597  5876 D Uvc     : [stream.cpp:1585] ...uvc_stream_close()
+11-21 13:53:58.419  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: ...exit
+11-21 13:53:58.419  5597  5876 D Uvc     : [jni_streamhandle.cpp:200] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()
+11-21 13:53:58.420  5597  5876 V UvcApiCameraCaptureSequence: destroy(hash=0x0c463e18)
+11-21 13:53:58.420  5597  5907 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=1068
+11-21 13:53:58.420  5597  5876 D UvcApiCaptureSession: ...stopCapture()
+11-21 13:53:58.421  5597  5876 D UvcApiCaptureSession: doClose()...
+11-21 13:53:58.423  5597  5876 D UvcApiCaptureSession: ...doClose()
+11-21 13:53:58.424  5597  5876 D UsbResiliantWebcam|DelCaptureSequence: ...undoStreaming()
+11-21 13:53:58.425  5597  5876 V UsbResiliantWebcam|DelCaptureSequence: destroy(hash=0x0800338a)
+11-21 13:53:58.425  5597  5907 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=1068
+11-21 13:53:58.425  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...stopCapture()
+11-21 13:53:58.425  5597  6008 D UsbResiliantWebcam|DelCaptureSession: camera session is closed: Webcam(0DB557EF)
+11-21 13:53:58.425  5597  5876 D UsbResiliantWebcam|DelCaptureSession: doClose()...
+11-21 13:53:58.426  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...doClose()
+11-21 13:53:58.426  5597  6008 V UvcApiCaptureSession: destroy(hash=0x0e862dfb)
+11-21 13:53:58.427  5597  6008 D UvcApiCaptureSession: destructor...
+11-21 13:53:58.427  5597  5876 V UsbResiliantWebcam|DelCaptureSession: destroy(hash=0x08949b2c)
+11-21 13:53:58.427  5597  6008 D UvcApiCaptureSession: ...destructor
+11-21 13:53:58.427  5597  5876 D UsbResiliantWebcam|DelCaptureSession: destructor()...
+11-21 13:53:58.427  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...destructor()
+11-21 13:53:58.428  5597  5876 V CameraImpl: destroy(hash=0x07e58f00)
+11-21 13:53:58.428  5597  5876 D UsbResiliantWebcam: CameraImpl.destructor()...
+11-21 13:53:58.429  5597  5876 D UsbResiliantWebcam: externalDestructor()...
+11-21 13:53:58.430  5597  5876 V CameraImpl: destroy(hash=0x040c84ce)
+11-21 13:53:58.430  5597  6008 D CameraManager: camera reports closed: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 13:53:58.430  5597  5876 D UvcDeviceHandle: CameraImpl.destructor()...
+11-21 13:53:58.431  5597  5876 D UvcDeviceHandle: externalDestructor()...
+11-21 13:53:58.432  5597  5876 D UsbResiliantWebcam: changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 13:53:58.433  5597  5876 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 13:53:58.433  5597  5876 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 13:53:58.434  5597  5876 D UsbResiliantWebcam: ...changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 13:53:58.434  5597  5876 D UvcDeviceHandle: ...externalDestructor()
+11-21 13:53:58.434  5597  5876 V UvcDeviceHandle: destroy(pointer=0x778233a1c0)
+11-21 13:53:58.434  5597  5876 D UvcDeviceHandle: destructor...
+11-21 13:53:58.435  5597  5876 D Uvc     : [jni_devicehandle.cpp:86] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()...
+11-21 13:53:58.436  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: enter...
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:794] uvc_device_handle::~uvc_device_handle()...
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:762] uvc_device_handle::deconstruct()...
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:678] uvc_device_handle::stop()...
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:678] ...uvc_device_handle::stop()
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:787] uvc_device_handle::close()...
+11-21 13:53:58.436  5597  5876 E libusb  : [54.269952] [000016f4] libusb: error [do_close] Device handle closed while transfer was still being processed, but the device is still connected as far as we know
+11-21 13:53:58.436  5597  5876 E libusb  : [54.270062] [000016f4] libusb: error [do_close] A cancellation hasn't even been scheduled on the transfer for which the device is closing
+11-21 13:53:58.436  5597  5876 D Uvc     : [libuvc_internal.h:787] ...uvc_device_handle::close()
+11-21 13:53:58.437  5597  5876 D Uvc     : [libuvc_internal.h:762] ...uvc_device_handle::deconstruct()
+11-21 13:53:58.437  5597  5876 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 13:53:58.437  5597  5876 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 13:53:58.437  5597  5876 D Uvc     : [libuvc_internal.h:794] ...uvc_device_handle::~uvc_device_handle()
+11-21 13:53:58.437  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: ...exit
+11-21 13:53:58.437  5597  5876 D Uvc     : [jni_devicehandle.cpp:86] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()
+11-21 13:53:58.437  5597  5876 V UvcDevice: destroy(pointer=0x7788766d40|/dev/bus/usb/003/004)
+11-21 13:53:58.438  5597  5876 D UsbDeviceConnectionJNI: close
+11-21 13:53:58.438  5597  5876 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 13:53:58.438  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 13:53:58.438  5597  5876 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 13:53:58.440  5597  5876 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 13:53:58.440  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 13:53:58.440  5597  5876 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 13:53:58.441  5597  5876 V LibUsbDevice: destroy(pointer=0x7782336cc0)
+11-21 13:53:58.441  5597  5876 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 13:53:58.441  5597  5876 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 13:53:58.441  5597  5876 D UvcDeviceHandle: ...destructor
+11-21 13:53:58.441  5597  5876 D UvcDeviceHandle: ...CameraImpl.destructor()
+11-21 13:53:58.442  5597  5876 D UsbResiliantWebcam: ...externalDestructor()
+11-21 13:53:58.442  5597  5876 V UsbResiliantWebcam: destroy(hash=0x01f29d93)
+11-21 13:53:58.442  5597  5876 D UsbResiliantWebcam: destructor()...
+11-21 13:53:58.442  5597  5876 D UsbResiliantWebcam: ...destructor()
+11-21 13:53:58.443  5597  5876 D UsbResiliantWebcam: ...CameraImpl.destructor()
+11-21 13:53:58.443  5597  5876 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-21 13:53:58.447  5597  5876 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Main_Auto.txt ********************
+11-21 13:53:58.457  5597  5876 D HardwareMap: Clearing which device instances have been retrieved
+11-21 13:53:58.457  5597  6009 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Main_Auto.txt
+11-21 13:53:58.457  5597  6009 I RobotCore: logging command line: exec logcat -d -T '11-21 13:53:11.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Main_Auto.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-21 13:53:58.461  5597  6012 V RobotCore: thread: 'OpModeThread' starting...
+11-21 13:53:58.493  5597  5842 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(11591), attempt: 0
+11-21 13:53:58.494  5597  5842 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(11593), attempt: 0

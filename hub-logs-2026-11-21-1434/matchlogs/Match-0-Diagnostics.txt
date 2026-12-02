@@ -1,0 +1,645 @@
+--------- beginning of main
+11-21 13:43:52.846  2320  2584 V Robocol : received command: CMD_SET_MATCH_NUMBER(17495) 0
+11-21 13:43:52.849  2320  2584 V Robocol : received command: CMD_INIT_OP_MODE(17496) Diagnostics
+11-21 13:43:52.868  2320  3640 V RobotCore: thread: ...terminating 'OpModeThread'
+11-21 13:43:52.872  2320  2606 I RobotCore: Attempting to switch to OpMode Diagnostics
+11-21 13:43:52.877  2320  2606 I RobotCore: ******************** START - OPMODE Diagnostics ********************
+11-21 13:43:52.956  2320  2606 D HardwareMap: Clearing which device instances have been retrieved
+11-21 13:43:52.959  2320  3691 V RobotCore: thread: 'OpModeThread' starting...
+11-21 13:43:52.965  2320  2632 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(52802), attempt: 0
+11-21 13:43:52.989  2320  3691 I I2C     : Automatically initializing I2C device BHI260IMU (BHI260 IMU on USB (embedded); module 173; bus 0; addr7=0x28)
+11-21 13:43:52.991  2320  3691 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-21 13:43:52.994  2320  3691 V BHI260IMU: Found BHI260AP IMU
+11-21 13:43:53.013  2320  3691 D BHI260IMU: Firmware version: 20
+11-21 13:43:53.026  2320  3691 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-21 13:43:53.029  2320  3691 V BHI260IMU: Found BHI260AP IMU
+11-21 13:43:53.047  2320  3691 D BHI260IMU: Firmware version: 20
+11-21 13:43:53.071  2320  3691 D AprilTagDetectorJNI: Creating 36h11 tag family
+11-21 13:43:53.071  2320  3691 D AprilTagDetectorJNI: Initializing april tag detector
+11-21 13:43:53.200  2320  3691 I System.out: OpenCvCameraBase ctor: EasyOpenCV version 1.7.3
+11-21 13:43:53.203  2320  3692 D CameraManager: doOpenCamera()...
+11-21 13:43:53.203  2320  3692 D CameraManager: requesting permission for camera: Webcam(0DB557EF)
+11-21 13:43:53.205  2320  2632 V Robocol : sending CMD_STREAM_CHANGE(52850), attempt: 0
+11-21 13:43:53.213  2320  3692 D WebcamNameImpl: requesting permission for /dev/bus/usb/003/004
+11-21 13:43:53.213  2320  3692 V WebcamNameImpl: asyncRequestUsbPermission()...
+11-21 13:43:53.216  2320  3692 D WebcamNameImpl: permission already available for /dev/bus/usb/003/004
+11-21 13:43:53.216  2320  3692 V WebcamNameImpl: ...asyncRequestUsbPermission()
+11-21 13:43:53.216  2320  3526 D WebcamNameImpl: permission for /dev/bus/usb/003/004=true
+11-21 13:43:53.216  2320  3692 D ContinuationSynchronizer: awaiting(camera open)...
+11-21 13:43:53.216  2320  3526 D CameraManager: permission granted for camera: Webcam(0DB557EF)
+11-21 13:43:53.217  2320  3526 D CameraManager: asyncOpenCamera(Webcam(0DB557EF))...
+11-21 13:43:53.217  2320  3526 D CameraManager: asyncOpenWebcam(Webcam(0DB557EF))...
+11-21 13:43:53.218  2320  3526 V UsbResiliantWebcam: construct(0x018831b0)
+11-21 13:43:53.218  2320  3526 D UsbResiliantWebcam: openAssumingPermission()...
+11-21 13:43:53.222  2320  3526 D UvcContext: found webcam: usbPath=/dev/bus/usb/003/004 vid=0x46D pid=0x8E5 serial=0DB557EF product=HD Pro Webcam C920
+11-21 13:43:53.222  2320  3526 D Uvc     : [jni_context.cpp:120] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()...
+11-21 13:43:53.222  2320  3526 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: enter...
+11-21 13:43:53.223  2320  3526 D libusb  : [255.820020] [00000dc6] libusb: debug [op_create] op_create: szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4
+11-21 13:43:53.223  2320  3526 D Uvc     : [device.cpp:613] uvc_create_uvc_device()...
+11-21 13:43:53.223  2320  3526 D Uvc     : [libuvc_internal.h:276] uvc_device::uvc_device()...
+11-21 13:43:53.223  2320  3526 D Uvc     : [libuvc_internal.h:305] acquired vid=1133 & pid=2277
+11-21 13:43:53.223  2320  3526 D Uvc     : [libuvc_internal.h:276] ...uvc_device::uvc_device()
+11-21 13:43:53.223  2320  3526 D Uvc     : [device.cpp:613] ...uvc_create_uvc_device() rc=0
+11-21 13:43:53.223  2320  3526 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: ...exit
+11-21 13:43:53.223  2320  3526 D Uvc     : [jni_context.cpp:120] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()
+11-21 13:43:53.224  2320  3526 V UvcDevice: construct(pointer=0x7776b70500|null)
+11-21 13:43:53.224  2320  3526 D Uvc     : [jni_device.cpp:108] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()...
+11-21 13:43:53.224  2320  3526 D Uvc     : [jni_device.cpp:108] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()
+11-21 13:43:53.224  2320  3526 V LibUsbDevice: construct(pointer=0x77883cbd80)
+11-21 13:43:53.225  2320  3526 D UvcContext: usb device is *not* UVC compatible, /dev/bus/usb/003/003
+11-21 13:43:53.230  2320  3526 D UvcDevice: open()...
+11-21 13:43:53.287  2320  3526 D Uvc     : [jni_device.cpp:50] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeSetUsbDeviceInfo()...
+11-21 13:43:53.287  2320  3526 D Uvc     : [jni_device.cpp:50] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeSetUsbDeviceInfo()
+11-21 13:43:53.288  2320  3526 D Uvc     : [jni_device.cpp:233] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle()...
+11-21 13:43:53.288  2320  3526 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle: enter...
+11-21 13:43:53.288  2320  3526 D Uvc     : [device.cpp:279] uvc_open()...
+11-21 13:43:53.288  2320  3526 D Uvc     : [libuvc_internal.h:286] uvc_device::open()...
+11-21 13:43:53.288  2320  3526 D libusb  : [255.884723] [00000dc6] libusb: debug [op_open] op_open: szUsbPath=/dev/bus/usb/003/004
+11-21 13:43:53.288  2320  3526 D Uvc     : [libuvc_internal.h:286] ...uvc_device::open() rc=0
+11-21 13:43:53.288  2320  3526 D Uvc     : [device.cpp:295] calling libusb_reset_device()...
+11-21 13:43:53.525  2320  2584 V Robocol : received command: CMD_RUN_OP_MODE(17515) Diagnostics
+11-21 13:43:53.565  2320  2632 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(52920), attempt: 0
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:303] ...libusb_reset_device() called
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:311] libusb_open() = 0
+11-21 13:43:54.565  2320  3526 D Uvc     : [libuvc_internal.h:658] uvc_device_handle::uvc_device_handle()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [libuvc_internal.h:658] ...uvc_device_handle::uvc_device_handle()
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:386] uvc_get_device_info()...
+11-21 13:43:54.565  2320  3526 D libusb  : [257.161968] [00000dc6] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:43:54.565  2320  3526 D libusb  : [257.162026] [00000dc6] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:986] uvc_scan_control()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1041] uvc_parse_vc_header()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1284] uvc_scan_streaming()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1340] uvc_parse_vs_input_header()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1340] ...uvc_parse_vs_input_header() rc=0
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1389] uvc_parse_vs_format_uncompressed()...
+11-21 13:43:54.565  2320  3526 D Uvc     : [device.cpp:1389] ...uvc_parse_vs_format_uncompressed() rc=0
+11-21 13:43:54.565  2320  3526 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1449] uvc_parse_vs_format_mjpeg()...
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1449] ...uvc_parse_vs_format_mjpeg() rc=0
+11-21 13:43:54.566  2320  3526 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1284] ...uvc_scan_streaming() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1041] ...uvc_parse_vc_header() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1083] uvc_parse_vc_input_terminal()...
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1083] ...uvc_parse_vc_input_terminal() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1156] uvc_parse_vc_processing_unit()...
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:1156] ...uvc_parse_vc_processing_unit() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:986] ...uvc_scan_control() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:386] ...uvc_get_device_info() rc=0
+11-21 13:43:54.566  2320  3526 D Uvc     : [device.cpp:326] claiming control interface 0
+11-21 13:43:54.566  2320  3526 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=0)...
+11-21 13:43:54.566  2320  3526 D UvcDevice: claimInterface(0)
+11-21 13:43:54.567  2320  3526 D UvcDevice: claimInterface(0) succeeded
+11-21 13:43:54.567  2320  3526 D Uvc     : [libuvc_internal.h:705] claimInterface(0) succeeded
+11-21 13:43:54.567  2320  3526 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:43:54.567  2320  3526 D Uvc     : [device.cpp:279] ...uvc_open() rc=0
+11-21 13:43:54.567  2320  3526 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle: ...exit
+11-21 13:43:54.567  2320  3526 D Uvc     : [jni_device.cpp:233] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeOpenDeviceHandle()
+11-21 13:43:54.568  2320  3526 V UvcDeviceHandle: construct(pointer=0x77881c6260)
+11-21 13:43:54.569  2320  3526 V CameraImpl: construct(0x03fc57ae)
+11-21 13:43:54.570  2320  3526 D UsbResiliantWebcam.InterveningStateCallback: onOpened() camera=CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))...
+11-21 13:43:54.571  2320  3526 D UsbResiliantWebcam: changeDelegatedCamera(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:43:54.571  2320  3526 D UvcApiFocusControl: isModeSupported(Auto)...
+11-21 13:43:54.571  2320  3526 D UvcApiFocusControl: ...isModeSupported(Auto): false
+11-21 13:43:54.572  2320  3526 D UvcApiFocusControl: isModeSupported(ContinuousAuto)...
+11-21 13:43:54.574  2320  3526 D UvcApiFocusControl: ...isModeSupported(ContinuousAuto): true
+11-21 13:43:54.574  2320  3526 D UvcApiFocusControl: isModeSupported(Macro)...
+11-21 13:43:54.575  2320  3526 D UvcApiFocusControl: ...isModeSupported(Macro): false
+11-21 13:43:54.575  2320  3526 D UvcApiFocusControl: isModeSupported(Infinity)...
+11-21 13:43:54.576  2320  3526 D UvcApiFocusControl: ...isModeSupported(Infinity): false
+11-21 13:43:54.576  2320  3526 D UvcApiFocusControl: isModeSupported(Fixed)...
+11-21 13:43:54.576  2320  3526 D UvcApiFocusControl: ...isModeSupported(Fixed): true
+11-21 13:43:54.577  2320  3526 D UvcApiFocusControl: isFocusLengthSupported...
+11-21 13:43:54.577  2320  3526 D UvcApiFocusControl: ...isFocusLengthSupported: true
+11-21 13:43:54.577  2320  3526 D UvcApiFocusControl: getMinFocusLength()...
+11-21 13:43:54.578  2320  3526 D UvcApiFocusControl: ...getMinFocusLength(): 0.0
+11-21 13:43:54.578  2320  3526 D UvcApiFocusControl: getMaxFocusLength()...
+11-21 13:43:54.579  2320  3526 D UvcApiFocusControl: ...getMaxFocusLength(): 250.0
+11-21 13:43:54.579  2320  3526 D UvcApiFocusControl: getFocusLength()...
+11-21 13:43:54.580  2320  3526 D UvcDeviceHandle: [jni_devicehandle.cpp:1068] focusLength=0
+11-21 13:43:54.581  2320  3526 D UvcApiFocusControl: ...getFocusLength(): 0.0
+11-21 13:43:54.585  2320  3526 D CachingExposureControl: onCameraChanged(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:43:54.585  2320  3526 D UvcApiExposureControl: isModeSupported(Auto)...
+11-21 13:43:54.586  2320  3526 D UvcApiExposureControl: ...isModeSupported(Auto): false
+11-21 13:43:54.587  2320  3526 D UvcApiExposureControl: isModeSupported(ContinuousAuto)...
+11-21 13:43:54.588  2320  3526 D UvcApiExposureControl: ...isModeSupported(ContinuousAuto): false
+11-21 13:43:54.588  2320  3526 D UvcApiExposureControl: isModeSupported(Manual)...
+11-21 13:43:54.589  2320  3526 D UvcApiExposureControl: ...isModeSupported(Manual): true
+11-21 13:43:54.589  2320  3526 D UvcApiExposureControl: isModeSupported(ShutterPriority)...
+11-21 13:43:54.590  2320  3526 D UvcApiExposureControl: ...isModeSupported(ShutterPriority): false
+11-21 13:43:54.590  2320  3526 D UvcApiExposureControl: isModeSupported(AperturePriority)...
+11-21 13:43:54.591  2320  3526 D UvcApiExposureControl: ...isModeSupported(AperturePriority): true
+11-21 13:43:54.591  2320  3526 D UvcApiExposureControl: isExposureSupported()...
+11-21 13:43:54.591  2320  3526 D UvcApiExposureControl: ...isExposureSupported(): true
+11-21 13:43:54.591  2320  3526 D UvcApiExposureControl: getMinExposure(NANOSECONDS)...
+11-21 13:43:54.592  2320  3526 D Uvc     : [jni_devicehandle.cpp:654] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinExposure()...
+11-21 13:43:54.592  2320  3526 D Uvc     : [jni_devicehandle.cpp:654] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinExposure()
+11-21 13:43:54.592  2320  3526 D UvcApiExposureControl: ...getMinExposure(NANOSECONDS): 300000
+11-21 13:43:54.592  2320  3526 D UvcApiExposureControl: getMaxExposure(NANOSECONDS)...
+11-21 13:43:54.593  2320  3526 D UvcApiExposureControl: ...getMaxExposure(NANOSECONDS): 204700000
+11-21 13:43:54.593  2320  3526 D UvcApiExposureControl: getMode()...
+11-21 13:43:54.593  2320  3526 D Uvc     : [jni_devicehandle.cpp:502] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetExposureModeId()...
+11-21 13:43:54.594  2320  3526 D Uvc     : [jni_devicehandle.cpp:502] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetExposureModeId()
+11-21 13:43:54.594  2320  3526 D UvcApiExposureControl: ...getMode(): AperturePriority
+11-21 13:43:54.595  2320  3526 D CachingExposureControl: ...onCameraChanged(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:43:54.595  2320  3526 D UvcApiPtzControl: getMinZoom()...
+11-21 13:43:54.595  2320  3526 D UvcApiPtzControl: ...getMinZoom(): 100
+11-21 13:43:54.596  2320  3526 D UvcApiPtzControl: getMaxZoom()...
+11-21 13:43:54.596  2320  3526 D UvcApiPtzControl: ...getMaxZoom(): 500
+11-21 13:43:54.596  2320  3526 D UvcApiPtzControl: getMinPanTilt()...
+11-21 13:43:54.597  2320  3526 D UvcApiPtzControl: ...getMinPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@3bc894f
+11-21 13:43:54.597  2320  3526 D UvcApiPtzControl: getMaxPanTilt()...
+11-21 13:43:54.598  2320  3526 D UvcApiPtzControl: ...getMaxPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@b36b8dc
+11-21 13:43:54.598  2320  3526 D UvcApiPtzControl: getZoom()...
+11-21 13:43:54.599  2320  3526 D UvcApiPtzControl: ...getZoom(): 100
+11-21 13:43:54.599  2320  3526 D UvcApiPtzControl: getPanTilt()...
+11-21 13:43:54.599  2320  3526 D UvcApiPtzControl: ...getPanTilt(): org.firstinspires.ftc.robotcore.external.hardware.camera.controls.PtzControl$PanTiltHolder@8c7ede5
+11-21 13:43:54.600  2320  3526 D UvcApiGainControl: getMinGain()...
+11-21 13:43:54.600  2320  3526 D Uvc     : [jni_devicehandle.cpp:903] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinGain()...
+11-21 13:43:54.600  2320  3526 D Uvc     : [jni_devicehandle.cpp:903] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinGain()
+11-21 13:43:54.600  2320  3526 D UvcApiGainControl: ...getMinGain(): 0
+11-21 13:43:54.600  2320  3526 D UvcApiGainControl: getMaxGain()...
+11-21 13:43:54.601  2320  3526 D Uvc     : [jni_devicehandle.cpp:926] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxGain()...
+11-21 13:43:54.601  2320  3526 D Uvc     : [jni_devicehandle.cpp:926] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxGain()
+11-21 13:43:54.601  2320  3526 D UvcApiGainControl: ...getMaxGain(): 255
+11-21 13:43:54.601  2320  3526 D UvcApiGainControl: getGain()...
+11-21 13:43:54.601  2320  3526 D Uvc     : [jni_devicehandle.cpp:949] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetGain()...
+11-21 13:43:54.603  2320  3526 D Uvc     : [jni_devicehandle.cpp:949] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetGain()
+11-21 13:43:54.603  2320  3526 D UvcApiGainControl: ...getGain(): 0
+11-21 13:43:54.603  2320  3526 D UvcApiWhiteBalanceControl: getMinWhiteBalanceTemperature()...
+11-21 13:43:54.603  2320  3526 D Uvc     : [jni_devicehandle.cpp:735] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinWhiteBalanceTemperature()...
+11-21 13:43:54.604  2320  3526 D Uvc     : [jni_devicehandle.cpp:735] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMinWhiteBalanceTemperature()
+11-21 13:43:54.605  2320  3526 D UvcApiWhiteBalanceControl: ...getMinWhiteBalanceTemperature(): 2000
+11-21 13:43:54.605  2320  3526 D UvcApiWhiteBalanceControl: getMaxWhiteBalanceTemperature()...
+11-21 13:43:54.605  2320  3526 D Uvc     : [jni_devicehandle.cpp:757] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxWhiteBalanceTemperature()...
+11-21 13:43:54.605  2320  3526 D Uvc     : [jni_devicehandle.cpp:757] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetMaxWhiteBalanceTemperature()
+11-21 13:43:54.606  2320  3526 D UvcApiWhiteBalanceControl: ...getMaxWhiteBalanceTemperature(): 6500
+11-21 13:43:54.606  2320  3526 D UvcApiWhiteBalanceControl: getWhiteBalanceTemperature()...
+11-21 13:43:54.606  2320  3526 D Uvc     : [jni_devicehandle.cpp:802] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetWhiteBalanceTemperature()...
+11-21 13:43:54.607  2320  3526 D Uvc     : [jni_devicehandle.cpp:802] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetWhiteBalanceTemperature()
+11-21 13:43:54.607  2320  3526 D UvcApiWhiteBalanceControl: ...getWhiteBalanceTemperature(): 4000
+11-21 13:43:54.607  2320  3526 D UsbResiliantWebcam: ...changeDelegatedCamera(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:43:54.608  2320  3526 D UsbResiliantWebcam: openSelfAndReport()...
+11-21 13:43:54.608  2320  3526 V CameraImpl: construct(0x0bba40ba)
+11-21 13:43:54.609  2320  3526 D UsbResiliantWebcam: ...openSelfAndReport()
+11-21 13:43:54.609  2320  3526 D UsbResiliantWebcam.InterveningStateCallback: ...onOpened() camera=CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))
+11-21 13:43:54.610  2320  3526 D UvcDevice: ...open()
+11-21 13:43:54.610  2320  3526 D UsbResiliantWebcam: ...openAssumingPermission()
+11-21 13:43:54.610  2320  3693 D CameraManager: camera reports opened: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 13:43:54.610  2320  3526 D CameraManager: ...asyncOpenWebcam(Webcam(0DB557EF))
+11-21 13:43:54.610  2320  3526 D CameraManager: ...asyncOpenCamera(Webcam(0DB557EF))
+11-21 13:43:54.610  2320  3693 D ContinuationSynchronizer: finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))...
+11-21 13:43:54.611  2320  3692 D ContinuationSynchronizer: ...awaiting(camera open)
+11-21 13:43:54.611  2320  3692 D CameraManager: ...doOpenCamera()
+11-21 13:43:54.611  2320  3693 D ContinuationSynchronizer: ...finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))
+11-21 13:43:54.614  2320  3692 D UvcContext: found webcam: usbPath=/dev/bus/usb/003/004 vid=0x46D pid=0x8E5 serial=0DB557EF product=HD Pro Webcam C920
+11-21 13:43:54.614  2320  3692 D Uvc     : [jni_context.cpp:120] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()...
+11-21 13:43:54.614  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: enter...
+11-21 13:43:54.616  2320  3692 D libusb  : [257.212547] [00000e6c] libusb: debug [op_create] op_create: szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4
+11-21 13:43:54.616  2320  3692 D Uvc     : [device.cpp:613] uvc_create_uvc_device()...
+11-21 13:43:54.616  2320  3692 D Uvc     : [libuvc_internal.h:276] uvc_device::uvc_device()...
+11-21 13:43:54.616  2320  3692 D Uvc     : [libuvc_internal.h:305] acquired vid=1133 & pid=2277
+11-21 13:43:54.616  2320  3692 D Uvc     : [libuvc_internal.h:276] ...uvc_device::uvc_device()
+11-21 13:43:54.616  2320  3692 D Uvc     : [device.cpp:613] ...uvc_create_uvc_device() rc=0
+11-21 13:43:54.616  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: ...exit
+11-21 13:43:54.616  2320  3692 D Uvc     : [jni_context.cpp:120] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()
+11-21 13:43:54.616  2320  3692 V UvcDevice: construct(pointer=0x77823140c0|null)
+11-21 13:43:54.616  2320  3692 D Uvc     : [jni_device.cpp:108] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()...
+11-21 13:43:54.617  2320  3692 D Uvc     : [jni_device.cpp:108] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()
+11-21 13:43:54.617  2320  3692 V LibUsbDevice: construct(pointer=0x77883cbd80)
+11-21 13:43:54.617  2320  3692 D UvcContext: usb device is *not* UVC compatible, /dev/bus/usb/003/003
+11-21 13:43:54.618  2320  3692 V UvcApiCameraCharacteristicsBuilder: construct(0x07e486c8)
+11-21 13:43:54.618  2320  3692 D Uvc     : [jni_device.cpp:290] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()...
+11-21 13:43:54.618  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: enter...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:386] uvc_get_device_info()...
+11-21 13:43:54.618  2320  3692 D libusb  : [257.214854] [00000e6c] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:43:54.618  2320  3692 D libusb  : [257.214903] [00000e6c] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:986] uvc_scan_control()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1041] uvc_parse_vc_header()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1284] uvc_scan_streaming()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1340] uvc_parse_vs_input_header()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1340] ...uvc_parse_vs_input_header() rc=0
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1389] uvc_parse_vs_format_uncompressed()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1389] ...uvc_parse_vs_format_uncompressed() rc=0
+11-21 13:43:54.618  2320  3692 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1449] uvc_parse_vs_format_mjpeg()...
+11-21 13:43:54.618  2320  3692 D Uvc     : [device.cpp:1449] ...uvc_parse_vs_format_mjpeg() rc=0
+11-21 13:43:54.619  2320  3692 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1284] ...uvc_scan_streaming() rc=0
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1041] ...uvc_parse_vc_header() rc=0
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1083] uvc_parse_vc_input_terminal()...
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1083] ...uvc_parse_vc_input_terminal() rc=0
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1156] uvc_parse_vc_processing_unit()...
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:1156] ...uvc_parse_vc_processing_unit() rc=0
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:986] ...uvc_scan_control() rc=0
+11-21 13:43:54.619  2320  3692 D Uvc     : [device.cpp:386] ...uvc_get_device_info() rc=0
+11-21 13:43:54.619  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: ...exit
+11-21 13:43:54.619  2320  3692 D Uvc     : [jni_device.cpp:290] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()
+11-21 13:43:54.619  2320  3692 V UvcDeviceInfo: construct(pointer=0x7782325340)
+11-21 13:43:54.620  2320  3692 V UvcStreamingInterface: construct(pointer=0x77823141c0)
+11-21 13:43:54.662  2320  3692 V UvcStreamingInterface: destroy(pointer=0x77823141c0)
+11-21 13:43:54.662  2320  3692 V UvcDeviceInfo: destroy(pointer=0x7782325340)
+11-21 13:43:54.662  2320  3692 D Uvc     : [jni_deviceinfo.cpp:63] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()...
+11-21 13:43:54.662  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: enter...
+11-21 13:43:54.662  2320  3692 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 13:43:54.662  2320  3692 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 13:43:54.662  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: ...exit
+11-21 13:43:54.662  2320  3692 D Uvc     : [jni_deviceinfo.cpp:63] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()
+11-21 13:43:54.662  2320  3692 V UvcApiCameraCharacteristicsBuilder: destroy(hash=0x07e486c8)
+11-21 13:43:54.663  2320  3692 V UvcDevice: destroy(pointer=0x77823140c0|/dev/bus/usb/003/004)
+11-21 13:43:54.663  2320  3692 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 13:43:54.663  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 13:43:54.663  2320  3692 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 13:43:54.663  2320  3692 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 13:43:54.663  2320  3692 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 13:43:54.663  2320  3692 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 13:43:54.664  2320  3692 V LibUsbDevice: destroy(pointer=0x77883cbd80)
+11-21 13:43:54.664  2320  3692 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 13:43:54.664  2320  3692 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 13:43:54.666  2320  3692 D CameraCalibrationManager: CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:43:54.667  2320  3692 D CameraCalibrationManager: getCameraCalibration(): CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:43:54.670  2320  3692 D UsbResiliantWebcam: createCaptureSession()...
+11-21 13:43:54.670  2320  3692 V DelCaptureSession: construct(0x040e8361)
+11-21 13:43:54.671  2320  3692 D UsbResiliantWebcam|DelCaptureSession: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:43:54.671  2320  3692 D UsbResiliantWebcam|DelCaptureSession: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:43:54.673  2320  3692 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:43:54.674  2320  3692 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:43:54.674  2320  3692 D UsbResiliantWebcam: ...createCaptureSession()
+11-21 13:43:54.674  2320  2661 D UsbResiliantWebcam|DelCaptureSession: startCapture()...
+11-21 13:43:54.674  2320  2661 V DelCaptureSequence: construct(0x043bae86)
+11-21 13:43:54.675  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:43:54.676  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: pauseStreaming(Stopped)...
+11-21 13:43:54.676  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: ...pauseStreaming(Stopped)
+11-21 13:43:54.676  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: resumeStreaming(Stopped)...
+11-21 13:43:54.676  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: ...resumeStreaming(Stopped)
+11-21 13:43:54.677  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:43:54.677  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: startStreaming(Stopped)...
+11-21 13:43:54.677  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: doStreaming()...
+11-21 13:43:54.677  2320  2661 V UvcApiCaptureSession: construct(0x0e3a5347)
+11-21 13:43:54.678  2320  3693 D UsbResiliantWebcam|DelCaptureSession: camera session is configured: Webcam(0DB557EF)
+11-21 13:43:54.678  2320  2661 V UvcApiCameraCaptureSequence: construct(0x041f4774)
+11-21 13:43:54.679  2320  2661 D UvcDeviceHandle: getStreamControl(640x480 30)...
+11-21 13:43:54.679  2320  2661 V UvcStreamCtrl: construct(0x00cef49d)
+11-21 13:43:54.679  2320  2661 D Uvc     : [jni_devicehandle.cpp:114] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()...
+11-21 13:43:54.679  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: enter...
+11-21 13:43:54.679  2320  2661 D Uvc     : [stream.cpp:373] uvc_get_stream_ctrl_format_size()...
+11-21 13:43:54.679  2320  2661 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:43:54.680  2320  2661 D UvcDevice: claimInterface(1)
+11-21 13:43:54.680  2320  2661 D UvcDevice: claimInterface(1) succeeded
+11-21 13:43:54.680  2320  2661 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:43:54.680  2320  2661 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:43:54.680  2320  2661 D UvcStream: [stream.cpp:412] 640x480 30fps
+11-21 13:43:54.680  2320  2661 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:43:54.680  2320  2661 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:43:54.680  2320  2661 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 13:43:54.681  2320  2661 D UvcDevice: releaseInterface(1)
+11-21 13:43:54.681  2320  2661 D UvcDevice: releaseInterface(1) succeeded
+11-21 13:43:54.681  2320  2661 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 13:43:54.681  2320  2661 D Uvc     : [stream.cpp:523] uvc_probe_stream_ctrl()...
+11-21 13:43:54.681  2320  2661 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:43:54.681  2320  2661 D UvcDevice: claimInterface(1)
+11-21 13:43:54.682  2320  2661 D UvcDevice: claimInterface(1) succeeded
+11-21 13:43:54.682  2320  2661 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:43:54.682  2320  2661 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:523] ...uvc_probe_stream_ctrl() rc=0
+11-21 13:43:54.682  2320  2661 D Uvc     : [stream.cpp:373] ...uvc_get_stream_ctrl_format_size() rc=0
+11-21 13:43:54.682  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: ...exit
+11-21 13:43:54.682  2320  2661 D Uvc     : [jni_devicehandle.cpp:114] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()
+11-21 13:43:54.683  2320  2661 D UvcDeviceHandle: ...getStreamControl(640x480 30)
+11-21 13:43:54.683  2320  2661 D Uvc     : [jni_streamcontrol.cpp:101] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()...
+11-21 13:43:54.683  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: enter...
+11-21 13:43:54.683  2320  2661 D Uvc     : [devicehandle.cpp:46] uvc_device_handle::openStreamControl()...
+11-21 13:43:54.683  2320  2661 D Uvc     : [streamhandle.cpp:58] uvc_stream_handle::claimInterface()...
+11-21 13:43:54.683  2320  2661 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:43:54.683  2320  2661 D UvcDevice: claimInterface(1)
+11-21 13:43:54.683  2320  2661 D UvcDevice: claimInterface(1) succeeded
+11-21 13:43:54.683  2320  2661 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:43:54.683  2320  2661 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:43:54.683  2320  2661 D Uvc     : [streamhandle.cpp:58] ...uvc_stream_handle::claimInterface() rc=0
+11-21 13:43:54.683  2320  2661 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:43:54.684  2320  2661 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:43:54.684  2320  2661 D Uvc     : [devicehandle.cpp:46] ...uvc_device_handle::openStreamControl() rc=0
+11-21 13:43:54.684  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: ...exit
+11-21 13:43:54.684  2320  2661 D Uvc     : [jni_streamcontrol.cpp:101] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()
+11-21 13:43:54.684  2320  2661 V UvcStreamHandle: construct(pointer=0x7782243000)
+11-21 13:43:54.684  2320  2661 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:43:54.684  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:43:54.684  2320  2661 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:43:54.684  2320  2661 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:43:54.684  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:43:54.684  2320  2661 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:43:54.685  2320  2661 V UvcFrameCallback: construct(0x05142d12)
+11-21 13:43:54.685  2320  2661 V UvcFrameCallbackData: construct(pointer=0x77823007a0)
+11-21 13:43:54.685  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: enter...
+11-21 13:43:54.685  2320  2661 D Uvc     : [stream.cpp:970] uvc_stream_start_bandwidth()...
+11-21 13:43:54.685  2320  2661 D Uvc     : [stream.cpp:1173] uvc_stream_handle::startIsochronousStreaming()...
+11-21 13:43:54.685  2320  2661 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=6))...
+11-21 13:43:54.686  2320  2661 D UvcDevice: setInterfaceAltSetting(1,6)
+11-21 13:43:55.284  2320  2661 D UvcDevice: setInterfaceAltSetting(1,6) succeeded
+11-21 13:43:55.284  2320  2661 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 13:43:55.284  2320  2661 D Uvc     : [stream.cpp:1173] ...uvc_stream_handle::startIsochronousStreaming() rc=0
+11-21 13:43:55.284  2320  2661 D Uvc     : [stream.cpp:1201] uvc_stream_handle::startUserCallbackThread()...
+11-21 13:43:55.284  2320  3694 D UvcStream: [stream.cpp:1265] User Callback thread started
+11-21 13:43:55.284  2320  2661 D Uvc     : [stream.cpp:1201] ...uvc_stream_handle::startUserCallbackThread() rc=0
+11-21 13:43:55.284  2320  2661 D Uvc     : [stream.cpp:1221] uvc_stream_handle::submitTransfers()...
+11-21 13:43:55.285  2320  2661 D Uvc     : [stream.cpp:1221] ...uvc_stream_handle::submitTransfers() rc=0
+11-21 13:43:55.285  2320  2661 D Uvc     : [stream.cpp:970] ...uvc_stream_start_bandwidth() rc=0
+11-21 13:43:55.285  2320  2661 D UvcStreamHandle: [jni_streamhandle.cpp:150] successfully started streaming
+11-21 13:43:55.285  2320  2661 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: ...exit
+11-21 13:43:55.286  2320  2661 V UvcStreamCtrl: destroy(pointer=0x7782314380)
+11-21 13:43:55.286  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: ...doStreaming()
+11-21 13:43:55.286  2320  2661 D UsbResiliantWebcam|DelCaptureSequence: ...startStreaming(Stopped)
+11-21 13:43:55.286  2320  2661 D UsbResiliantWebcam|DelCaptureSession: ...startCapture()
+11-21 13:43:55.286  2320  2661 I System.out: OpenCvWebcam: onConfigured
+11-21 13:43:55.286  2320  3692 I System.out: OpenCvWebcam: streaming started
+11-21 13:43:55.291  2320  3691 D CachingExposureControl: isModeSupported(Manual)...
+11-21 13:43:55.291  2320  3691 D CachingExposureControl: ...isModeSupported(Manual): true
+11-21 13:43:55.291  2320  3691 D UvcApiExposureControl: setMode(Manual)...
+11-21 13:43:55.292  2320  3691 D UvcApiExposureControl: ...setMode(Manual): true
+11-21 13:43:55.292  2320  3691 D UvcApiExposureControl: setExposure(10 MILLISECONDS)...
+11-21 13:43:55.293  2320  3691 D UvcApiExposureControl: ...setExposure(10 MILLISECONDS): true
+11-21 13:43:55.293  2320  2601 D UvcStream: [stream.cpp:729] this is the UVC processTransfer() stream processing thread
+11-21 13:43:55.293  2320  3691 D UvcApiGainControl: setGain(250)...
+11-21 13:43:55.294  2320  3691 D UvcApiGainControl: ...setGain(250): true
+11-21 13:43:55.294  2320  3691 D UvcApiFocusControl: setMode(Fixed)...
+11-21 13:43:55.295  2320  3691 D UvcApiFocusControl: ...setMode(Fixed): true
+11-21 13:43:55.296  2320  3691 D UvcApiFocusControl: setFocusLength(0.0)...
+11-21 13:43:55.296  2320  3691 D UvcApiFocusControl: ...setFocusLength(0.0): true
+11-21 13:43:55.327  2320  3694 D AprilTagProcessorImpl: User did not provide a camera calibration; but we DO have a built in calibration we can use.
+11-21 13:43:55.327  2320  3694 D AprilTagProcessorImpl:  [640x480] (NOT scaled) VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5)
+11-21 13:43:55.327  2320  3694 D AprilTagProcessorImpl: fx=622.001 fy=622.001 cx=319.803 cy=241.251
+11-21 13:44:30.274  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:44:30.277  2320  2601 D UvcStream: [stream.cpp:666] frame=1050: previous frame failed to send EOF
+11-21 13:44:30.309  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:44:30.313  2320  2601 D UvcStream: [stream.cpp:666] frame=1051: previous frame failed to send EOF
+11-21 13:45:00.397  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:00.405  2320  2601 D UvcStream: [stream.cpp:666] frame=1954: previous frame failed to send EOF
+11-21 13:45:13.029  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.037  2320  2601 D UvcStream: [stream.cpp:666] frame=2333: previous frame failed to send EOF
+11-21 13:45:13.061  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.073  2320  2601 D UvcStream: [stream.cpp:666] frame=2334: previous frame failed to send EOF
+11-21 13:45:13.229  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.237  2320  2601 D UvcStream: [stream.cpp:666] frame=2339: previous frame failed to send EOF
+11-21 13:45:13.261  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.273  2320  2601 D UvcStream: [stream.cpp:666] frame=2340: previous frame failed to send EOF
+11-21 13:45:13.361  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.369  2320  2601 D UvcStream: [stream.cpp:666] frame=2343: previous frame failed to send EOF
+11-21 13:45:13.393  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.405  2320  2601 D UvcStream: [stream.cpp:666] frame=2344: previous frame failed to send EOF
+11-21 13:45:13.493  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.505  2320  2601 D UvcStream: [stream.cpp:666] frame=2347: previous frame failed to send EOF
+11-21 13:45:13.529  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.537  2320  2601 D UvcStream: [stream.cpp:666] frame=2348: previous frame failed to send EOF
+11-21 13:45:13.630  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.639  2320  2601 D UvcStream: [stream.cpp:666] frame=2351: previous frame failed to send EOF
+11-21 13:45:13.661  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.669  2320  2601 D UvcStream: [stream.cpp:666] frame=2352: previous frame failed to send EOF
+11-21 13:45:13.761  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.769  2320  2601 D UvcStream: [stream.cpp:666] frame=2355: previous frame failed to send EOF
+11-21 13:45:13.793  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.805  2320  2601 D UvcStream: [stream.cpp:666] frame=2356: previous frame failed to send EOF
+11-21 13:45:13.925  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:13.937  2320  2601 D UvcStream: [stream.cpp:666] frame=2360: previous frame failed to send EOF
+11-21 13:45:14.361  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:14.373  2320  2601 D UvcStream: [stream.cpp:666] frame=2373: previous frame failed to send EOF
+11-21 13:45:30.121  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:30.129  2320  2601 D UvcStream: [stream.cpp:666] frame=2846: previous frame failed to send EOF
+11-21 13:45:30.153  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:30.161  2320  2601 D UvcStream: [stream.cpp:666] frame=2847: previous frame failed to send EOF
+11-21 13:45:30.189  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:30.193  2320  2601 D UvcStream: [stream.cpp:666] frame=2848: previous frame failed to send EOF
+11-21 13:45:30.221  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:30.229  2320  2601 D UvcStream: [stream.cpp:666] frame=2849: previous frame failed to send EOF
+11-21 13:45:30.257  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:30.261  2320  2601 D UvcStream: [stream.cpp:666] frame=2850: previous frame failed to send EOF
+11-21 13:45:31.557  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:31.565  2320  2601 D UvcStream: [stream.cpp:666] frame=2889: previous frame failed to send EOF
+11-21 13:45:31.589  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:31.601  2320  2601 D UvcStream: [stream.cpp:666] frame=2890: previous frame failed to send EOF
+11-21 13:45:49.017  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:49.025  2320  2601 D UvcStream: [stream.cpp:666] frame=3413: previous frame failed to send EOF
+11-21 13:45:49.049  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:49.065  2320  2601 D UvcStream: [stream.cpp:666] frame=3414: previous frame failed to send EOF
+11-21 13:45:51.085  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:51.097  2320  2601 D UvcStream: [stream.cpp:666] frame=3475: previous frame failed to send EOF
+11-21 13:45:51.617  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:51.621  2320  2601 D UvcStream: [stream.cpp:666] frame=3491: previous frame failed to send EOF
+11-21 13:45:51.653  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:51.653  2320  2601 D UvcStream: [stream.cpp:666] frame=3492: previous frame failed to send EOF
+11-21 13:45:51.717  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:51.721  2320  2601 D UvcStream: [stream.cpp:666] frame=3494: previous frame failed to send EOF
+11-21 13:45:51.749  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:51.757  2320  2601 D UvcStream: [stream.cpp:666] frame=3495: previous frame failed to send EOF
+11-21 13:45:54.349  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:54.353  2320  2601 D UvcStream: [stream.cpp:666] frame=3573: previous frame failed to send EOF
+11-21 13:45:54.381  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:54.389  2320  2601 D UvcStream: [stream.cpp:666] frame=3574: previous frame failed to send EOF
+11-21 13:45:55.681  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:55.689  2320  2601 D UvcStream: [stream.cpp:666] frame=3613: previous frame failed to send EOF
+11-21 13:45:55.713  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:55.725  2320  2601 D UvcStream: [stream.cpp:666] frame=3614: previous frame failed to send EOF
+11-21 13:45:57.213  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.217  2320  2601 D UvcStream: [stream.cpp:666] frame=3659: previous frame failed to send EOF
+11-21 13:45:57.249  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.253  2320  2601 D UvcStream: [stream.cpp:666] frame=3660: previous frame failed to send EOF
+11-21 13:45:57.349  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.353  2320  2601 D UvcStream: [stream.cpp:666] frame=3663: previous frame failed to send EOF
+11-21 13:45:57.381  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.390  2320  2601 D UvcStream: [stream.cpp:666] frame=3664: previous frame failed to send EOF
+11-21 13:45:57.813  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.817  2320  2601 D UvcStream: [stream.cpp:666] frame=3677: previous frame failed to send EOF
+11-21 13:45:57.845  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:57.853  2320  2601 D UvcStream: [stream.cpp:666] frame=3678: previous frame failed to send EOF
+11-21 13:45:58.345  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:58.353  2320  2601 D UvcStream: [stream.cpp:666] frame=3693: previous frame failed to send EOF
+11-21 13:45:58.381  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:58.385  2320  2601 D UvcStream: [stream.cpp:666] frame=3694: previous frame failed to send EOF
+11-21 13:45:59.613  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:59.617  2320  2601 D UvcStream: [stream.cpp:666] frame=3731: previous frame failed to send EOF
+11-21 13:45:59.645  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:45:59.653  2320  2601 D UvcStream: [stream.cpp:666] frame=3732: previous frame failed to send EOF
+11-21 13:46:01.213  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:01.225  2320  2601 D UvcStream: [stream.cpp:666] frame=3779: previous frame failed to send EOF
+11-21 13:46:01.245  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:01.261  2320  2601 D UvcStream: [stream.cpp:666] frame=3780: previous frame failed to send EOF
+11-21 13:46:02.381  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:02.393  2320  2601 D UvcStream: [stream.cpp:666] frame=3814: previous frame failed to send EOF
+11-21 13:46:03.045  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:03.049  2320  2601 D UvcStream: [stream.cpp:666] frame=3834: previous frame failed to send EOF
+11-21 13:46:08.245  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:08.257  2320  2601 D UvcStream: [stream.cpp:666] frame=3990: previous frame failed to send EOF
+11-21 13:46:08.277  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:08.293  2320  2601 D UvcStream: [stream.cpp:666] frame=3991: previous frame failed to send EOF
+11-21 13:46:09.245  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:09.253  2320  2601 D UvcStream: [stream.cpp:666] frame=4020: previous frame failed to send EOF
+11-21 13:46:12.645  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:12.653  2320  2601 D UvcStream: [stream.cpp:666] frame=4122: previous frame failed to send EOF
+11-21 13:46:12.677  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:12.693  2320  2601 D UvcStream: [stream.cpp:666] frame=4123: previous frame failed to send EOF
+11-21 13:46:14.309  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:14.317  2320  2601 D UvcStream: [stream.cpp:666] frame=4172: previous frame failed to send EOF
+11-21 13:46:14.345  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:14.357  2320  2601 D UvcStream: [stream.cpp:666] frame=4173: previous frame failed to send EOF
+11-21 13:46:22.609  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:22.613  2320  2601 D UvcStream: [stream.cpp:666] frame=4421: previous frame failed to send EOF
+11-21 13:46:22.641  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:22.649  2320  2601 D UvcStream: [stream.cpp:666] frame=4422: previous frame failed to send EOF
+11-21 13:46:24.473  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:24.481  2320  2601 D UvcStream: [stream.cpp:666] frame=4477: previous frame failed to send EOF
+11-21 13:46:24.505  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:24.517  2320  2601 D UvcStream: [stream.cpp:666] frame=4478: previous frame failed to send EOF
+11-21 13:46:26.437  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:26.445  2320  2601 D UvcStream: [stream.cpp:666] frame=4536: previous frame failed to send EOF
+11-21 13:46:26.469  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:26.477  2320  2601 D UvcStream: [stream.cpp:666] frame=4537: previous frame failed to send EOF
+11-21 13:46:26.637  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:26.645  2320  2601 D UvcStream: [stream.cpp:666] frame=4542: previous frame failed to send EOF
+11-21 13:46:30.169  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:30.181  2320  2601 D UvcStream: [stream.cpp:666] frame=4648: previous frame failed to send EOF
+11-21 13:46:30.210  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:30.217  2320  2601 D UvcStream: [stream.cpp:666] frame=4649: previous frame failed to send EOF
+11-21 13:46:30.369  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:30.381  2320  2601 D UvcStream: [stream.cpp:666] frame=4654: previous frame failed to send EOF
+11-21 13:46:36.737  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:36.741  2320  2601 D UvcStream: [stream.cpp:666] frame=4845: previous frame failed to send EOF
+11-21 13:46:36.769  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:36.777  2320  2601 D UvcStream: [stream.cpp:666] frame=4846: previous frame failed to send EOF
+11-21 13:46:36.801  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:36.810  2320  2601 D UvcStream: [stream.cpp:666] frame=4847: previous frame failed to send EOF
+11-21 13:46:36.833  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:36.845  2320  2601 D UvcStream: [stream.cpp:666] frame=4848: previous frame failed to send EOF
+11-21 13:46:38.401  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:38.410  2320  2601 D UvcStream: [stream.cpp:666] frame=4895: previous frame failed to send EOF
+11-21 13:46:38.437  2320  2601 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:46:38.445  2320  2601 D UvcStream: [stream.cpp:666] frame=4896: previous frame failed to send EOF
+11-21 13:46:41.895  2320  2584 V Robocol : received command: CMD_INIT_OP_MODE(22285) $Stop$Robot$
+11-21 13:46:41.904  2320  3691 E LynxI2cDeviceSynch: placeholder: readTimestamped
+11-21 13:46:41.905  2320  3691 W BHI260IMU: getRobotOrientationAsQuaternion(): Failed to retrieve valid quaternion from IMU. Returning the identity quaternion.
+11-21 13:46:41.909  2320  3691 W BHI260IMU: getRobotOrientationAsQuaternion(): Failed to retrieve valid quaternion from IMU. Returning the identity quaternion.
+11-21 13:46:41.912  2320  3691 D RobotCore: User runOpModeMethod exited
+11-21 13:46:41.916  2320  3691 V RobotCore: thread: ...terminating 'OpModeThread'
+11-21 13:46:41.923  2320  2606 D UsbResiliantWebcam|DelCaptureSession: stopCapture()...
+11-21 13:46:41.923  2320  2606 D UsbResiliantWebcam|DelCaptureSequence: undoStreaming()...
+11-21 13:46:41.923  2320  2606 D UvcApiCaptureSession: stopCapture()...
+11-21 13:46:41.923  2320  2606 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:46:41.923  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:46:41.923  2320  2606 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:46:41.923  2320  2606 D UvcStream: [stream.cpp:1543] cancelling extant transfers
+11-21 13:46:41.925  2320  2632 V Robocol : sending CMD_STREAM_CHANGE(22800), attempt: 0
+11-21 13:46:41.961  2320  2606 D Uvc     : [stream.cpp:1472] (waitForAllTransfers(waiting for cancelled transfers))...
+11-21 13:46:41.961  2320  2606 D UvcStream: [stream.cpp:1486] no extant active transfers: continuing
+11-21 13:46:41.961  2320  2606 D Uvc     : [stream.cpp:1472] ...()
+11-21 13:46:41.962  2320  2606 D Uvc     : [stream.cpp:1189] uvc_stream_handle::stopIsochronousStreaming()...
+11-21 13:46:41.962  2320  2606 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=0))...
+11-21 13:46:41.962  2320  2606 D UvcDevice: setInterfaceAltSetting(1,0)
+11-21 13:46:42.172  2320  2606 D UvcDevice: setInterfaceAltSetting(1,0) succeeded
+11-21 13:46:42.172  2320  2606 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 13:46:42.172  2320  2606 D Uvc     : [stream.cpp:1189] ...uvc_stream_handle::stopIsochronousStreaming() rc=0
+11-21 13:46:42.172  2320  2606 D UvcStream: [stream.cpp:1559] awakening user thread
+11-21 13:46:42.172  2320  2606 D UvcStream: [stream.cpp:1568] waiting for user callback thread to finish
+11-21 13:46:42.172  2320  3694 D UvcStream: [stream.cpp:1330] user callback thread stopped
+11-21 13:46:42.173  2320  2606 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:46:42.173  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:46:42.173  2320  2606 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:46:42.174  2320  2606 V UvcFrameCallback: destroy(hash=0x05142d12)
+11-21 13:46:42.174  2320  2606 V UvcFrameCallbackData: destroy(pointer=0x77823007a0)
+11-21 13:46:42.175  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: enter...
+11-21 13:46:42.175  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: ...exit
+11-21 13:46:42.175  2320  2606 V UvcStreamHandle: destroy(pointer=0x7782243000)
+11-21 13:46:42.175  2320  2606 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:46:42.175  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:46:42.175  2320  2606 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:46:42.175  2320  2606 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:46:42.175  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:46:42.176  2320  2606 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:46:42.176  2320  2606 D Uvc     : [jni_streamhandle.cpp:200] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()...
+11-21 13:46:42.176  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: enter...
+11-21 13:46:42.176  2320  2606 D Uvc     : [stream.cpp:1585] uvc_stream_close()...
+11-21 13:46:42.176  2320  2606 D Uvc     : [streamhandle.cpp:45] uvc_stream_handle::~uvc_stream_handle()...
+11-21 13:46:42.176  2320  2606 D Uvc     : [streamhandle.cpp:66] uvc_stream_handle::releaseInterface()...
+11-21 13:46:42.176  2320  2606 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 13:46:42.176  2320  2606 D UvcDevice: releaseInterface(1)
+11-21 13:46:42.177  2320  2606 D UvcDevice: releaseInterface(1) succeeded
+11-21 13:46:42.177  2320  2606 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 13:46:42.177  2320  2606 D Uvc     : [streamhandle.cpp:66] ...uvc_stream_handle::releaseInterface()
+11-21 13:46:42.177  2320  2606 D Uvc     : [streamhandle.cpp:45] ...uvc_stream_handle::~uvc_stream_handle()
+11-21 13:46:42.177  2320  2606 D Uvc     : [stream.cpp:1585] ...uvc_stream_close()
+11-21 13:46:42.177  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: ...exit
+11-21 13:46:42.178  2320  2606 D Uvc     : [jni_streamhandle.cpp:200] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()
+11-21 13:46:42.178  2320  2606 V UvcApiCameraCaptureSequence: destroy(hash=0x041f4774)
+11-21 13:46:42.179  2320  2606 D UvcApiCaptureSession: ...stopCapture()
+11-21 13:46:42.179  2320  2661 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=9643
+11-21 13:46:42.179  2320  2606 D UvcApiCaptureSession: doClose()...
+11-21 13:46:42.182  2320  2606 D UvcApiCaptureSession: ...doClose()
+11-21 13:46:42.182  2320  2606 D UsbResiliantWebcam|DelCaptureSequence: ...undoStreaming()
+11-21 13:46:42.183  2320  4030 D UsbResiliantWebcam|DelCaptureSession: camera session is closed: Webcam(0DB557EF)
+11-21 13:46:42.183  2320  2606 V UsbResiliantWebcam|DelCaptureSequence: destroy(hash=0x043bae86)
+11-21 13:46:42.183  2320  2606 D UsbResiliantWebcam|DelCaptureSession: ...stopCapture()
+11-21 13:46:42.183  2320  2661 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=9643
+11-21 13:46:42.184  2320  2606 D UsbResiliantWebcam|DelCaptureSession: doClose()...
+11-21 13:46:42.184  2320  4030 V UvcApiCaptureSession: destroy(hash=0x0e3a5347)
+11-21 13:46:42.184  2320  2606 D UsbResiliantWebcam|DelCaptureSession: ...doClose()
+11-21 13:46:42.184  2320  4030 D UvcApiCaptureSession: destructor...
+11-21 13:46:42.185  2320  4030 D UvcApiCaptureSession: ...destructor
+11-21 13:46:42.185  2320  2606 V UsbResiliantWebcam|DelCaptureSession: destroy(hash=0x040e8361)
+11-21 13:46:42.185  2320  2606 D UsbResiliantWebcam|DelCaptureSession: destructor()...
+11-21 13:46:42.185  2320  2606 D UsbResiliantWebcam|DelCaptureSession: ...destructor()
+11-21 13:46:42.186  2320  2606 V CameraImpl: destroy(hash=0x0bba40ba)
+11-21 13:46:42.186  2320  2606 D UsbResiliantWebcam: CameraImpl.destructor()...
+11-21 13:46:42.187  2320  2606 D UsbResiliantWebcam: externalDestructor()...
+11-21 13:46:42.188  2320  2606 V CameraImpl: destroy(hash=0x03fc57ae)
+11-21 13:46:42.188  2320  2606 D UvcDeviceHandle: CameraImpl.destructor()...
+11-21 13:46:42.188  2320  4030 D CameraManager: camera reports closed: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 13:46:42.188  2320  2606 D UvcDeviceHandle: externalDestructor()...
+11-21 13:46:42.190  2320  2606 D UsbResiliantWebcam: changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 13:46:42.191  2320  2606 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 13:46:42.192  2320  2606 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 13:46:42.192  2320  2606 D UsbResiliantWebcam: ...changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x77881c6260|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 13:46:42.192  2320  2606 D UvcDeviceHandle: ...externalDestructor()
+11-21 13:46:42.193  2320  2606 V UvcDeviceHandle: destroy(pointer=0x77881c6260)
+11-21 13:46:42.193  2320  2606 D UvcDeviceHandle: destructor...
+11-21 13:46:42.193  2320  2606 D Uvc     : [jni_devicehandle.cpp:86] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()...
+11-21 13:46:42.194  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: enter...
+11-21 13:46:42.194  2320  2606 D Uvc     : [libuvc_internal.h:794] uvc_device_handle::~uvc_device_handle()...
+11-21 13:46:42.194  2320  2606 D Uvc     : [libuvc_internal.h:762] uvc_device_handle::deconstruct()...
+11-21 13:46:42.194  2320  2606 D Uvc     : [libuvc_internal.h:678] uvc_device_handle::stop()...
+11-21 13:46:42.194  2320  2606 D Uvc     : [libuvc_internal.h:678] ...uvc_device_handle::stop()
+11-21 13:46:42.194  2320  2606 D Uvc     : [libuvc_internal.h:787] uvc_device_handle::close()...
+11-21 13:46:42.194  2320  2606 E libusb  : [424.791405] [00000a2e] libusb: error [do_close] Device handle closed while transfer was still being processed, but the device is still connected as far as we know
+11-21 13:46:42.195  2320  2606 E libusb  : [424.791546] [00000a2e] libusb: error [do_close] A cancellation hasn't even been scheduled on the transfer for which the device is closing
+11-21 13:46:42.195  2320  2606 D Uvc     : [libuvc_internal.h:787] ...uvc_device_handle::close()
+11-21 13:46:42.195  2320  2606 D Uvc     : [libuvc_internal.h:762] ...uvc_device_handle::deconstruct()
+11-21 13:46:42.195  2320  2606 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 13:46:42.195  2320  2606 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 13:46:42.195  2320  2606 D Uvc     : [libuvc_internal.h:794] ...uvc_device_handle::~uvc_device_handle()
+11-21 13:46:42.195  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: ...exit
+11-21 13:46:42.195  2320  2606 D Uvc     : [jni_devicehandle.cpp:86] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()
+11-21 13:46:42.196  2320  2606 V UvcDevice: destroy(pointer=0x7776b70500|/dev/bus/usb/003/004)
+11-21 13:46:42.196  2320  2606 D UsbDeviceConnectionJNI: close
+11-21 13:46:42.196  2320  2606 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 13:46:42.196  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 13:46:42.196  2320  2606 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 13:46:42.199  2320  2606 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 13:46:42.199  2320  2606 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 13:46:42.199  2320  2606 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 13:46:42.200  2320  2606 V LibUsbDevice: destroy(pointer=0x77883cbd80)
+11-21 13:46:42.200  2320  2606 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 13:46:42.200  2320  2606 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 13:46:42.200  2320  2606 D UvcDeviceHandle: ...destructor
+11-21 13:46:42.200  2320  2606 D UvcDeviceHandle: ...CameraImpl.destructor()
+11-21 13:46:42.201  2320  2606 D UsbResiliantWebcam: ...externalDestructor()
+11-21 13:46:42.201  2320  2606 V UsbResiliantWebcam: destroy(hash=0x018831b0)
+11-21 13:46:42.201  2320  2606 D UsbResiliantWebcam: destructor()...
+11-21 13:46:42.202  2320  2606 D UsbResiliantWebcam: ...destructor()
+11-21 13:46:42.202  2320  2606 D UsbResiliantWebcam: ...CameraImpl.destructor()
+11-21 13:46:42.203  2320  2606 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-21 13:46:42.206  2320  2606 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Diagnostics.txt ********************
+11-21 13:46:42.216  2320  2606 D HardwareMap: Clearing which device instances have been retrieved
+11-21 13:46:42.216  2320  4031 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Diagnostics.txt
+11-21 13:46:42.216  2320  4031 I RobotCore: logging command line: exec logcat -d -T '11-21 13:43:52.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Diagnostics.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-21 13:46:42.219  2320  4033 V RobotCore: thread: 'OpModeThread' starting...
+11-21 13:46:42.245  2320  2632 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(22816), attempt: 0
+11-21 13:46:42.246  2320  2632 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(22818), attempt: 0

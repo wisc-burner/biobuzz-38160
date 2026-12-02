@@ -23,7 +23,8 @@ public final class Snap {
     private Goal goal = Goal.NONE;
     private Cell lockedCell;
     private boolean ownSideOnly;
-    private boolean blocked;
+    private String blocked;
+    private Pose2d destination;
 
     Snap(Robot robot) {
         this.robot = robot;
@@ -38,11 +39,21 @@ public final class Snap {
      * Drives one loop toward {@code wanted}. The destination is chosen once when the hold begins,
      * so it cannot flicker between spots, and is re-chosen if the Hive tips.
      *
-     * @return false if the pose cannot be trusted, in which case the driver keeps the wheels
+     * @return false if the pose cannot be trusted, or for SCORE if the camera has not yet seen which
+     *         end of our Hive is raised. Then the driver keeps the wheels.
      */
     public boolean hold(Goal wanted) {
-        blocked = !robot.estimator.isTrusted();
-        if (blocked) {
+        blocked = null;
+        if (!robot.estimator.isTrusted()) {
+            blocked = "NO POSE: show the camera a Cell";
+        } else if (robot.estimator.headingLost()) {
+            blocked = "HEADING LOST: square to a wall, press the right stick";
+        } else if (robot.gyro.stuck()) {
+            blocked = "GYRO STUCK: square up to a wall and press the right stick";
+        } else if (wanted == Goal.SCORE && !robot.hive.isConfirmed(robot.alliance)) {
+            blocked = "WHICH END IS UP? Show the camera our Hive";
+        }
+        if (blocked != null) {
             goal = Goal.NONE;
             return false;
         }
@@ -59,7 +70,7 @@ public final class Snap {
 
     public void release() {
         goal = Goal.NONE;
-        blocked = false;
+        blocked = null;
     }
 
     public boolean isDriving() {
@@ -71,8 +82,14 @@ public final class Snap {
     }
 
     public void driveTo(Pose2d destination) {
+        driveTo(destination, Constants.AUTO_MAX_DRIVE_POWER);
+    }
+
+    /** Like {@link #driveTo(Pose2d)}, with forward power capped at {@code maxPower}. */
+    public void driveTo(Pose2d destination, double maxPower) {
         goal = Goal.NONE;
-        startRoute(destination);
+        startRoute(destination, Constants.POSITION_TOLERANCE_IN);
+        controller.setMaxDrivePower(maxPower);
     }
 
     /** One loop of a {@link #driveTo} route. */
@@ -85,19 +102,34 @@ public final class Snap {
     }
 
     public String status() {
-        if (blocked) {
-            return "NO POSE: show the camera a Cell";
+        if (blocked != null) {
+            return blocked;
         }
         if (goal == Goal.NONE) {
             return "off";
         }
-        return goal + (controller.atGoal() ? " ready" : " driving");
+        if (controller.atGoal()) {
+            return goal + " ready";
+        }
+        // Enough to tell from a photo why it is not arriving: where it is headed and what it is doing.
+        return goal + " driving to " + destination + ", " + controller.phase();
     }
 
     private void begin(Goal wanted) {
         goal = wanted;
         lockedCell = robot.targetCell();
-        startRoute(destinationFor(wanted));
+        Pose2d destination = destinationFor(wanted);
+        if (wanted == Goal.SCORE) {
+            // Aim at the Cell and stop at the planned range: SHOT_DISTANCE_IN, or where it already is if in range.
+            Pose2d cell = lockedCell.position();
+            this.destination = destination;
+            loopTimer.reset();
+            controller.followToShoot(robot.pose(), RoutePlanner.route(robot.pose(), destination),
+                    cell, destination.distanceTo(cell), Constants.SHOT_MIN_DISTANCE_IN,
+                    Constants.SHOT_POSITION_TOLERANCE_IN);
+        } else {
+            startRoute(destination, Constants.POSITION_TOLERANCE_IN);
+        }
     }
 
     private Pose2d destinationFor(Goal wanted) {
@@ -109,8 +141,9 @@ public final class Snap {
         }
     }
 
-    private void startRoute(Pose2d destination) {
+    private void startRoute(Pose2d destination, double tolerance) {
+        this.destination = destination;
         loopTimer.reset();
-        controller.follow(robot.pose(), RoutePlanner.route(robot.pose(), destination));
+        controller.follow(robot.pose(), RoutePlanner.route(robot.pose(), destination), tolerance);
     }
 }

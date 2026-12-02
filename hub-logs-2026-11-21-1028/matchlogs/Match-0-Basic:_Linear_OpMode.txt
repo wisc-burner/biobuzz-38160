@@ -1,0 +1,24 @@
+--------- beginning of main
+11-15 08:36:40.336  1002  1149 V Robocol : received command: CMD_SET_MATCH_NUMBER(10307) 0
+11-15 08:36:40.337  1002  1149 V Robocol : received command: CMD_INIT_OP_MODE(10308) Basic: Linear OpMode
+11-15 08:36:40.362  1002  1212 V RobotCore: thread: ...terminating 'OpModeThread'
+11-15 08:36:40.366  1002  1173 I RobotCore: Attempting to switch to OpMode Basic: Linear OpMode
+11-15 08:36:40.370  1002  1173 I RobotCore: ******************** START - OPMODE Basic: Linear OpMode ********************
+11-15 08:36:40.463  1002  1173 D HardwareMap: Clearing which device instances have been retrieved
+11-15 08:36:40.466  1002  1214 V RobotCore: thread: 'OpModeThread' starting...
+11-15 08:36:40.497  1002  1153 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(3367), attempt: 0
+11-15 08:36:41.734  1002  1149 V Robocol : received command: CMD_RUN_OP_MODE(10334) Basic: Linear OpMode
+11-15 08:36:41.777  1002  1153 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(3613), attempt: 0
+11-15 08:36:47.493  1002  1149 V Robocol : received command: CMD_INIT_OP_MODE(10418) $Stop$Robot$
+11-15 08:36:47.504  1002  1214 D RobotCore: User runOpModeMethod exited
+11-15 08:36:47.506  1002  1214 V RobotCore: thread: ...terminating 'OpModeThread'
+11-15 08:36:47.507  1002  1173 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-15 08:36:47.509  1002  1173 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Basic:_Linear_OpMode.txt ********************
+11-15 08:36:47.515  1002  1173 D HardwareMap: Clearing which device instances have been retrieved
+11-15 08:36:47.515  1002  1224 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Basic:_Linear_OpMode.txt
+11-15 08:36:47.515  1002  1224 I RobotCore: logging command line: exec logcat -d -T '11-15 8:36:40.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Basic:_Linear_OpMode.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-15 08:36:47.517  1002  1226 V RobotCore: thread: 'OpModeThread' starting...
+11-15 08:36:47.524  1002  1226 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-15 08:36:47.525  1002  1226 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-15 08:36:47.537  1002  1153 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(4771), attempt: 0
+11-15 08:36:47.538  1002  1153 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(4773), attempt: 0

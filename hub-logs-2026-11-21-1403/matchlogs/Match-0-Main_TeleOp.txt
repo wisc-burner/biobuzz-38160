@@ -1,0 +1,1415 @@
+--------- beginning of main
+11-21 13:54:23.667  5597  6008 D UsbResiliantWebcam: ...openSelfAndReport()
+11-21 13:54:23.668  5597  6008 D UsbResiliantWebcam.InterveningStateCallback: ...onOpened() camera=CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))
+11-21 13:54:23.668  5597  6008 D UvcDevice: ...open()
+11-21 13:54:23.668  5597  6008 D UsbResiliantWebcam: ...openAssumingPermission()
+11-21 13:54:23.668  5597  6037 D CameraManager: camera reports opened: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 13:54:23.668  5597  6008 D CameraManager: ...asyncOpenWebcam(Webcam(0DB557EF))
+11-21 13:54:23.668  5597  6008 D CameraManager: ...asyncOpenCamera(Webcam(0DB557EF))
+11-21 13:54:23.669  5597  6037 D ContinuationSynchronizer: finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))...
+11-21 13:54:23.669  5597  6035 D ContinuationSynchronizer: ...awaiting(camera open)
+11-21 13:54:23.669  5597  6035 D CameraManager: ...doOpenCamera()
+11-21 13:54:23.670  5597  6037 D ContinuationSynchronizer: ...finish("camera reports opened: Webcam(0DB557EF)": CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF))))
+11-21 13:54:23.672  5597  6035 D UvcContext: found webcam: usbPath=/dev/bus/usb/003/004 vid=0x46D pid=0x8E5 serial=0DB557EF product=HD Pro Webcam C920
+11-21 13:54:23.672  5597  6035 D Uvc     : [jni_context.cpp:120] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()...
+11-21 13:54:23.672  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: enter...
+11-21 13:54:23.673  5597  6035 D libusb  : [79.507132] [00001793] libusb: debug [op_create] op_create: szUsbPath=/dev/bus/usb/003/004 szSysfsDir=3-1.4
+11-21 13:54:23.674  5597  6035 D Uvc     : [device.cpp:613] uvc_create_uvc_device()...
+11-21 13:54:23.674  5597  6035 D Uvc     : [libuvc_internal.h:276] uvc_device::uvc_device()...
+11-21 13:54:23.674  5597  6035 D Uvc     : [libuvc_internal.h:305] acquired vid=1133 & pid=2277
+11-21 13:54:23.674  5597  6035 D Uvc     : [libuvc_internal.h:276] ...uvc_device::uvc_device()
+11-21 13:54:23.674  5597  6035 D Uvc     : [device.cpp:613] ...uvc_create_uvc_device() rc=0
+11-21 13:54:23.674  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice: ...exit
+11-21 13:54:23.674  5597  6035 D Uvc     : [jni_context.cpp:120] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcContext_nativeCreateUvcDevice()
+11-21 13:54:23.674  5597  6035 V UvcDevice: construct(pointer=0x77822db500|null)
+11-21 13:54:23.675  5597  6035 D Uvc     : [jni_device.cpp:108] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()...
+11-21 13:54:23.675  5597  6035 D Uvc     : [jni_device.cpp:108] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetLibUsbDevice()
+11-21 13:54:23.675  5597  6035 V LibUsbDevice: construct(pointer=0x7782336cc0)
+11-21 13:54:23.675  5597  6035 D UvcContext: usb device is *not* UVC compatible, /dev/bus/usb/003/003
+11-21 13:54:23.676  5597  6035 V UvcApiCameraCharacteristicsBuilder: construct(0x0d6f53ec)
+11-21 13:54:23.676  5597  6035 D Uvc     : [jni_device.cpp:290] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()...
+11-21 13:54:23.676  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: enter...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:386] uvc_get_device_info()...
+11-21 13:54:23.676  5597  6035 D libusb  : [79.509479] [00001793] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:54:23.676  5597  6035 D libusb  : [79.509518] [00001793] libusb: debug [op_get_config_descriptor] op_get_config_descriptor: config_index=0
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:986] uvc_scan_control()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1041] uvc_parse_vc_header()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1284] uvc_scan_streaming()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1340] uvc_parse_vs_input_header()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1340] ...uvc_parse_vs_input_header() rc=0
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1389] uvc_parse_vs_format_uncompressed()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1389] ...uvc_parse_vs_format_uncompressed() rc=0
+11-21 13:54:23.676  5597  6035 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1449] uvc_parse_vs_format_mjpeg()...
+11-21 13:54:23.676  5597  6035 D Uvc     : [device.cpp:1449] ...uvc_parse_vs_format_mjpeg() rc=0
+11-21 13:54:23.676  5597  6035 V Uvc     : [device.cpp:1630] unsupported descriptor subtype: 13 UVC_VS_COLORFORMAT
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1284] ...uvc_scan_streaming() rc=0
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1041] ...uvc_parse_vc_header() rc=0
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1083] uvc_parse_vc_input_terminal()...
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1083] ...uvc_parse_vc_input_terminal() rc=0
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1156] uvc_parse_vc_processing_unit()...
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:1156] ...uvc_parse_vc_processing_unit() rc=0
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:986] ...uvc_scan_control() rc=0
+11-21 13:54:23.677  5597  6035 D Uvc     : [device.cpp:386] ...uvc_get_device_info() rc=0
+11-21 13:54:23.677  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo: ...exit
+11-21 13:54:23.677  5597  6035 D Uvc     : [jni_device.cpp:290] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeGetDeviceInfo()
+11-21 13:54:23.677  5597  6035 V UvcDeviceInfo: construct(pointer=0x7788377230)
+11-21 13:54:23.678  5597  6035 V UvcStreamingInterface: construct(pointer=0x77822db580)
+11-21 13:54:23.743  5597  6035 V UvcStreamingInterface: destroy(pointer=0x77822db580)
+11-21 13:54:23.744  5597  6035 V UvcDeviceInfo: destroy(pointer=0x7788377230)
+11-21 13:54:23.744  5597  6035 D Uvc     : [jni_deviceinfo.cpp:63] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()...
+11-21 13:54:23.744  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: enter...
+11-21 13:54:23.744  5597  6035 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 13:54:23.744  5597  6035 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 13:54:23.744  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo: ...exit
+11-21 13:54:23.744  5597  6035 D Uvc     : [jni_deviceinfo.cpp:63] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceInfo_nativeFreeDeviceInfo()
+11-21 13:54:23.744  5597  6035 V UvcApiCameraCharacteristicsBuilder: destroy(hash=0x0d6f53ec)
+11-21 13:54:23.745  5597  6035 V UvcDevice: destroy(pointer=0x77822db500|/dev/bus/usb/003/004)
+11-21 13:54:23.745  5597  6035 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 13:54:23.745  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 13:54:23.745  5597  6035 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 13:54:23.745  5597  6035 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 13:54:23.745  5597  6035 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 13:54:23.745  5597  6035 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 13:54:23.745  5597  6035 V LibUsbDevice: destroy(pointer=0x7782336cc0)
+11-21 13:54:23.746  5597  6035 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 13:54:23.746  5597  6035 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 13:54:23.747  5597  6035 D CameraCalibrationManager: CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:54:23.748  5597  6035 D CameraCalibrationManager: getCameraCalibration(): CameraCalibration(VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5) 640x480 f=622.001,622.001)
+11-21 13:54:23.749  5597  6035 D UsbResiliantWebcam: createCaptureSession()...
+11-21 13:54:23.750  5597  6035 V DelCaptureSession: construct(0x0880d3b5)
+11-21 13:54:23.751  5597  6035 D UsbResiliantWebcam|DelCaptureSession: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:54:23.751  5597  6035 D UsbResiliantWebcam|DelCaptureSession: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:54:23.753  5597  6035 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:54:23.753  5597  6035 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:54:23.753  5597  6035 D UsbResiliantWebcam: ...createCaptureSession()
+11-21 13:54:23.753  5597  5907 D UsbResiliantWebcam|DelCaptureSession: startCapture()...
+11-21 13:54:23.754  5597  5907 V DelCaptureSequence: construct(0x02597a4a)
+11-21 13:54:23.757  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))...
+11-21 13:54:23.758  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: pauseStreaming(Stopped)...
+11-21 13:54:23.758  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...pauseStreaming(Stopped)
+11-21 13:54:23.758  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: resumeStreaming(Stopped)...
+11-21 13:54:23.758  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...resumeStreaming(Stopped)
+11-21 13:54:23.758  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...onCameraChange(null->CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004))))
+11-21 13:54:23.759  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: startStreaming(Stopped)...
+11-21 13:54:23.759  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: doStreaming()...
+11-21 13:54:23.759  5597  5907 V UvcApiCaptureSession: construct(0x0297cdbb)
+11-21 13:54:23.760  5597  6037 D UsbResiliantWebcam|DelCaptureSession: camera session is configured: Webcam(0DB557EF)
+11-21 13:54:23.761  5597  5907 V UvcApiCameraCaptureSequence: construct(0x04f3c2d8)
+11-21 13:54:23.762  5597  5907 D UvcDeviceHandle: getStreamControl(640x480 30)...
+11-21 13:54:23.763  5597  5907 V UvcStreamCtrl: construct(0x0c37f631)
+11-21 13:54:23.763  5597  5907 D Uvc     : [jni_devicehandle.cpp:114] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()...
+11-21 13:54:23.763  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: enter...
+11-21 13:54:23.763  5597  5907 D Uvc     : [stream.cpp:373] uvc_get_stream_ctrl_format_size()...
+11-21 13:54:23.763  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:54:23.764  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:54:23.764  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:54:23.764  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:54:23.764  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:54:23.764  5597  5907 D UvcStream: [stream.cpp:412] 640x480 30fps
+11-21 13:54:23.764  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:54:23.765  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:54:23.765  5597  5907 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 13:54:23.765  5597  5907 D UvcDevice: releaseInterface(1)
+11-21 13:54:23.766  5597  5907 D UvcDevice: releaseInterface(1) succeeded
+11-21 13:54:23.766  5597  5907 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 13:54:23.766  5597  5907 D Uvc     : [stream.cpp:523] uvc_probe_stream_ctrl()...
+11-21 13:54:23.766  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:54:23.766  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:54:23.767  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:54:23.767  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:54:23.767  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:54:23.767  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:54:23.767  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:54:23.767  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:54:23.767  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:54:23.768  5597  5907 D Uvc     : [stream.cpp:523] ...uvc_probe_stream_ctrl() rc=0
+11-21 13:54:23.768  5597  5907 D Uvc     : [stream.cpp:373] ...uvc_get_stream_ctrl_format_size() rc=0
+11-21 13:54:23.768  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize: ...exit
+11-21 13:54:23.768  5597  5907 D Uvc     : [jni_devicehandle.cpp:114] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeGetStreamControlFormatSize()
+11-21 13:54:23.768  5597  5907 D UvcDeviceHandle: ...getStreamControl(640x480 30)
+11-21 13:54:23.768  5597  5907 D Uvc     : [jni_streamcontrol.cpp:101] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()...
+11-21 13:54:23.768  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: enter...
+11-21 13:54:23.768  5597  5907 D Uvc     : [devicehandle.cpp:46] uvc_device_handle::openStreamControl()...
+11-21 13:54:23.768  5597  5907 D Uvc     : [streamhandle.cpp:58] uvc_stream_handle::claimInterface()...
+11-21 13:54:23.768  5597  5907 D Uvc     : [libuvc_internal.h:692] uvc_device_handle::claimInterface(idx=1)...
+11-21 13:54:23.768  5597  5907 D UvcDevice: claimInterface(1)
+11-21 13:54:23.768  5597  5907 D UvcDevice: claimInterface(1) succeeded
+11-21 13:54:23.769  5597  5907 D Uvc     : [libuvc_internal.h:705] claimInterface(1) succeeded
+11-21 13:54:23.769  5597  5907 D Uvc     : [libuvc_internal.h:692] ...uvc_device_handle::claimInterface() rc=0
+11-21 13:54:23.769  5597  5907 D Uvc     : [streamhandle.cpp:58] ...uvc_stream_handle::claimInterface() rc=0
+11-21 13:54:23.769  5597  5907 D Uvc     : [stream.cpp:162] uvc_query_stream_ctrl()...
+11-21 13:54:23.769  5597  5907 D Uvc     : [stream.cpp:162] ...uvc_query_stream_ctrl() rc=0
+11-21 13:54:23.769  5597  5907 D Uvc     : [devicehandle.cpp:46] ...uvc_device_handle::openStreamControl() rc=0
+11-21 13:54:23.769  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen: ...exit
+11-21 13:54:23.769  5597  5907 D Uvc     : [jni_streamcontrol.cpp:101] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamCtrl_nativeOpen()
+11-21 13:54:23.769  5597  5907 V UvcStreamHandle: construct(pointer=0x77822d1e00)
+11-21 13:54:23.769  5597  5907 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 13:54:23.770  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 13:54:23.770  5597  5907 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 13:54:23.770  5597  5907 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 13:54:23.770  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 13:54:23.770  5597  5907 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 13:54:23.770  5597  5907 V UvcFrameCallback: construct(0x0bbcf116)
+11-21 13:54:23.770  5597  5907 V UvcFrameCallbackData: construct(pointer=0x77822f5ab0)
+11-21 13:54:23.770  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: enter...
+11-21 13:54:23.770  5597  5907 D Uvc     : [stream.cpp:970] uvc_stream_start_bandwidth()...
+11-21 13:54:23.771  5597  5907 D Uvc     : [stream.cpp:1173] uvc_stream_handle::startIsochronousStreaming()...
+11-21 13:54:23.771  5597  5907 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=6))...
+11-21 13:54:23.771  5597  5907 D UvcDevice: setInterfaceAltSetting(1,6)
+11-21 13:54:24.370  5597  5907 D UvcDevice: setInterfaceAltSetting(1,6) succeeded
+11-21 13:54:24.370  5597  5907 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 13:54:24.370  5597  5907 D Uvc     : [stream.cpp:1173] ...uvc_stream_handle::startIsochronousStreaming() rc=0
+11-21 13:54:24.370  5597  5907 D Uvc     : [stream.cpp:1201] uvc_stream_handle::startUserCallbackThread()...
+11-21 13:54:24.371  5597  6038 D UvcStream: [stream.cpp:1265] User Callback thread started
+11-21 13:54:24.371  5597  5907 D Uvc     : [stream.cpp:1201] ...uvc_stream_handle::startUserCallbackThread() rc=0
+11-21 13:54:24.371  5597  5907 D Uvc     : [stream.cpp:1221] uvc_stream_handle::submitTransfers()...
+11-21 13:54:24.372  5597  5907 D Uvc     : [stream.cpp:1221] ...uvc_stream_handle::submitTransfers() rc=0
+11-21 13:54:24.372  5597  5907 D Uvc     : [stream.cpp:970] ...uvc_stream_start_bandwidth() rc=0
+11-21 13:54:24.372  5597  5907 D UvcStreamHandle: [jni_streamhandle.cpp:150] successfully started streaming
+11-21 13:54:24.372  5597  5907 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStartStreaming: ...exit
+11-21 13:54:24.372  5597  5907 V UvcStreamCtrl: destroy(pointer=0x77822db5c0)
+11-21 13:54:24.373  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...doStreaming()
+11-21 13:54:24.373  5597  5907 D UsbResiliantWebcam|DelCaptureSequence: ...startStreaming(Stopped)
+11-21 13:54:24.373  5597  5907 D UsbResiliantWebcam|DelCaptureSession: ...startCapture()
+11-21 13:54:24.373  5597  5907 I System.out: OpenCvWebcam: onConfigured
+11-21 13:54:24.373  5597  6035 I System.out: OpenCvWebcam: streaming started
+11-21 13:54:24.379  5597  5871 D UvcStream: [stream.cpp:729] this is the UVC processTransfer() stream processing thread
+11-21 13:54:24.380  5597  6034 D CachingExposureControl: isModeSupported(Manual)...
+11-21 13:54:24.380  5597  6034 D CachingExposureControl: ...isModeSupported(Manual): true
+11-21 13:54:24.381  5597  6034 D UvcApiExposureControl: setMode(Manual)...
+11-21 13:54:24.381  5597  6034 D UvcApiExposureControl: ...setMode(Manual): true
+11-21 13:54:24.382  5597  6034 D UvcApiExposureControl: setExposure(10 MILLISECONDS)...
+11-21 13:54:24.382  5597  6034 D UvcApiExposureControl: ...setExposure(10 MILLISECONDS): true
+11-21 13:54:24.383  5597  6034 D UvcApiGainControl: setGain(150)...
+11-21 13:54:24.384  5597  6034 D UvcApiGainControl: ...setGain(150): true
+11-21 13:54:24.384  5597  6034 D UvcApiFocusControl: setMode(Fixed)...
+11-21 13:54:24.385  5597  6034 D UvcApiFocusControl: ...setMode(Fixed): true
+11-21 13:54:24.386  5597  6034 D UvcApiFocusControl: setFocusLength(0.0)...
+11-21 13:54:24.386  5597  6034 D UvcApiFocusControl: ...setFocusLength(0.0): true
+11-21 13:54:24.413  5597  6038 D AprilTagProcessorImpl: User did not provide a camera calibration; but we DO have a built in calibration we can use.
+11-21 13:54:24.413  5597  6038 D AprilTagProcessorImpl:  [640x480] (NOT scaled) VendorProductCalibrationIdentity(vid=0x046d,pid=0x08e5)
+11-21 13:54:24.413  5597  6038 D AprilTagProcessorImpl: fx=622.001 fy=622.001 cx=319.803 cy=241.251
+11-21 13:54:28.436  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:28.439  5597  5871 D UvcStream: [stream.cpp:666] frame=122: previous frame failed to send EOF
+11-21 13:54:28.467  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:28.475  5597  5871 D UvcStream: [stream.cpp:666] frame=123: previous frame failed to send EOF
+11-21 13:54:29.471  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:29.475  5597  5871 D UvcStream: [stream.cpp:666] frame=153: previous frame failed to send EOF
+11-21 13:54:30.667  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:30.671  5597  5871 D UvcStream: [stream.cpp:666] frame=189: previous frame failed to send EOF
+11-21 13:54:30.700  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:30.707  5597  5871 D UvcStream: [stream.cpp:666] frame=190: previous frame failed to send EOF
+11-21 13:54:30.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:30.807  5597  5871 D UvcStream: [stream.cpp:666] frame=193: previous frame failed to send EOF
+11-21 13:54:30.835  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:30.839  5597  5871 D UvcStream: [stream.cpp:666] frame=194: previous frame failed to send EOF
+11-21 13:54:39.031  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:39.035  5597  5871 D UvcStream: [stream.cpp:666] frame=440: previous frame failed to send EOF
+11-21 13:54:39.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:39.071  5597  5871 D UvcStream: [stream.cpp:666] frame=441: previous frame failed to send EOF
+11-21 13:54:39.231  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:39.239  5597  5871 D UvcStream: [stream.cpp:666] frame=446: previous frame failed to send EOF
+11-21 13:54:39.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:39.275  5597  5871 D UvcStream: [stream.cpp:666] frame=447: previous frame failed to send EOF
+11-21 13:54:40.631  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:40.635  5597  5871 D UvcStream: [stream.cpp:666] frame=488: previous frame failed to send EOF
+11-21 13:54:40.667  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:40.675  5597  5871 D UvcStream: [stream.cpp:666] frame=489: previous frame failed to send EOF
+11-21 13:54:42.031  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.035  5597  5871 D UvcStream: [stream.cpp:666] frame=530: previous frame failed to send EOF
+11-21 13:54:42.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.071  5597  5871 D UvcStream: [stream.cpp:666] frame=531: previous frame failed to send EOF
+11-21 13:54:42.163  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.171  5597  5871 D UvcStream: [stream.cpp:666] frame=534: previous frame failed to send EOF
+11-21 13:54:42.199  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.207  5597  5871 D UvcStream: [stream.cpp:666] frame=535: previous frame failed to send EOF
+11-21 13:54:42.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.771  5597  5871 D UvcStream: [stream.cpp:666] frame=552: previous frame failed to send EOF
+11-21 13:54:42.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:42.807  5597  5871 D UvcStream: [stream.cpp:666] frame=553: previous frame failed to send EOF
+11-21 13:54:43.363  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:43.371  5597  5871 D UvcStream: [stream.cpp:666] frame=570: previous frame failed to send EOF
+11-21 13:54:43.399  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:43.411  5597  5871 D UvcStream: [stream.cpp:666] frame=571: previous frame failed to send EOF
+11-21 13:54:44.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:44.768  5597  5871 D UvcStream: [stream.cpp:666] frame=612: previous frame failed to send EOF
+11-21 13:54:44.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:44.807  5597  5871 D UvcStream: [stream.cpp:666] frame=613: previous frame failed to send EOF
+11-21 13:54:46.163  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:46.167  5597  5871 D UvcStream: [stream.cpp:666] frame=654: previous frame failed to send EOF
+11-21 13:54:46.199  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:46.207  5597  5871 D UvcStream: [stream.cpp:666] frame=655: previous frame failed to send EOF
+11-21 13:54:48.195  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:48.199  5597  5871 D UvcStream: [stream.cpp:666] frame=715: previous frame failed to send EOF
+11-21 13:54:48.231  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:48.243  5597  5871 D UvcStream: [stream.cpp:666] frame=716: previous frame failed to send EOF
+11-21 13:54:50.396  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:50.399  5597  5871 D UvcStream: [stream.cpp:666] frame=781: previous frame failed to send EOF
+11-21 13:54:50.427  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:50.436  5597  5871 D UvcStream: [stream.cpp:666] frame=782: previous frame failed to send EOF
+11-21 13:54:51.627  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:51.631  5597  5871 D UvcStream: [stream.cpp:666] frame=818: previous frame failed to send EOF
+11-21 13:54:51.663  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:51.671  5597  5871 D UvcStream: [stream.cpp:666] frame=819: previous frame failed to send EOF
+11-21 13:54:53.027  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:53.031  5597  5871 D UvcStream: [stream.cpp:666] frame=860: previous frame failed to send EOF
+11-21 13:54:53.060  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:53.071  5597  5871 D UvcStream: [stream.cpp:666] frame=861: previous frame failed to send EOF
+11-21 13:54:54.427  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:54.431  5597  5871 D UvcStream: [stream.cpp:666] frame=902: previous frame failed to send EOF
+11-21 13:54:54.459  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:54.471  5597  5871 D UvcStream: [stream.cpp:666] frame=903: previous frame failed to send EOF
+11-21 13:54:55.827  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:55.831  5597  5871 D UvcStream: [stream.cpp:666] frame=944: previous frame failed to send EOF
+11-21 13:54:55.859  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:55.867  5597  5871 D UvcStream: [stream.cpp:666] frame=945: previous frame failed to send EOF
+11-21 13:54:56.259  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:56.263  5597  5871 D UvcStream: [stream.cpp:666] frame=957: previous frame failed to send EOF
+11-21 13:54:56.395  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:56.399  5597  5871 D UvcStream: [stream.cpp:666] frame=961: previous frame failed to send EOF
+11-21 13:54:56.427  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:56.435  5597  5871 D UvcStream: [stream.cpp:666] frame=962: previous frame failed to send EOF
+11-21 13:54:57.791  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:57.795  5597  5871 D UvcStream: [stream.cpp:666] frame=1003: previous frame failed to send EOF
+11-21 13:54:57.827  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:57.837  5597  5871 D UvcStream: [stream.cpp:666] frame=1004: previous frame failed to send EOF
+11-21 13:54:59.859  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:59.863  5597  5871 D UvcStream: [stream.cpp:666] frame=1065: previous frame failed to send EOF
+11-21 13:54:59.891  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:54:59.903  5597  5871 D UvcStream: [stream.cpp:666] frame=1066: previous frame failed to send EOF
+11-21 13:55:02.559  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:02.563  5597  5871 D UvcStream: [stream.cpp:666] frame=1146: previous frame failed to send EOF
+11-21 13:55:02.591  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:02.603  5597  5871 D UvcStream: [stream.cpp:666] frame=1147: previous frame failed to send EOF
+11-21 13:55:22.451  5597  5842 V Robocol : sending CMD_RUMBLE_EFFECT(27853), attempt: 0
+11-21 13:55:27.451  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:27.455  5597  5871 D UvcStream: [stream.cpp:666] frame=1893: previous frame failed to send EOF
+11-21 13:55:29.216  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:29.223  5597  5871 D UvcStream: [stream.cpp:666] frame=1946: previous frame failed to send EOF
+11-21 13:55:29.616  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:29.623  5597  5871 D UvcStream: [stream.cpp:666] frame=1958: previous frame failed to send EOF
+11-21 13:55:30.015  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:30.023  5597  5871 D UvcStream: [stream.cpp:666] frame=1970: previous frame failed to send EOF
+11-21 13:55:31.015  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:31.023  5597  5871 D UvcStream: [stream.cpp:666] frame=2000: previous frame failed to send EOF
+11-21 13:55:31.047  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:31.055  5597  5871 D UvcStream: [stream.cpp:666] frame=2001: previous frame failed to send EOF
+11-21 13:55:31.247  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:31.256  5597  5871 D UvcStream: [stream.cpp:666] frame=2007: previous frame failed to send EOF
+11-21 13:55:31.416  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:31.424  5597  5871 D UvcStream: [stream.cpp:666] frame=2012: previous frame failed to send EOF
+11-21 13:55:31.447  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:31.456  5597  5871 D UvcStream: [stream.cpp:666] frame=2013: previous frame failed to send EOF
+11-21 13:55:32.983  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:32.987  5597  5871 D UvcStream: [stream.cpp:666] frame=2059: previous frame failed to send EOF
+11-21 13:55:42.611  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:42.619  5597  5871 D UvcStream: [stream.cpp:666] frame=2348: previous frame failed to send EOF
+11-21 13:55:42.647  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:42.651  5597  5871 D UvcStream: [stream.cpp:666] frame=2349: previous frame failed to send EOF
+11-21 13:55:42.779  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:42.787  5597  5871 D UvcStream: [stream.cpp:666] frame=2353: previous frame failed to send EOF
+11-21 13:55:42.811  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:55:42.819  5597  5871 D UvcStream: [stream.cpp:666] frame=2354: previous frame failed to send EOF
+11-21 13:56:02.411  5597  5842 V Robocol : sending CMD_RUMBLE_EFFECT(36003), attempt: 0
+11-21 13:56:21.067  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:21.075  5597  5871 D UvcStream: [stream.cpp:666] frame=3502: previous frame failed to send EOF
+11-21 13:56:22.536  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:22.539  5597  5871 D UvcStream: [stream.cpp:666] frame=3546: previous frame failed to send EOF
+11-21 13:56:22.567  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:22.576  5597  5871 D UvcStream: [stream.cpp:666] frame=3547: previous frame failed to send EOF
+11-21 13:56:24.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:24.807  5597  5871 D UvcStream: [stream.cpp:666] frame=3614: previous frame failed to send EOF
+11-21 13:56:24.835  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:24.847  5597  5871 D UvcStream: [stream.cpp:666] frame=3615: previous frame failed to send EOF
+11-21 13:56:27.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:27.735  5597  5871 D UvcStream: [stream.cpp:666] frame=3702: previous frame failed to send EOF
+11-21 13:56:27.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:27.771  5597  5871 D UvcStream: [stream.cpp:666] frame=3703: previous frame failed to send EOF
+11-21 13:56:27.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:27.803  5597  5871 D UvcStream: [stream.cpp:666] frame=3704: previous frame failed to send EOF
+11-21 13:56:27.831  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:27.839  5597  5871 D UvcStream: [stream.cpp:666] frame=3705: previous frame failed to send EOF
+11-21 13:56:29.699  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:29.703  5597  5871 D UvcStream: [stream.cpp:666] frame=3761: previous frame failed to send EOF
+11-21 13:56:29.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:29.744  5597  5871 D UvcStream: [stream.cpp:666] frame=3762: previous frame failed to send EOF
+11-21 13:56:36.561  5597  6034 I Shot    : #1  46.8 in  1300 / 1318
+11-21 13:56:36.908  5597  6034 I Shot    : #2  46.9 in  1300 / 1318
+11-21 13:56:37.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:37.067  5597  5871 D UvcStream: [stream.cpp:666] frame=3982: previous frame failed to send EOF
+11-21 13:56:37.097  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:37.103  5597  5871 D UvcStream: [stream.cpp:666] frame=3983: previous frame failed to send EOF
+11-21 13:56:38.463  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:38.467  5597  5871 D UvcStream: [stream.cpp:666] frame=4024: previous frame failed to send EOF
+11-21 13:56:38.495  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:38.507  5597  5871 D UvcStream: [stream.cpp:666] frame=4025: previous frame failed to send EOF
+11-21 13:56:39.863  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:39.867  5597  5871 D UvcStream: [stream.cpp:666] frame=4066: previous frame failed to send EOF
+11-21 13:56:39.895  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:39.908  5597  5871 D UvcStream: [stream.cpp:666] frame=4067: previous frame failed to send EOF
+11-21 13:56:41.331  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:41.332  5597  5871 D UvcStream: [stream.cpp:666] frame=4110: previous frame failed to send EOF
+11-21 13:56:41.363  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:41.371  5597  5871 D UvcStream: [stream.cpp:666] frame=4111: previous frame failed to send EOF
+11-21 13:56:43.227  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:43.231  5597  5871 D UvcStream: [stream.cpp:666] frame=4167: previous frame failed to send EOF
+11-21 13:56:43.259  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:43.271  5597  5871 D UvcStream: [stream.cpp:666] frame=4168: previous frame failed to send EOF
+11-21 13:56:44.627  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:44.631  5597  5871 D UvcStream: [stream.cpp:666] frame=4209: previous frame failed to send EOF
+11-21 13:56:44.659  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:44.671  5597  5871 D UvcStream: [stream.cpp:666] frame=4210: previous frame failed to send EOF
+11-21 13:56:45.028  5597  6034 I Shot    : #3  49.8 in  1320 / 1335
+11-21 13:56:46.027  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:46.031  5597  5871 D UvcStream: [stream.cpp:666] frame=4251: previous frame failed to send EOF
+11-21 13:56:46.060  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:46.071  5597  5871 D UvcStream: [stream.cpp:666] frame=4252: previous frame failed to send EOF
+11-21 13:56:49.127  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:49.131  5597  5871 D UvcStream: [stream.cpp:666] frame=4344: previous frame failed to send EOF
+11-21 13:56:49.159  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:49.171  5597  5871 D UvcStream: [stream.cpp:666] frame=4345: previous frame failed to send EOF
+11-21 13:56:50.391  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:50.399  5597  5871 D UvcStream: [stream.cpp:666] frame=4382: previous frame failed to send EOF
+11-21 13:56:50.423  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:50.439  5597  5871 D UvcStream: [stream.cpp:666] frame=4383: previous frame failed to send EOF
+11-21 13:56:56.023  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:56.027  5597  5871 D UvcStream: [stream.cpp:666] frame=4551: previous frame failed to send EOF
+11-21 13:56:56.059  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:56.067  5597  5871 D UvcStream: [stream.cpp:666] frame=4552: previous frame failed to send EOF
+11-21 13:56:57.491  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:57.495  5597  5871 D UvcStream: [stream.cpp:666] frame=4595: previous frame failed to send EOF
+11-21 13:56:57.523  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:57.535  5597  5871 D UvcStream: [stream.cpp:666] frame=4596: previous frame failed to send EOF
+11-21 13:56:59.255  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:59.259  5597  5871 D UvcStream: [stream.cpp:666] frame=4648: previous frame failed to send EOF
+11-21 13:56:59.287  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:59.295  5597  5871 D UvcStream: [stream.cpp:666] frame=4649: previous frame failed to send EOF
+11-21 13:56:59.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:59.628  5597  5871 D UvcStream: [stream.cpp:666] frame=4659: previous frame failed to send EOF
+11-21 13:56:59.655  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:56:59.659  5597  5871 D UvcStream: [stream.cpp:666] frame=4660: previous frame failed to send EOF
+11-21 13:57:01.023  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:01.027  5597  5871 D UvcStream: [stream.cpp:666] frame=4701: previous frame failed to send EOF
+11-21 13:57:01.156  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:01.159  5597  5871 D UvcStream: [stream.cpp:666] frame=4705: previous frame failed to send EOF
+11-21 13:57:01.187  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:01.195  5597  5871 D UvcStream: [stream.cpp:666] frame=4706: previous frame failed to send EOF
+11-21 13:57:01.587  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:01.596  5597  5871 D UvcStream: [stream.cpp:666] frame=4718: previous frame failed to send EOF
+11-21 13:57:01.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:01.631  5597  5871 D UvcStream: [stream.cpp:666] frame=4719: previous frame failed to send EOF
+11-21 13:57:02.991  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:02.995  5597  5871 D UvcStream: [stream.cpp:666] frame=4760: previous frame failed to send EOF
+11-21 13:57:03.023  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:03.031  5597  5871 D UvcStream: [stream.cpp:666] frame=4761: previous frame failed to send EOF
+11-21 13:57:05.387  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:05.391  5597  5871 D UvcStream: [stream.cpp:666] frame=4832: previous frame failed to send EOF
+11-21 13:57:05.420  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:05.431  5597  5871 D UvcStream: [stream.cpp:666] frame=4833: previous frame failed to send EOF
+11-21 13:57:05.955  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:05.959  5597  5871 D UvcStream: [stream.cpp:666] frame=4849: previous frame failed to send EOF
+11-21 13:57:10.419  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:10.423  5597  5871 D UvcStream: [stream.cpp:666] frame=4983: previous frame failed to send EOF
+11-21 13:57:10.451  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:10.459  5597  5871 D UvcStream: [stream.cpp:666] frame=4984: previous frame failed to send EOF
+11-21 13:57:16.129  5597  6034 I Shot    : #4  52.1 in  1340 / 1348
+11-21 13:57:16.751  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:16.755  5597  5871 D UvcStream: [stream.cpp:666] frame=5173: previous frame failed to send EOF
+11-21 13:57:24.653  5597  6034 I Shot    : #5  47.1 in  1300 / 1319
+11-21 13:57:33.547  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:33.551  5597  5871 D UvcStream: [stream.cpp:666] frame=5677: previous frame failed to send EOF
+11-21 13:57:33.579  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:33.583  5597  5871 D UvcStream: [stream.cpp:666] frame=5678: previous frame failed to send EOF
+11-21 13:57:34.611  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:34.619  5597  5871 D UvcStream: [stream.cpp:666] frame=5709: previous frame failed to send EOF
+11-21 13:57:34.647  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:34.651  5597  5871 D UvcStream: [stream.cpp:666] frame=5710: previous frame failed to send EOF
+11-21 13:57:34.979  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:34.985  5597  5871 D UvcStream: [stream.cpp:666] frame=5720: previous frame failed to send EOF
+11-21 13:57:35.011  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:35.017  5597  5871 D UvcStream: [stream.cpp:666] frame=5721: previous frame failed to send EOF
+11-21 13:57:35.779  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:35.783  5597  5871 D UvcStream: [stream.cpp:666] frame=5744: previous frame failed to send EOF
+11-21 13:57:35.811  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:35.819  5597  5871 D UvcStream: [stream.cpp:666] frame=5745: previous frame failed to send EOF
+11-21 13:57:36.111  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:36.119  5597  5871 D UvcStream: [stream.cpp:666] frame=5754: previous frame failed to send EOF
+11-21 13:57:36.147  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:36.155  5597  5871 D UvcStream: [stream.cpp:666] frame=5755: previous frame failed to send EOF
+11-21 13:57:36.447  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:36.451  5597  5871 D UvcStream: [stream.cpp:666] frame=5764: previous frame failed to send EOF
+11-21 13:57:36.479  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:36.492  5597  5871 D UvcStream: [stream.cpp:666] frame=5765: previous frame failed to send EOF
+11-21 13:57:38.079  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:38.083  5597  5871 D UvcStream: [stream.cpp:666] frame=5813: previous frame failed to send EOF
+11-21 13:57:38.119  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:38.119  5597  5871 D UvcStream: [stream.cpp:666] frame=5814: previous frame failed to send EOF
+11-21 13:57:38.148  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:38.151  5597  5871 D UvcStream: [stream.cpp:666] frame=5815: previous frame failed to send EOF
+11-21 13:57:38.179  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:38.191  5597  5871 D UvcStream: [stream.cpp:666] frame=5816: previous frame failed to send EOF
+11-21 13:57:40.475  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:40.483  5597  5871 D UvcStream: [stream.cpp:666] frame=5885: previous frame failed to send EOF
+11-21 13:57:40.511  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:40.519  5597  5871 D UvcStream: [stream.cpp:666] frame=5886: previous frame failed to send EOF
+11-21 13:57:40.679  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:40.683  5597  5871 D UvcStream: [stream.cpp:666] frame=5891: previous frame failed to send EOF
+11-21 13:57:40.711  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:40.727  5597  5871 D UvcStream: [stream.cpp:666] frame=5892: previous frame failed to send EOF
+11-21 13:57:46.107  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:46.116  5597  5871 D UvcStream: [stream.cpp:666] frame=6054: previous frame failed to send EOF
+11-21 13:57:46.143  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:46.151  5597  5871 D UvcStream: [stream.cpp:666] frame=6055: previous frame failed to send EOF
+11-21 13:57:47.443  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:47.447  5597  5871 D UvcStream: [stream.cpp:666] frame=6094: previous frame failed to send EOF
+11-21 13:57:47.475  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:47.487  5597  5871 D UvcStream: [stream.cpp:666] frame=6095: previous frame failed to send EOF
+11-21 13:57:50.839  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:50.847  5597  5871 D UvcStream: [stream.cpp:666] frame=6196: previous frame failed to send EOF
+11-21 13:57:50.875  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:50.879  5597  5871 D UvcStream: [stream.cpp:666] frame=6197: previous frame failed to send EOF
+11-21 13:57:51.375  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:51.379  5597  5871 D UvcStream: [stream.cpp:666] frame=6212: previous frame failed to send EOF
+11-21 13:57:51.407  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:51.413  5597  5871 D UvcStream: [stream.cpp:666] frame=6213: previous frame failed to send EOF
+11-21 13:57:52.007  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:52.016  5597  5871 D UvcStream: [stream.cpp:666] frame=6231: previous frame failed to send EOF
+11-21 13:57:52.043  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:52.051  5597  5871 D UvcStream: [stream.cpp:666] frame=6232: previous frame failed to send EOF
+11-21 13:57:53.439  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:53.447  5597  5871 D UvcStream: [stream.cpp:666] frame=6274: previous frame failed to send EOF
+11-21 13:57:53.471  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:53.483  5597  5871 D UvcStream: [stream.cpp:666] frame=6275: previous frame failed to send EOF
+11-21 13:57:54.039  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:54.043  5597  5871 D UvcStream: [stream.cpp:666] frame=6292: previous frame failed to send EOF
+11-21 13:57:54.075  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:54.083  5597  5871 D UvcStream: [stream.cpp:666] frame=6293: previous frame failed to send EOF
+11-21 13:57:54.643  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:54.644  5597  5871 D UvcStream: [stream.cpp:666] frame=6310: previous frame failed to send EOF
+11-21 13:57:54.675  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:54.687  5597  5871 D UvcStream: [stream.cpp:666] frame=6311: previous frame failed to send EOF
+11-21 13:57:55.871  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:55.879  5597  5871 D UvcStream: [stream.cpp:666] frame=6347: previous frame failed to send EOF
+11-21 13:57:55.909  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:55.916  5597  5871 D UvcStream: [stream.cpp:666] frame=6348: previous frame failed to send EOF
+11-21 13:57:56.508  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:56.512  5597  5871 D UvcStream: [stream.cpp:666] frame=6366: previous frame failed to send EOF
+11-21 13:57:56.539  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:56.555  5597  5871 D UvcStream: [stream.cpp:666] frame=6367: previous frame failed to send EOF
+11-21 13:57:58.108  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:58.111  5597  5871 D UvcStream: [stream.cpp:666] frame=6414: previous frame failed to send EOF
+11-21 13:57:58.139  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:58.151  5597  5871 D UvcStream: [stream.cpp:666] frame=6415: previous frame failed to send EOF
+11-21 13:57:59.239  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:59.243  5597  5871 D UvcStream: [stream.cpp:666] frame=6448: previous frame failed to send EOF
+11-21 13:57:59.671  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:59.676  5597  5871 D UvcStream: [stream.cpp:666] frame=6461: previous frame failed to send EOF
+11-21 13:57:59.707  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:57:59.716  5597  5871 D UvcStream: [stream.cpp:666] frame=6462: previous frame failed to send EOF
+11-21 13:58:00.839  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:00.843  5597  5871 D UvcStream: [stream.cpp:666] frame=6496: previous frame failed to send EOF
+11-21 13:58:00.871  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:00.883  5597  5871 D UvcStream: [stream.cpp:666] frame=6497: previous frame failed to send EOF
+11-21 13:58:02.908  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:02.911  5597  5871 D UvcStream: [stream.cpp:666] frame=6558: previous frame failed to send EOF
+11-21 13:58:02.935  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:02.948  5597  5871 D UvcStream: [stream.cpp:666] frame=6559: previous frame failed to send EOF
+11-21 13:58:03.235  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:03.243  5597  5871 D UvcStream: [stream.cpp:666] frame=6568: previous frame failed to send EOF
+11-21 13:58:03.271  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:03.279  5597  5871 D UvcStream: [stream.cpp:666] frame=6569: previous frame failed to send EOF
+11-21 13:58:04.771  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:04.775  5597  5871 D UvcStream: [stream.cpp:666] frame=6614: previous frame failed to send EOF
+11-21 13:58:04.803  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:04.811  5597  5871 D UvcStream: [stream.cpp:666] frame=6615: previous frame failed to send EOF
+11-21 13:58:05.103  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:05.107  5597  5871 D UvcStream: [stream.cpp:666] frame=6624: previous frame failed to send EOF
+11-21 13:58:05.139  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:05.147  5597  5871 D UvcStream: [stream.cpp:666] frame=6625: previous frame failed to send EOF
+11-21 13:58:05.703  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:05.707  5597  5871 D UvcStream: [stream.cpp:666] frame=6642: previous frame failed to send EOF
+11-21 13:58:05.739  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:05.748  5597  5871 D UvcStream: [stream.cpp:666] frame=6643: previous frame failed to send EOF
+11-21 13:58:06.335  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:06.339  5597  5871 D UvcStream: [stream.cpp:666] frame=6661: previous frame failed to send EOF
+11-21 13:58:06.367  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:06.375  5597  5871 D UvcStream: [stream.cpp:666] frame=6662: previous frame failed to send EOF
+11-21 13:58:06.468  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:06.475  5597  5871 D UvcStream: [stream.cpp:666] frame=6665: previous frame failed to send EOF
+11-21 13:58:11.620  5597  6034 I Shot    : #6  51.7 in  1340 / 1345
+11-21 13:58:11.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:11.771  5597  5871 D UvcStream: [stream.cpp:666] frame=6824: previous frame failed to send EOF
+11-21 13:58:16.959  5597  6034 I Shot    : #7  51.5 in  1340 / 1345
+11-21 13:58:17.367  5597  6034 I Shot    : #8  51.6 in  1340 / 1345
+11-21 13:58:21.563  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:21.572  5597  5871 D UvcStream: [stream.cpp:666] frame=7118: previous frame failed to send EOF
+11-21 13:58:21.599  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:21.603  5597  5871 D UvcStream: [stream.cpp:666] frame=7119: previous frame failed to send EOF
+11-21 13:58:21.699  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:21.703  5597  5871 D UvcStream: [stream.cpp:666] frame=7122: previous frame failed to send EOF
+11-21 13:58:21.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:21.739  5597  5871 D UvcStream: [stream.cpp:666] frame=7123: previous frame failed to send EOF
+11-21 13:58:22.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:22.071  5597  5871 D UvcStream: [stream.cpp:666] frame=7133: previous frame failed to send EOF
+11-21 13:58:22.863  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:22.871  5597  5871 D UvcStream: [stream.cpp:666] frame=7157: previous frame failed to send EOF
+11-21 13:58:22.899  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:22.911  5597  5871 D UvcStream: [stream.cpp:666] frame=7158: previous frame failed to send EOF
+11-21 13:58:26.495  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:26.503  5597  5871 D UvcStream: [stream.cpp:666] frame=7266: previous frame failed to send EOF
+11-21 13:58:26.531  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:26.536  5597  5871 D UvcStream: [stream.cpp:666] frame=7267: previous frame failed to send EOF
+11-21 13:58:26.763  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:26.772  5597  5871 D UvcStream: [stream.cpp:666] frame=7274: previous frame failed to send EOF
+11-21 13:58:26.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:26.803  5597  5871 D UvcStream: [stream.cpp:666] frame=7275: previous frame failed to send EOF
+11-21 13:58:27.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:27.735  5597  5871 D UvcStream: [stream.cpp:666] frame=7303: previous frame failed to send EOF
+11-21 13:58:27.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:27.771  5597  5871 D UvcStream: [stream.cpp:666] frame=7304: previous frame failed to send EOF
+11-21 13:58:28.428  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:28.435  5597  5871 D UvcStream: [stream.cpp:666] frame=7324: previous frame failed to send EOF
+11-21 13:58:28.463  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:28.479  5597  5871 D UvcStream: [stream.cpp:666] frame=7325: previous frame failed to send EOF
+11-21 13:58:30.795  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:30.799  5597  5871 D UvcStream: [stream.cpp:666] frame=7395: previous frame failed to send EOF
+11-21 13:58:30.831  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:30.835  5597  5871 D UvcStream: [stream.cpp:666] frame=7396: previous frame failed to send EOF
+11-21 13:58:30.931  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:30.935  5597  5871 D UvcStream: [stream.cpp:666] frame=7399: previous frame failed to send EOF
+11-21 13:58:30.963  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:30.971  5597  5871 D UvcStream: [stream.cpp:666] frame=7400: previous frame failed to send EOF
+11-21 13:58:31.463  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:31.467  5597  5871 D UvcStream: [stream.cpp:666] frame=7415: previous frame failed to send EOF
+11-21 13:58:31.495  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:31.515  5597  5871 D UvcStream: [stream.cpp:666] frame=7416: previous frame failed to send EOF
+11-21 13:58:35.691  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:35.699  5597  5871 D UvcStream: [stream.cpp:666] frame=7542: previous frame failed to send EOF
+11-21 13:58:35.727  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:35.731  5597  5871 D UvcStream: [stream.cpp:666] frame=7543: previous frame failed to send EOF
+11-21 13:58:35.759  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:35.763  5597  5871 D UvcStream: [stream.cpp:666] frame=7544: previous frame failed to send EOF
+11-21 13:58:35.796  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:35.803  5597  5871 D UvcStream: [stream.cpp:666] frame=7545: previous frame failed to send EOF
+11-21 13:58:37.091  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:37.095  5597  5871 D UvcStream: [stream.cpp:666] frame=7584: previous frame failed to send EOF
+11-21 13:58:37.127  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:37.136  5597  5871 D UvcStream: [stream.cpp:666] frame=7585: previous frame failed to send EOF
+11-21 13:58:39.159  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:39.163  5597  5871 D UvcStream: [stream.cpp:666] frame=7646: previous frame failed to send EOF
+11-21 13:58:39.191  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:39.207  5597  5871 D UvcStream: [stream.cpp:666] frame=7647: previous frame failed to send EOF
+11-21 13:58:40.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:40.631  5597  5871 D UvcStream: [stream.cpp:666] frame=7690: previous frame failed to send EOF
+11-21 13:58:40.759  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:40.763  5597  5871 D UvcStream: [stream.cpp:666] frame=7694: previous frame failed to send EOF
+11-21 13:58:40.791  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:40.799  5597  5871 D UvcStream: [stream.cpp:666] frame=7695: previous frame failed to send EOF
+11-21 13:58:41.359  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:41.363  5597  5871 D UvcStream: [stream.cpp:666] frame=7712: previous frame failed to send EOF
+11-21 13:58:41.391  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:41.399  5597  5871 D UvcStream: [stream.cpp:666] frame=7713: previous frame failed to send EOF
+11-21 13:58:41.959  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:41.963  5597  5871 D UvcStream: [stream.cpp:666] frame=7730: previous frame failed to send EOF
+11-21 13:58:41.991  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:42.000  5597  5871 D UvcStream: [stream.cpp:666] frame=7731: previous frame failed to send EOF
+11-21 13:58:42.291  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:42.295  5597  5871 D UvcStream: [stream.cpp:666] frame=7740: previous frame failed to send EOF
+11-21 13:58:42.323  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:42.335  5597  5871 D UvcStream: [stream.cpp:666] frame=7741: previous frame failed to send EOF
+11-21 13:58:42.891  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:42.895  5597  5871 D UvcStream: [stream.cpp:666] frame=7758: previous frame failed to send EOF
+11-21 13:58:42.923  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:42.935  5597  5871 D UvcStream: [stream.cpp:666] frame=7759: previous frame failed to send EOF
+11-21 13:58:43.491  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:43.495  5597  5871 D UvcStream: [stream.cpp:666] frame=7776: previous frame failed to send EOF
+11-21 13:58:43.523  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:43.531  5597  5871 D UvcStream: [stream.cpp:666] frame=7777: previous frame failed to send EOF
+11-21 13:58:44.091  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:44.096  5597  5871 D UvcStream: [stream.cpp:666] frame=7794: previous frame failed to send EOF
+11-21 13:58:44.123  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:44.135  5597  5871 D UvcStream: [stream.cpp:666] frame=7795: previous frame failed to send EOF
+11-21 13:58:45.491  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:45.495  5597  5871 D UvcStream: [stream.cpp:666] frame=7836: previous frame failed to send EOF
+11-21 13:58:45.527  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:45.531  5597  5871 D UvcStream: [stream.cpp:666] frame=7837: previous frame failed to send EOF
+11-21 13:58:46.091  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:46.096  5597  5871 D UvcStream: [stream.cpp:666] frame=7854: previous frame failed to send EOF
+11-21 13:58:46.123  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:46.131  5597  5871 D UvcStream: [stream.cpp:666] frame=7855: previous frame failed to send EOF
+11-21 13:58:46.691  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:46.696  5597  5871 D UvcStream: [stream.cpp:666] frame=7872: previous frame failed to send EOF
+11-21 13:58:46.723  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:46.731  5597  5871 D UvcStream: [stream.cpp:666] frame=7873: previous frame failed to send EOF
+11-21 13:58:47.291  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.296  5597  5871 D UvcStream: [stream.cpp:666] frame=7890: previous frame failed to send EOF
+11-21 13:58:47.323  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.331  5597  5871 D UvcStream: [stream.cpp:666] frame=7891: previous frame failed to send EOF
+11-21 13:58:47.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.627  5597  5871 D UvcStream: [stream.cpp:666] frame=7900: previous frame failed to send EOF
+11-21 13:58:47.659  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.663  5597  5871 D UvcStream: [stream.cpp:666] frame=7901: previous frame failed to send EOF
+11-21 13:58:47.959  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.963  5597  5871 D UvcStream: [stream.cpp:666] frame=7910: previous frame failed to send EOF
+11-21 13:58:47.991  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:47.999  5597  5871 D UvcStream: [stream.cpp:666] frame=7911: previous frame failed to send EOF
+11-21 13:58:48.291  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:48.295  5597  5871 D UvcStream: [stream.cpp:666] frame=7920: previous frame failed to send EOF
+11-21 13:58:48.323  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:48.331  5597  5871 D UvcStream: [stream.cpp:666] frame=7921: previous frame failed to send EOF
+11-21 13:58:48.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:48.627  5597  5871 D UvcStream: [stream.cpp:666] frame=7930: previous frame failed to send EOF
+11-21 13:58:48.659  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:48.667  5597  5871 D UvcStream: [stream.cpp:666] frame=7931: previous frame failed to send EOF
+11-21 13:58:50.187  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:50.195  5597  5871 D UvcStream: [stream.cpp:666] frame=7977: previous frame failed to send EOF
+11-21 13:58:50.223  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:50.231  5597  5871 D UvcStream: [stream.cpp:666] frame=7978: previous frame failed to send EOF
+11-21 13:58:50.523  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:50.527  5597  5871 D UvcStream: [stream.cpp:666] frame=7987: previous frame failed to send EOF
+11-21 13:58:50.555  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:50.563  5597  5871 D UvcStream: [stream.cpp:666] frame=7988: previous frame failed to send EOF
+11-21 13:58:51.123  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:51.127  5597  5871 D UvcStream: [stream.cpp:666] frame=8005: previous frame failed to send EOF
+11-21 13:58:51.155  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:51.163  5597  5871 D UvcStream: [stream.cpp:666] frame=8006: previous frame failed to send EOF
+11-21 13:58:51.723  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:51.727  5597  5871 D UvcStream: [stream.cpp:666] frame=8023: previous frame failed to send EOF
+11-21 13:58:51.755  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:51.767  5597  5871 D UvcStream: [stream.cpp:666] frame=8024: previous frame failed to send EOF
+11-21 13:58:53.123  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:53.127  5597  5871 D UvcStream: [stream.cpp:666] frame=8065: previous frame failed to send EOF
+11-21 13:58:53.156  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:53.167  5597  5871 D UvcStream: [stream.cpp:666] frame=8066: previous frame failed to send EOF
+11-21 13:58:54.255  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:54.259  5597  5871 D UvcStream: [stream.cpp:666] frame=8099: previous frame failed to send EOF
+11-21 13:58:54.287  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:54.300  5597  5871 D UvcStream: [stream.cpp:666] frame=8100: previous frame failed to send EOF
+11-21 13:58:55.656  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:55.659  5597  5871 D UvcStream: [stream.cpp:666] frame=8141: previous frame failed to send EOF
+11-21 13:58:55.687  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:55.699  5597  5871 D UvcStream: [stream.cpp:666] frame=8142: previous frame failed to send EOF
+11-21 13:58:57.923  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:57.927  5597  5871 D UvcStream: [stream.cpp:666] frame=8209: previous frame failed to send EOF
+11-21 13:58:57.956  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:57.963  5597  5871 D UvcStream: [stream.cpp:666] frame=8210: previous frame failed to send EOF
+11-21 13:58:58.787  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:58.791  5597  5871 D UvcStream: [stream.cpp:666] frame=8235: previous frame failed to send EOF
+11-21 13:58:58.820  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:58.828  5597  5871 D UvcStream: [stream.cpp:666] frame=8236: previous frame failed to send EOF
+11-21 13:58:59.255  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:59.259  5597  5871 D UvcStream: [stream.cpp:666] frame=8249: previous frame failed to send EOF
+11-21 13:58:59.287  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:58:59.295  5597  5871 D UvcStream: [stream.cpp:666] frame=8250: previous frame failed to send EOF
+11-21 13:59:00.651  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:00.659  5597  5871 D UvcStream: [stream.cpp:666] frame=8291: previous frame failed to send EOF
+11-21 13:59:00.687  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:00.695  5597  5871 D UvcStream: [stream.cpp:666] frame=8292: previous frame failed to send EOF
+11-21 13:59:02.055  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:02.059  5597  5871 D UvcStream: [stream.cpp:666] frame=8333: previous frame failed to send EOF
+11-21 13:59:02.087  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:02.095  5597  5871 D UvcStream: [stream.cpp:666] frame=8334: previous frame failed to send EOF
+11-21 13:59:03.451  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:03.459  5597  5871 D UvcStream: [stream.cpp:666] frame=8375: previous frame failed to send EOF
+11-21 13:59:03.483  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:03.495  5597  5871 D UvcStream: [stream.cpp:666] frame=8376: previous frame failed to send EOF
+11-21 13:59:04.851  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:04.859  5597  5871 D UvcStream: [stream.cpp:666] frame=8417: previous frame failed to send EOF
+11-21 13:59:04.883  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:04.899  5597  5871 D UvcStream: [stream.cpp:666] frame=8418: previous frame failed to send EOF
+11-21 13:59:06.251  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:06.255  5597  5871 D UvcStream: [stream.cpp:666] frame=8459: previous frame failed to send EOF
+11-21 13:59:06.283  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:06.296  5597  5871 D UvcStream: [stream.cpp:666] frame=8460: previous frame failed to send EOF
+11-21 13:59:07.651  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:07.655  5597  5871 D UvcStream: [stream.cpp:666] frame=8501: previous frame failed to send EOF
+11-21 13:59:07.683  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:07.695  5597  5871 D UvcStream: [stream.cpp:666] frame=8502: previous frame failed to send EOF
+11-21 13:59:08.406  5597  6034 I Shot    : #9  50.8 in  1320 / 1340
+11-21 13:59:09.051  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:09.055  5597  5871 D UvcStream: [stream.cpp:666] frame=8543: previous frame failed to send EOF
+11-21 13:59:09.083  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:09.095  5597  5871 D UvcStream: [stream.cpp:666] frame=8544: previous frame failed to send EOF
+11-21 13:59:10.451  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:10.458  5597  5871 D UvcStream: [stream.cpp:666] frame=8585: previous frame failed to send EOF
+11-21 13:59:10.483  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:10.495  5597  5871 D UvcStream: [stream.cpp:666] frame=8586: previous frame failed to send EOF
+11-21 13:59:11.852  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:11.856  5597  5871 D UvcStream: [stream.cpp:666] frame=8627: previous frame failed to send EOF
+11-21 13:59:11.883  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:11.895  5597  5871 D UvcStream: [stream.cpp:666] frame=8628: previous frame failed to send EOF
+11-21 13:59:13.247  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:13.255  5597  5871 D UvcStream: [stream.cpp:666] frame=8669: previous frame failed to send EOF
+11-21 13:59:13.283  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:13.295  5597  5871 D UvcStream: [stream.cpp:666] frame=8670: previous frame failed to send EOF
+11-21 13:59:14.783  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:14.787  5597  5871 D UvcStream: [stream.cpp:666] frame=8715: previous frame failed to send EOF
+11-21 13:59:14.815  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:14.823  5597  5871 D UvcStream: [stream.cpp:666] frame=8716: previous frame failed to send EOF
+11-21 13:59:14.915  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:14.919  5597  5871 D UvcStream: [stream.cpp:666] frame=8719: previous frame failed to send EOF
+11-21 13:59:14.951  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:14.955  5597  5871 D UvcStream: [stream.cpp:666] frame=8720: previous frame failed to send EOF
+11-21 13:59:15.247  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:15.256  5597  5871 D UvcStream: [stream.cpp:666] frame=8729: previous frame failed to send EOF
+11-21 13:59:15.283  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:15.296  5597  5871 D UvcStream: [stream.cpp:666] frame=8730: previous frame failed to send EOF
+11-21 13:59:16.191  5597  6034 I Shot    : #10  50.5 in  1320 / 1339
+11-21 13:59:16.652  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:16.652  5597  5871 D UvcStream: [stream.cpp:666] frame=8771: previous frame failed to send EOF
+11-21 13:59:16.683  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:16.695  5597  5871 D UvcStream: [stream.cpp:666] frame=8772: previous frame failed to send EOF
+11-21 13:59:17.640  5597  6034 I Shot    : #11  51.4 in  1340 / 1344
+11-21 13:59:18.047  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:18.052  5597  5871 D UvcStream: [stream.cpp:666] frame=8813: previous frame failed to send EOF
+11-21 13:59:18.079  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:18.091  5597  5871 D UvcStream: [stream.cpp:666] frame=8814: previous frame failed to send EOF
+11-21 13:59:20.379  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:20.387  5597  5871 D UvcStream: [stream.cpp:666] frame=8883: previous frame failed to send EOF
+11-21 13:59:20.447  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:20.451  5597  5871 D UvcStream: [stream.cpp:666] frame=8885: previous frame failed to send EOF
+11-21 13:59:20.483  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:20.487  5597  5871 D UvcStream: [stream.cpp:666] frame=8886: previous frame failed to send EOF
+11-21 13:59:20.716  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:20.719  5597  5871 D UvcStream: [stream.cpp:666] frame=8893: previous frame failed to send EOF
+11-21 13:59:20.747  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:20.763  5597  5871 D UvcStream: [stream.cpp:666] frame=8894: previous frame failed to send EOF
+11-21 13:59:22.779  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:22.783  5597  5871 D UvcStream: [stream.cpp:666] frame=8955: previous frame failed to send EOF
+11-21 13:59:22.815  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:22.823  5597  5871 D UvcStream: [stream.cpp:666] frame=8956: previous frame failed to send EOF
+11-21 13:59:24.547  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:24.551  5597  5871 D UvcStream: [stream.cpp:666] frame=9008: previous frame failed to send EOF
+11-21 13:59:24.579  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:24.591  5597  5871 D UvcStream: [stream.cpp:666] frame=9009: previous frame failed to send EOF
+11-21 13:59:25.579  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:25.583  5597  5871 D UvcStream: [stream.cpp:666] frame=9039: previous frame failed to send EOF
+11-21 13:59:25.611  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:25.619  5597  5871 D UvcStream: [stream.cpp:666] frame=9040: previous frame failed to send EOF
+11-21 13:59:26.847  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:26.851  5597  5871 D UvcStream: [stream.cpp:666] frame=9077: previous frame failed to send EOF
+11-21 13:59:26.879  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:26.883  5597  5871 D UvcStream: [stream.cpp:666] frame=9078: previous frame failed to send EOF
+11-21 13:59:27.711  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:27.715  5597  5871 D UvcStream: [stream.cpp:666] frame=9103: previous frame failed to send EOF
+11-21 13:59:27.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:27.751  5597  5871 D UvcStream: [stream.cpp:666] frame=9104: previous frame failed to send EOF
+11-21 13:59:29.211  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:29.215  5597  5871 D UvcStream: [stream.cpp:666] frame=9148: previous frame failed to send EOF
+11-21 13:59:29.243  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:29.251  5597  5871 D UvcStream: [stream.cpp:666] frame=9149: previous frame failed to send EOF
+11-21 13:59:30.311  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:30.316  5597  5871 D UvcStream: [stream.cpp:666] frame=9181: previous frame failed to send EOF
+11-21 13:59:30.411  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:30.416  5597  5871 D UvcStream: [stream.cpp:666] frame=9184: previous frame failed to send EOF
+11-21 13:59:31.275  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:31.283  5597  5871 D UvcStream: [stream.cpp:666] frame=9210: previous frame failed to send EOF
+11-21 13:59:31.312  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:31.316  5597  5871 D UvcStream: [stream.cpp:666] frame=9211: previous frame failed to send EOF
+11-21 13:59:31.711  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:31.715  5597  5871 D UvcStream: [stream.cpp:666] frame=9223: previous frame failed to send EOF
+11-21 13:59:31.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:31.751  5597  5871 D UvcStream: [stream.cpp:666] frame=9224: previous frame failed to send EOF
+11-21 13:59:32.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:32.751  5597  5871 D UvcStream: [stream.cpp:666] frame=9254: previous frame failed to send EOF
+11-21 13:59:32.775  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:32.784  5597  5871 D UvcStream: [stream.cpp:666] frame=9255: previous frame failed to send EOF
+11-21 13:59:33.076  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:33.083  5597  5871 D UvcStream: [stream.cpp:666] frame=9264: previous frame failed to send EOF
+11-21 13:59:33.111  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:33.115  5597  5871 D UvcStream: [stream.cpp:666] frame=9265: previous frame failed to send EOF
+11-21 13:59:33.175  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:33.183  5597  5871 D UvcStream: [stream.cpp:666] frame=9267: previous frame failed to send EOF
+11-21 13:59:33.211  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:33.219  5597  5871 D UvcStream: [stream.cpp:666] frame=9268: previous frame failed to send EOF
+11-21 13:59:33.976  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:33.983  5597  5871 D UvcStream: [stream.cpp:666] frame=9291: previous frame failed to send EOF
+11-21 13:59:34.011  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:34.016  5597  5871 D UvcStream: [stream.cpp:666] frame=9292: previous frame failed to send EOF
+11-21 13:59:34.143  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:34.147  5597  5871 D UvcStream: [stream.cpp:666] frame=9296: previous frame failed to send EOF
+11-21 13:59:34.175  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:34.183  5597  5871 D UvcStream: [stream.cpp:666] frame=9297: previous frame failed to send EOF
+11-21 13:59:35.107  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.115  5597  5871 D UvcStream: [stream.cpp:666] frame=9325: previous frame failed to send EOF
+11-21 13:59:35.143  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.147  5597  5871 D UvcStream: [stream.cpp:666] frame=9326: previous frame failed to send EOF
+11-21 13:59:35.243  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.247  5597  5871 D UvcStream: [stream.cpp:666] frame=9329: previous frame failed to send EOF
+11-21 13:59:35.275  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.283  5597  5871 D UvcStream: [stream.cpp:666] frame=9330: previous frame failed to send EOF
+11-21 13:59:35.376  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.383  5597  5871 D UvcStream: [stream.cpp:666] frame=9333: previous frame failed to send EOF
+11-21 13:59:35.407  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:35.415  5597  5871 D UvcStream: [stream.cpp:666] frame=9334: previous frame failed to send EOF
+11-21 13:59:36.112  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:36.116  5597  5871 D UvcStream: [stream.cpp:666] frame=9355: previous frame failed to send EOF
+11-21 13:59:36.711  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:36.715  5597  5871 D UvcStream: [stream.cpp:666] frame=9373: previous frame failed to send EOF
+11-21 13:59:36.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:36.747  5597  5871 D UvcStream: [stream.cpp:666] frame=9374: previous frame failed to send EOF
+11-21 13:59:37.675  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:37.679  5597  5871 D UvcStream: [stream.cpp:666] frame=9402: previous frame failed to send EOF
+11-21 13:59:37.707  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:37.715  5597  5871 D UvcStream: [stream.cpp:666] frame=9403: previous frame failed to send EOF
+11-21 13:59:38.207  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:38.215  5597  5871 D UvcStream: [stream.cpp:666] frame=9418: previous frame failed to send EOF
+11-21 13:59:38.243  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:38.247  5597  5871 D UvcStream: [stream.cpp:666] frame=9419: previous frame failed to send EOF
+11-21 13:59:38.775  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:38.779  5597  5871 D UvcStream: [stream.cpp:666] frame=9435: previous frame failed to send EOF
+11-21 13:59:38.807  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:38.815  5597  5871 D UvcStream: [stream.cpp:666] frame=9436: previous frame failed to send EOF
+11-21 13:59:39.876  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:39.879  5597  5871 D UvcStream: [stream.cpp:666] frame=9468: previous frame failed to send EOF
+11-21 13:59:39.939  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:39.947  5597  5871 D UvcStream: [stream.cpp:666] frame=9470: previous frame failed to send EOF
+11-21 13:59:40.639  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:40.647  5597  5871 D UvcStream: [stream.cpp:666] frame=9491: previous frame failed to send EOF
+11-21 13:59:40.676  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:40.679  5597  5871 D UvcStream: [stream.cpp:666] frame=9492: previous frame failed to send EOF
+11-21 13:59:40.971  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:40.979  5597  5871 D UvcStream: [stream.cpp:666] frame=9501: previous frame failed to send EOF
+11-21 13:59:41.007  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:41.015  5597  5871 D UvcStream: [stream.cpp:666] frame=9502: previous frame failed to send EOF
+11-21 13:59:41.643  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:41.647  5597  5871 D UvcStream: [stream.cpp:666] frame=9521: previous frame failed to send EOF
+11-21 13:59:41.676  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:41.683  5597  5871 D UvcStream: [stream.cpp:666] frame=9522: previous frame failed to send EOF
+11-21 13:59:42.307  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:42.311  5597  5871 D UvcStream: [stream.cpp:666] frame=9541: previous frame failed to send EOF
+11-21 13:59:43.007  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:43.011  5597  5871 D UvcStream: [stream.cpp:666] frame=9562: previous frame failed to send EOF
+11-21 13:59:43.207  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:43.211  5597  5871 D UvcStream: [stream.cpp:666] frame=9568: previous frame failed to send EOF
+11-21 13:59:43.672  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:43.679  5597  5871 D UvcStream: [stream.cpp:666] frame=9582: previous frame failed to send EOF
+11-21 13:59:44.139  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:44.143  5597  5871 D UvcStream: [stream.cpp:666] frame=9596: previous frame failed to send EOF
+11-21 13:59:44.171  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:44.181  5597  5871 D UvcStream: [stream.cpp:666] frame=9597: previous frame failed to send EOF
+11-21 13:59:47.476  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:47.480  5597  5871 D UvcStream: [stream.cpp:666] frame=9696: previous frame failed to send EOF
+11-21 13:59:47.507  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:47.515  5597  5871 D UvcStream: [stream.cpp:666] frame=9697: previous frame failed to send EOF
+11-21 13:59:48.707  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:48.712  5597  5871 D UvcStream: [stream.cpp:666] frame=9733: previous frame failed to send EOF
+11-21 13:59:48.739  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:48.756  5597  5871 D UvcStream: [stream.cpp:666] frame=9734: previous frame failed to send EOF
+11-21 13:59:51.007  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:51.011  5597  5871 D UvcStream: [stream.cpp:666] frame=9802: previous frame failed to send EOF
+11-21 13:59:51.039  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:51.051  5597  5871 D UvcStream: [stream.cpp:666] frame=9803: previous frame failed to send EOF
+11-21 13:59:52.704  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:52.711  5597  5871 D UvcStream: [stream.cpp:666] frame=9853: previous frame failed to send EOF
+11-21 13:59:52.737  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:52.744  5597  5871 D UvcStream: [stream.cpp:666] frame=9854: previous frame failed to send EOF
+11-21 13:59:52.971  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:52.975  5597  5871 D UvcStream: [stream.cpp:666] frame=9861: previous frame failed to send EOF
+11-21 13:59:53.439  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:53.443  5597  5871 D UvcStream: [stream.cpp:666] frame=9875: previous frame failed to send EOF
+11-21 13:59:53.471  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:53.475  5597  5871 D UvcStream: [stream.cpp:666] frame=9876: previous frame failed to send EOF
+11-21 13:59:54.171  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:54.175  5597  5871 D UvcStream: [stream.cpp:666] frame=9897: previous frame failed to send EOF
+11-21 13:59:54.203  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:54.216  5597  5871 D UvcStream: [stream.cpp:666] frame=9898: previous frame failed to send EOF
+11-21 13:59:56.403  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:56.408  5597  5871 D UvcStream: [stream.cpp:666] frame=9964: previous frame failed to send EOF
+11-21 13:59:56.436  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:56.443  5597  5871 D UvcStream: [stream.cpp:666] frame=9965: previous frame failed to send EOF
+11-21 13:59:58.081  5597  6034 I Shot    : #12  40.5 in  1260 / 1282
+11-21 13:59:59.003  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:59.007  5597  5871 D UvcStream: [stream.cpp:666] frame=10042: previous frame failed to send EOF
+11-21 13:59:59.035  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 13:59:59.047  5597  5871 D UvcStream: [stream.cpp:666] frame=10043: previous frame failed to send EOF
+11-21 14:00:01.367  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:01.371  5597  5871 D UvcStream: [stream.cpp:666] frame=10113: previous frame failed to send EOF
+11-21 14:00:01.403  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:01.411  5597  5871 D UvcStream: [stream.cpp:666] frame=10114: previous frame failed to send EOF
+11-21 14:00:03.467  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:03.471  5597  5871 D UvcStream: [stream.cpp:666] frame=10176: previous frame failed to send EOF
+11-21 14:00:03.504  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:03.512  5597  5871 D UvcStream: [stream.cpp:666] frame=10177: previous frame failed to send EOF
+11-21 14:00:04.599  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:04.607  5597  5871 D UvcStream: [stream.cpp:666] frame=10210: previous frame failed to send EOF
+11-21 14:00:04.637  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:04.643  5597  5871 D UvcStream: [stream.cpp:666] frame=10211: previous frame failed to send EOF
+11-21 14:00:05.067  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:05.071  5597  5871 D UvcStream: [stream.cpp:666] frame=10224: previous frame failed to send EOF
+11-21 14:00:05.099  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:05.111  5597  5871 D UvcStream: [stream.cpp:666] frame=10225: previous frame failed to send EOF
+11-21 14:00:06.199  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:06.203  5597  5871 D UvcStream: [stream.cpp:666] frame=10258: previous frame failed to send EOF
+11-21 14:00:06.235  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:06.247  5597  5871 D UvcStream: [stream.cpp:666] frame=10259: previous frame failed to send EOF
+11-21 14:00:08.131  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:08.140  5597  5871 D UvcStream: [stream.cpp:666] frame=10316: previous frame failed to send EOF
+11-21 14:00:08.167  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:08.175  5597  5871 D UvcStream: [stream.cpp:666] frame=10317: previous frame failed to send EOF
+11-21 14:00:08.467  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:08.471  5597  5871 D UvcStream: [stream.cpp:666] frame=10326: previous frame failed to send EOF
+11-21 14:00:08.499  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:08.508  5597  5871 D UvcStream: [stream.cpp:666] frame=10327: previous frame failed to send EOF
+11-21 14:00:08.879  5597  6034 I Shot    : #13  52.3 in  1340 / 1349
+11-21 14:00:09.067  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:09.071  5597  5871 D UvcStream: [stream.cpp:666] frame=10344: previous frame failed to send EOF
+11-21 14:00:09.099  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:09.108  5597  5871 D UvcStream: [stream.cpp:666] frame=10345: previous frame failed to send EOF
+11-21 14:00:09.667  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:09.672  5597  5871 D UvcStream: [stream.cpp:666] frame=10362: previous frame failed to send EOF
+11-21 14:00:09.700  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:09.707  5597  5871 D UvcStream: [stream.cpp:666] frame=10363: previous frame failed to send EOF
+11-21 14:00:10.033  5597  6034 I Shot    : #14  52.4 in  1340 / 1350
+11-21 14:00:10.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:10.272  5597  5871 D UvcStream: [stream.cpp:666] frame=10380: previous frame failed to send EOF
+11-21 14:00:10.300  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:10.307  5597  5871 D UvcStream: [stream.cpp:666] frame=10381: previous frame failed to send EOF
+11-21 14:00:10.323  5597  6034 I Shot    : #15  52.3 in  1360 / 1349
+11-21 14:00:10.599  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:10.603  5597  5871 D UvcStream: [stream.cpp:666] frame=10390: previous frame failed to send EOF
+11-21 14:00:10.631  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:10.643  5597  5871 D UvcStream: [stream.cpp:666] frame=10391: previous frame failed to send EOF
+11-21 14:00:11.199  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:11.203  5597  5871 D UvcStream: [stream.cpp:666] frame=10408: previous frame failed to send EOF
+11-21 14:00:11.232  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:11.239  5597  5871 D UvcStream: [stream.cpp:666] frame=10409: previous frame failed to send EOF
+11-21 14:00:11.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:11.803  5597  5871 D UvcStream: [stream.cpp:666] frame=10426: previous frame failed to send EOF
+11-21 14:00:11.832  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:11.840  5597  5871 D UvcStream: [stream.cpp:666] frame=10427: previous frame failed to send EOF
+11-21 14:00:12.131  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:12.135  5597  5871 D UvcStream: [stream.cpp:666] frame=10436: previous frame failed to send EOF
+11-21 14:00:12.167  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:12.175  5597  5871 D UvcStream: [stream.cpp:666] frame=10437: previous frame failed to send EOF
+11-21 14:00:12.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:12.736  5597  5871 D UvcStream: [stream.cpp:666] frame=10454: previous frame failed to send EOF
+11-21 14:00:12.767  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:12.771  5597  5871 D UvcStream: [stream.cpp:666] frame=10455: previous frame failed to send EOF
+11-21 14:00:13.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:13.072  5597  5871 D UvcStream: [stream.cpp:666] frame=10464: previous frame failed to send EOF
+11-21 14:00:13.395  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:13.405  5597  5871 D UvcStream: [stream.cpp:666] frame=10474: previous frame failed to send EOF
+11-21 14:00:13.433  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:13.439  5597  5871 D UvcStream: [stream.cpp:666] frame=10475: previous frame failed to send EOF
+11-21 14:00:13.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:13.735  5597  5871 D UvcStream: [stream.cpp:666] frame=10484: previous frame failed to send EOF
+11-21 14:00:13.763  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:13.771  5597  5871 D UvcStream: [stream.cpp:666] frame=10485: previous frame failed to send EOF
+11-21 14:00:14.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.072  5597  5871 D UvcStream: [stream.cpp:666] frame=10494: previous frame failed to send EOF
+11-21 14:00:14.099  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.107  5597  5871 D UvcStream: [stream.cpp:666] frame=10495: previous frame failed to send EOF
+11-21 14:00:14.399  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.403  5597  5871 D UvcStream: [stream.cpp:666] frame=10504: previous frame failed to send EOF
+11-21 14:00:14.432  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.439  5597  5871 D UvcStream: [stream.cpp:666] frame=10505: previous frame failed to send EOF
+11-21 14:00:14.763  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.771  5597  5871 D UvcStream: [stream.cpp:666] frame=10515: previous frame failed to send EOF
+11-21 14:00:14.799  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.803  5597  5871 D UvcStream: [stream.cpp:666] frame=10516: previous frame failed to send EOF
+11-21 14:00:14.895  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.903  5597  5871 D UvcStream: [stream.cpp:666] frame=10519: previous frame failed to send EOF
+11-21 14:00:14.931  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:14.939  5597  5871 D UvcStream: [stream.cpp:666] frame=10520: previous frame failed to send EOF
+11-21 14:00:15.499  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:15.503  5597  5871 D UvcStream: [stream.cpp:666] frame=10537: previous frame failed to send EOF
+11-21 14:00:15.532  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:15.543  5597  5871 D UvcStream: [stream.cpp:666] frame=10538: previous frame failed to send EOF
+11-21 14:00:16.631  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:16.635  5597  5871 D UvcStream: [stream.cpp:666] frame=10571: previous frame failed to send EOF
+11-21 14:00:16.663  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:16.671  5597  5871 D UvcStream: [stream.cpp:666] frame=10572: previous frame failed to send EOF
+11-21 14:00:17.231  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.235  5597  5871 D UvcStream: [stream.cpp:666] frame=10589: previous frame failed to send EOF
+11-21 14:00:17.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.272  5597  5871 D UvcStream: [stream.cpp:666] frame=10590: previous frame failed to send EOF
+11-21 14:00:17.363  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.367  5597  5871 D UvcStream: [stream.cpp:666] frame=10593: previous frame failed to send EOF
+11-21 14:00:17.399  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.403  5597  5871 D UvcStream: [stream.cpp:666] frame=10594: previous frame failed to send EOF
+11-21 14:00:17.763  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.767  5597  5871 D UvcStream: [stream.cpp:666] frame=10605: previous frame failed to send EOF
+11-21 14:00:17.963  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:17.967  5597  5871 D UvcStream: [stream.cpp:666] frame=10611: previous frame failed to send EOF
+11-21 14:00:17.995  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.003  5597  5871 D UvcStream: [stream.cpp:666] frame=10612: previous frame failed to send EOF
+11-21 14:00:18.095  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.103  5597  5871 D UvcStream: [stream.cpp:666] frame=10615: previous frame failed to send EOF
+11-21 14:00:18.131  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.135  5597  5871 D UvcStream: [stream.cpp:666] frame=10616: previous frame failed to send EOF
+11-21 14:00:18.233  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.235  5597  5871 D UvcStream: [stream.cpp:666] frame=10619: previous frame failed to send EOF
+11-21 14:00:18.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.272  5597  5871 D UvcStream: [stream.cpp:666] frame=10620: previous frame failed to send EOF
+11-21 14:00:18.563  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.567  5597  5871 D UvcStream: [stream.cpp:666] frame=10629: previous frame failed to send EOF
+11-21 14:00:18.595  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.603  5597  5871 D UvcStream: [stream.cpp:666] frame=10630: previous frame failed to send EOF
+11-21 14:00:18.995  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:18.999  5597  5871 D UvcStream: [stream.cpp:666] frame=10642: previous frame failed to send EOF
+11-21 14:00:19.032  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:19.035  5597  5871 D UvcStream: [stream.cpp:666] frame=10643: previous frame failed to send EOF
+11-21 14:00:19.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:19.267  5597  5871 D UvcStream: [stream.cpp:666] frame=10650: previous frame failed to send EOF
+11-21 14:00:19.353  5597  6034 I Shot    : #16  48.2 in  1320 / 1326
+11-21 14:00:19.714  5597  6034 I Shot    : #17  49.8 in  1320 / 1335
+11-21 14:00:20.460  5597  6034 I Shot    : #18  53.1 in  1340 / 1353
+11-21 14:00:20.531  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:20.536  5597  5871 D UvcStream: [stream.cpp:666] frame=10688: previous frame failed to send EOF
+11-21 14:00:20.563  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:20.571  5597  5871 D UvcStream: [stream.cpp:666] frame=10689: previous frame failed to send EOF
+11-21 14:00:21.263  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.267  5597  5871 D UvcStream: [stream.cpp:666] frame=10710: previous frame failed to send EOF
+11-21 14:00:21.296  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.303  5597  5871 D UvcStream: [stream.cpp:666] frame=10711: previous frame failed to send EOF
+11-21 14:00:21.395  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.399  5597  5871 D UvcStream: [stream.cpp:666] frame=10714: previous frame failed to send EOF
+11-21 14:00:21.427  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.435  5597  5871 D UvcStream: [stream.cpp:666] frame=10715: previous frame failed to send EOF
+11-21 14:00:21.731  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.735  5597  5871 D UvcStream: [stream.cpp:666] frame=10724: previous frame failed to send EOF
+11-21 14:00:21.763  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:21.768  5597  5871 D UvcStream: [stream.cpp:666] frame=10725: previous frame failed to send EOF
+11-21 14:00:22.063  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:22.068  5597  5871 D UvcStream: [stream.cpp:666] frame=10734: previous frame failed to send EOF
+11-21 14:00:22.095  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:22.103  5597  5871 D UvcStream: [stream.cpp:666] frame=10735: previous frame failed to send EOF
+11-21 14:00:22.395  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:22.399  5597  5871 D UvcStream: [stream.cpp:666] frame=10744: previous frame failed to send EOF
+11-21 14:00:22.431  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:22.436  5597  5871 D UvcStream: [stream.cpp:666] frame=10745: previous frame failed to send EOF
+11-21 14:00:22.996  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:22.999  5597  5871 D UvcStream: [stream.cpp:666] frame=10762: previous frame failed to send EOF
+11-21 14:00:23.027  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:23.038  5597  5871 D UvcStream: [stream.cpp:666] frame=10763: previous frame failed to send EOF
+11-21 14:00:23.327  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:23.331  5597  5871 D UvcStream: [stream.cpp:666] frame=10772: previous frame failed to send EOF
+11-21 14:00:24.427  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:24.432  5597  5871 D UvcStream: [stream.cpp:666] frame=10805: previous frame failed to send EOF
+11-21 14:00:24.463  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:24.472  5597  5871 D UvcStream: [stream.cpp:666] frame=10806: previous frame failed to send EOF
+11-21 14:00:25.627  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:25.636  5597  5871 D UvcStream: [stream.cpp:666] frame=10841: previous frame failed to send EOF
+11-21 14:00:25.663  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:25.667  5597  5871 D UvcStream: [stream.cpp:666] frame=10842: previous frame failed to send EOF
+11-21 14:00:26.027  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:26.035  5597  5871 D UvcStream: [stream.cpp:666] frame=10853: previous frame failed to send EOF
+11-21 14:00:26.459  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:26.467  5597  5871 D UvcStream: [stream.cpp:666] frame=10866: previous frame failed to send EOF
+11-21 14:00:26.495  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:26.499  5597  5871 D UvcStream: [stream.cpp:666] frame=10867: previous frame failed to send EOF
+11-21 14:00:26.527  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:26.539  5597  5871 D UvcStream: [stream.cpp:666] frame=10868: previous frame failed to send EOF
+11-21 14:00:27.859  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:27.863  5597  5871 D UvcStream: [stream.cpp:666] frame=10908: previous frame failed to send EOF
+11-21 14:00:27.895  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:27.899  5597  5871 D UvcStream: [stream.cpp:666] frame=10909: previous frame failed to send EOF
+11-21 14:00:30.927  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:30.931  5597  5871 D UvcStream: [stream.cpp:666] frame=11000: previous frame failed to send EOF
+11-21 14:00:31.223  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:31.231  5597  5871 D UvcStream: [stream.cpp:666] frame=11009: previous frame failed to send EOF
+11-21 14:00:31.327  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:31.331  5597  5871 D UvcStream: [stream.cpp:666] frame=11012: previous frame failed to send EOF
+11-21 14:00:31.791  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:31.795  5597  5871 D UvcStream: [stream.cpp:666] frame=11026: previous frame failed to send EOF
+11-21 14:00:31.827  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:31.831  5597  5871 D UvcStream: [stream.cpp:666] frame=11027: previous frame failed to send EOF
+11-21 14:00:33.659  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:33.663  5597  5871 D UvcStream: [stream.cpp:666] frame=11082: previous frame failed to send EOF
+11-21 14:00:33.691  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:33.699  5597  5871 D UvcStream: [stream.cpp:666] frame=11083: previous frame failed to send EOF
+11-21 14:00:36.391  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:36.395  5597  5871 D UvcStream: [stream.cpp:666] frame=11164: previous frame failed to send EOF
+11-21 14:00:36.424  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:36.435  5597  5871 D UvcStream: [stream.cpp:666] frame=11165: previous frame failed to send EOF
+11-21 14:00:39.691  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:39.696  5597  5871 D UvcStream: [stream.cpp:666] frame=11263: previous frame failed to send EOF
+11-21 14:00:39.723  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:39.731  5597  5871 D UvcStream: [stream.cpp:666] frame=11264: previous frame failed to send EOF
+11-21 14:00:40.623  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:40.628  5597  5871 D UvcStream: [stream.cpp:666] frame=11291: previous frame failed to send EOF
+11-21 14:00:40.655  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:40.663  5597  5871 D UvcStream: [stream.cpp:666] frame=11292: previous frame failed to send EOF
+11-21 14:00:40.691  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:40.695  5597  5871 D UvcStream: [stream.cpp:666] frame=11293: previous frame failed to send EOF
+11-21 14:00:40.723  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:40.732  5597  5871 D UvcStream: [stream.cpp:666] frame=11294: previous frame failed to send EOF
+11-21 14:00:42.823  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:42.827  5597  5871 D UvcStream: [stream.cpp:666] frame=11357: previous frame failed to send EOF
+11-21 14:00:42.855  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:42.871  5597  5871 D UvcStream: [stream.cpp:666] frame=11358: previous frame failed to send EOF
+11-21 14:00:44.888  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:44.895  5597  5871 D UvcStream: [stream.cpp:666] frame=11419: previous frame failed to send EOF
+11-21 14:00:44.923  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:44.935  5597  5871 D UvcStream: [stream.cpp:666] frame=11420: previous frame failed to send EOF
+11-21 14:00:46.323  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:46.327  5597  5871 D UvcStream: [stream.cpp:666] frame=11462: previous frame failed to send EOF
+11-21 14:00:46.356  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:00:46.371  5597  5871 D UvcStream: [stream.cpp:666] frame=11463: previous frame failed to send EOF
+11-21 14:01:01.151  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:01.156  5597  5871 D UvcStream: [stream.cpp:666] frame=11907: previous frame failed to send EOF
+11-21 14:01:01.187  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:01.199  5597  5871 D UvcStream: [stream.cpp:666] frame=11908: previous frame failed to send EOF
+11-21 14:01:03.216  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:03.223  5597  5871 D UvcStream: [stream.cpp:666] frame=11969: previous frame failed to send EOF
+11-21 14:01:03.251  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:03.263  5597  5871 D UvcStream: [stream.cpp:666] frame=11970: previous frame failed to send EOF
+11-21 14:01:04.619  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:04.620  5597  5871 D UvcStream: [stream.cpp:666] frame=12011: previous frame failed to send EOF
+11-21 14:01:04.651  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:04.663  5597  5871 D UvcStream: [stream.cpp:666] frame=12012: previous frame failed to send EOF
+11-21 14:01:05.915  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:05.923  5597  5871 D UvcStream: [stream.cpp:666] frame=12050: previous frame failed to send EOF
+11-21 14:01:08.515  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:08.519  5597  5871 D UvcStream: [stream.cpp:666] frame=12128: previous frame failed to send EOF
+11-21 14:01:08.547  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:08.559  5597  5871 D UvcStream: [stream.cpp:666] frame=12129: previous frame failed to send EOF
+11-21 14:01:09.115  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:09.119  5597  5871 D UvcStream: [stream.cpp:666] frame=12146: previous frame failed to send EOF
+11-21 14:01:09.147  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:09.156  5597  5871 D UvcStream: [stream.cpp:666] frame=12147: previous frame failed to send EOF
+11-21 14:01:09.879  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:09.887  5597  5871 D UvcStream: [stream.cpp:666] frame=12169: previous frame failed to send EOF
+11-21 14:01:09.916  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:09.927  5597  5871 D UvcStream: [stream.cpp:666] frame=12170: previous frame failed to send EOF
+11-21 14:01:12.279  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:12.287  5597  5871 D UvcStream: [stream.cpp:666] frame=12241: previous frame failed to send EOF
+11-21 14:01:15.411  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:15.420  5597  5871 D UvcStream: [stream.cpp:666] frame=12335: previous frame failed to send EOF
+11-21 14:01:15.447  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:15.456  5597  5871 D UvcStream: [stream.cpp:666] frame=12336: previous frame failed to send EOF
+11-21 14:01:16.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:16.751  5597  5871 D UvcStream: [stream.cpp:666] frame=12375: previous frame failed to send EOF
+11-21 14:01:16.779  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:16.791  5597  5871 D UvcStream: [stream.cpp:666] frame=12376: previous frame failed to send EOF
+11-21 14:01:18.411  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:18.415  5597  5871 D UvcStream: [stream.cpp:666] frame=12425: previous frame failed to send EOF
+11-21 14:01:18.443  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:18.459  5597  5871 D UvcStream: [stream.cpp:666] frame=12426: previous frame failed to send EOF
+11-21 14:01:19.811  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:19.815  5597  5871 D UvcStream: [stream.cpp:666] frame=12467: previous frame failed to send EOF
+11-21 14:01:19.843  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:19.859  5597  5871 D UvcStream: [stream.cpp:666] frame=12468: previous frame failed to send EOF
+11-21 14:01:21.211  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:21.215  5597  5871 D UvcStream: [stream.cpp:666] frame=12509: previous frame failed to send EOF
+11-21 14:01:21.243  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:21.259  5597  5871 D UvcStream: [stream.cpp:666] frame=12510: previous frame failed to send EOF
+11-21 14:01:22.611  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:22.615  5597  5871 D UvcStream: [stream.cpp:666] frame=12551: previous frame failed to send EOF
+11-21 14:01:22.647  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:22.655  5597  5871 D UvcStream: [stream.cpp:666] frame=12552: previous frame failed to send EOF
+11-21 14:01:23.743  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:23.747  5597  5871 D UvcStream: [stream.cpp:666] frame=12585: previous frame failed to send EOF
+11-21 14:01:23.779  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:23.787  5597  5871 D UvcStream: [stream.cpp:666] frame=12586: previous frame failed to send EOF
+11-21 14:01:25.143  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:25.147  5597  5871 D UvcStream: [stream.cpp:666] frame=12627: previous frame failed to send EOF
+11-21 14:01:25.175  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:25.187  5597  5871 D UvcStream: [stream.cpp:666] frame=12628: previous frame failed to send EOF
+11-21 14:01:26.543  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:26.547  5597  5871 D UvcStream: [stream.cpp:666] frame=12669: previous frame failed to send EOF
+11-21 14:01:26.579  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:26.587  5597  5871 D UvcStream: [stream.cpp:666] frame=12670: previous frame failed to send EOF
+11-21 14:01:27.943  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:27.947  5597  5871 D UvcStream: [stream.cpp:666] frame=12711: previous frame failed to send EOF
+11-21 14:01:27.975  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:27.987  5597  5871 D UvcStream: [stream.cpp:666] frame=12712: previous frame failed to send EOF
+11-21 14:01:29.343  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:29.347  5597  5871 D UvcStream: [stream.cpp:666] frame=12753: previous frame failed to send EOF
+11-21 14:01:29.375  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:29.387  5597  5871 D UvcStream: [stream.cpp:666] frame=12754: previous frame failed to send EOF
+11-21 14:01:30.877  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:30.879  5597  5871 D UvcStream: [stream.cpp:666] frame=12799: previous frame failed to send EOF
+11-21 14:01:30.907  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:30.924  5597  5871 D UvcStream: [stream.cpp:666] frame=12800: previous frame failed to send EOF
+11-21 14:01:32.176  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:32.179  5597  5871 D UvcStream: [stream.cpp:666] frame=12838: previous frame failed to send EOF
+11-21 14:01:32.207  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:32.217  5597  5871 D UvcStream: [stream.cpp:666] frame=12839: previous frame failed to send EOF
+11-21 14:01:32.839  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:32.847  5597  5871 D UvcStream: [stream.cpp:666] frame=12858: previous frame failed to send EOF
+11-21 14:01:32.876  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:32.887  5597  5871 D UvcStream: [stream.cpp:666] frame=12859: previous frame failed to send EOF
+11-21 14:01:34.507  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:34.511  5597  5871 D UvcStream: [stream.cpp:666] frame=12908: previous frame failed to send EOF
+11-21 14:01:34.539  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:34.549  5597  5871 D UvcStream: [stream.cpp:666] frame=12909: previous frame failed to send EOF
+11-21 14:01:36.471  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:36.479  5597  5871 D UvcStream: [stream.cpp:666] frame=12967: previous frame failed to send EOF
+11-21 14:01:36.507  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:36.519  5597  5871 D UvcStream: [stream.cpp:666] frame=12968: previous frame failed to send EOF
+11-21 14:01:38.603  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:38.611  5597  5871 D UvcStream: [stream.cpp:666] frame=13031: previous frame failed to send EOF
+11-21 14:01:38.639  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:38.643  5597  5871 D UvcStream: [stream.cpp:666] frame=13032: previous frame failed to send EOF
+11-21 14:01:38.671  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:38.675  5597  5871 D UvcStream: [stream.cpp:666] frame=13033: previous frame failed to send EOF
+11-21 14:01:38.703  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:38.723  5597  5871 D UvcStream: [stream.cpp:666] frame=13034: previous frame failed to send EOF
+11-21 14:01:40.839  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:40.843  5597  5871 D UvcStream: [stream.cpp:666] frame=13098: previous frame failed to send EOF
+11-21 14:01:40.871  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:40.879  5597  5871 D UvcStream: [stream.cpp:666] frame=13099: previous frame failed to send EOF
+11-21 14:01:42.239  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:42.243  5597  5871 D UvcStream: [stream.cpp:666] frame=13140: previous frame failed to send EOF
+11-21 14:01:42.271  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:42.287  5597  5871 D UvcStream: [stream.cpp:666] frame=13141: previous frame failed to send EOF
+11-21 14:01:44.403  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:44.407  5597  5871 D UvcStream: [stream.cpp:666] frame=13205: previous frame failed to send EOF
+11-21 14:01:44.439  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:44.447  5597  5871 D UvcStream: [stream.cpp:666] frame=13206: previous frame failed to send EOF
+11-21 14:01:47.203  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:47.211  5597  5871 D UvcStream: [stream.cpp:666] frame=13289: previous frame failed to send EOF
+11-21 14:01:47.335  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:47.344  5597  5871 D UvcStream: [stream.cpp:666] frame=13293: previous frame failed to send EOF
+11-21 14:01:48.371  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:48.375  5597  5871 D UvcStream: [stream.cpp:666] frame=13324: previous frame failed to send EOF
+11-21 14:01:49.136  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:49.139  5597  5871 D UvcStream: [stream.cpp:666] frame=13347: previous frame failed to send EOF
+11-21 14:01:49.167  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:49.176  5597  5871 D UvcStream: [stream.cpp:666] frame=13348: previous frame failed to send EOF
+11-21 14:01:49.836  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:49.839  5597  5871 D UvcStream: [stream.cpp:666] frame=13368: previous frame failed to send EOF
+11-21 14:01:49.867  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:49.875  5597  5871 D UvcStream: [stream.cpp:666] frame=13369: previous frame failed to send EOF
+11-21 14:01:50.436  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:50.439  5597  5871 D UvcStream: [stream.cpp:666] frame=13386: previous frame failed to send EOF
+11-21 14:01:50.467  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:50.476  5597  5871 D UvcStream: [stream.cpp:666] frame=13387: previous frame failed to send EOF
+11-21 14:01:51.837  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:51.839  5597  5871 D UvcStream: [stream.cpp:666] frame=13428: previous frame failed to send EOF
+11-21 14:01:51.868  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:51.875  5597  5871 D UvcStream: [stream.cpp:666] frame=13429: previous frame failed to send EOF
+11-21 14:01:53.235  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:53.239  5597  5871 D UvcStream: [stream.cpp:666] frame=13470: previous frame failed to send EOF
+11-21 14:01:53.267  5597  5871 D UvcStream: [stream.cpp:654] bad packet: error bit set
+11-21 14:01:53.275  5597  5871 D UvcStream: [stream.cpp:666] frame=13471: previous frame failed to send EOF
+11-21 14:01:53.917  5597  5839 V Robocol : received command: CMD_INIT_OP_MODE(24796) $Stop$Robot$
+11-21 14:01:53.926  5597  6034 E LynxI2cDeviceSynch: placeholder: readStatusQuery
+11-21 14:01:53.928  5597  6034 W BHI260IMU: getRobotOrientationAsQuaternion(): Failed to retrieve valid quaternion from IMU. Returning the identity quaternion.
+11-21 14:01:53.931  5597  6034 D RobotCore: User runOpModeMethod exited
+11-21 14:01:53.936  5597  6034 V RobotCore: thread: ...terminating 'OpModeThread'
+11-21 14:01:53.955  5597  5876 D UsbResiliantWebcam|DelCaptureSession: stopCapture()...
+11-21 14:01:53.955  5597  5876 D UsbResiliantWebcam|DelCaptureSequence: undoStreaming()...
+11-21 14:01:53.955  5597  5876 D UvcApiCaptureSession: stopCapture()...
+11-21 14:01:53.955  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 14:01:53.955  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 14:01:53.955  5597  5876 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 14:01:53.955  5597  5876 D UvcStream: [stream.cpp:1543] cancelling extant transfers
+11-21 14:01:53.995  5597  5876 D Uvc     : [stream.cpp:1472] (waitForAllTransfers(waiting for cancelled transfers))...
+11-21 14:01:53.997  5597  5876 D UvcStream: [stream.cpp:1486] no extant active transfers: continuing
+11-21 14:01:53.997  5597  5876 D Uvc     : [stream.cpp:1472] ...()
+11-21 14:01:53.997  5597  5876 D Uvc     : [stream.cpp:1189] uvc_stream_handle::stopIsochronousStreaming()...
+11-21 14:01:53.997  5597  5876 D Uvc     : [libuvc_internal.h:747] uvc_device_handle::setInterfaceAltSetting(setInterfaceAltSetting(intf=1 alt=0))...
+11-21 14:01:53.998  5597  6038 D UvcStream: [stream.cpp:1330] user callback thread stopped
+11-21 14:01:53.998  5597  5876 D UvcDevice: setInterfaceAltSetting(1,0)
+11-21 14:01:54.239  5597  5876 D UvcDevice: setInterfaceAltSetting(1,0) succeeded
+11-21 14:01:54.239  5597  5876 D Uvc     : [libuvc_internal.h:747] ...uvc_device_handle::setInterfaceAltSetting() rc=0
+11-21 14:01:54.239  5597  5876 D Uvc     : [stream.cpp:1189] ...uvc_stream_handle::stopIsochronousStreaming() rc=0
+11-21 14:01:54.239  5597  5876 D UvcStream: [stream.cpp:1559] awakening user thread
+11-21 14:01:54.239  5597  5876 D UvcStream: [stream.cpp:1568] waiting for user callback thread to finish
+11-21 14:01:54.239  5597  5876 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 14:01:54.239  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 14:01:54.239  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 14:01:54.240  5597  5876 V UvcFrameCallback: destroy(hash=0x0bbcf116)
+11-21 14:01:54.240  5597  5876 V UvcFrameCallbackData: destroy(pointer=0x77822f5ab0)
+11-21 14:01:54.241  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: enter...
+11-21 14:01:54.241  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcFrameCallback_nativeReleaseCallbackState: ...exit
+11-21 14:01:54.242  5597  5876 V UvcStreamHandle: destroy(pointer=0x77822d1e00)
+11-21 14:01:54.242  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()...
+11-21 14:01:54.242  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: enter...
+11-21 14:01:54.242  5597  5876 D Uvc     : [stream.cpp:1515] uvc_stream_stop()...
+11-21 14:01:54.242  5597  5876 D Uvc     : [stream.cpp:1515] ...uvc_stream_stop() rc=0
+11-21 14:01:54.242  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming: ...exit
+11-21 14:01:54.242  5597  5876 D Uvc     : [jni_streamhandle.cpp:184] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeStopStreaming()
+11-21 14:01:54.242  5597  5876 D Uvc     : [jni_streamhandle.cpp:200] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()...
+11-21 14:01:54.242  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: enter...
+11-21 14:01:54.242  5597  5876 D Uvc     : [stream.cpp:1585] uvc_stream_close()...
+11-21 14:01:54.242  5597  5876 D Uvc     : [streamhandle.cpp:45] uvc_stream_handle::~uvc_stream_handle()...
+11-21 14:01:54.242  5597  5876 D Uvc     : [streamhandle.cpp:66] uvc_stream_handle::releaseInterface()...
+11-21 14:01:54.242  5597  5876 D Uvc     : [libuvc_internal.h:715] uvc_device_handle::releaseInterface()...
+11-21 14:01:54.243  5597  5876 D UvcDevice: releaseInterface(1)
+11-21 14:01:54.244  5597  5876 D UvcDevice: releaseInterface(1) succeeded
+11-21 14:01:54.244  5597  5876 D Uvc     : [libuvc_internal.h:715] ...uvc_device_handle::releaseInterface() rc=0
+11-21 14:01:54.244  5597  5876 D Uvc     : [streamhandle.cpp:66] ...uvc_stream_handle::releaseInterface()
+11-21 14:01:54.244  5597  5876 D Uvc     : [streamhandle.cpp:45] ...uvc_stream_handle::~uvc_stream_handle()
+11-21 14:01:54.245  5597  5876 D Uvc     : [stream.cpp:1585] ...uvc_stream_close()
+11-21 14:01:54.245  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle: ...exit
+11-21 14:01:54.245  5597  5876 D Uvc     : [jni_streamhandle.cpp:200] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcStreamHandle_nativeCloseStreamHandle()
+11-21 14:01:54.247  5597  5907 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=11938
+11-21 14:01:54.248  5597  5876 V UvcApiCameraCaptureSequence: destroy(hash=0x04f3c2d8)
+11-21 14:01:54.248  5597  5876 D UvcApiCaptureSession: ...stopCapture()
+11-21 14:01:54.249  5597  5876 D UvcApiCaptureSession: doClose()...
+11-21 14:01:54.251  5597  5876 D UvcApiCaptureSession: ...doClose()
+11-21 14:01:54.251  5597  5876 D UsbResiliantWebcam|DelCaptureSequence: ...undoStreaming()
+11-21 14:01:54.251  5597  6077 D UsbResiliantWebcam|DelCaptureSession: camera session is closed: Webcam(0DB557EF)
+11-21 14:01:54.252  5597  6077 V UvcApiCaptureSession: destroy(hash=0x0297cdbb)
+11-21 14:01:54.252  5597  5907 D RobotCore: capture sequence DelegatingCaptureSequenceId(1) reports completed: lastFrame=11938
+11-21 14:01:54.252  5597  6077 D UvcApiCaptureSession: destructor...
+11-21 14:01:54.252  5597  6077 D UvcApiCaptureSession: ...destructor
+11-21 14:01:54.253  5597  5876 V UsbResiliantWebcam|DelCaptureSequence: destroy(hash=0x02597a4a)
+11-21 14:01:54.253  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...stopCapture()
+11-21 14:01:54.253  5597  5876 D UsbResiliantWebcam|DelCaptureSession: doClose()...
+11-21 14:01:54.254  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...doClose()
+11-21 14:01:54.254  5597  5876 V UsbResiliantWebcam|DelCaptureSession: destroy(hash=0x0880d3b5)
+11-21 14:01:54.254  5597  5876 D UsbResiliantWebcam|DelCaptureSession: destructor()...
+11-21 14:01:54.255  5597  5876 D UsbResiliantWebcam|DelCaptureSession: ...destructor()
+11-21 14:01:54.255  5597  5876 V CameraImpl: destroy(hash=0x02f8183e)
+11-21 14:01:54.256  5597  5876 D UsbResiliantWebcam: CameraImpl.destructor()...
+11-21 14:01:54.256  5597  5876 D UsbResiliantWebcam: externalDestructor()...
+11-21 14:01:54.256  5597  5876 V CameraImpl: destroy(hash=0x0a9cfef2)
+11-21 14:01:54.257  5597  6077 D CameraManager: camera reports closed: CameraImpl(UsbResiliantWebcam(Webcam(0DB557EF)))
+11-21 14:01:54.257  5597  5876 D UvcDeviceHandle: CameraImpl.destructor()...
+11-21 14:01:54.257  5597  5876 D UvcDeviceHandle: externalDestructor()...
+11-21 14:01:54.258  5597  5876 D UsbResiliantWebcam: changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 14:01:54.259  5597  5876 D CachingExposureControl: onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)...
+11-21 14:01:54.259  5597  5876 D CachingExposureControl: ...onCameraChanged(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 14:01:54.260  5597  5876 D UsbResiliantWebcam: ...changeDelegatedCamera(CameraImpl(UvcDeviceHandle(pointer=0x778233a1c0|UvcDevice(/dev/bus/usb/003/004)))->null)
+11-21 14:01:54.260  5597  5876 D UvcDeviceHandle: ...externalDestructor()
+11-21 14:01:54.260  5597  5876 V UvcDeviceHandle: destroy(pointer=0x778233a1c0)
+11-21 14:01:54.260  5597  5876 D UvcDeviceHandle: destructor...
+11-21 14:01:54.260  5597  5876 D Uvc     : [jni_devicehandle.cpp:86] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()...
+11-21 14:01:54.260  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: enter...
+11-21 14:01:54.260  5597  5876 D Uvc     : [libuvc_internal.h:794] uvc_device_handle::~uvc_device_handle()...
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:762] uvc_device_handle::deconstruct()...
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:678] uvc_device_handle::stop()...
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:678] ...uvc_device_handle::stop()
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:787] uvc_device_handle::close()...
+11-21 14:01:54.261  5597  5876 E libusb  : [530.094436] [000016f4] libusb: error [do_close] Device handle closed while transfer was still being processed, but the device is still connected as far as we know
+11-21 14:01:54.261  5597  5876 E libusb  : [530.094524] [000016f4] libusb: error [do_close] A cancellation hasn't even been scheduled on the transfer for which the device is closing
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:787] ...uvc_device_handle::close()
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:762] ...uvc_device_handle::deconstruct()
+11-21 14:01:54.261  5597  5876 D Uvc     : [device.cpp:433] uvc_free_device_info()...
+11-21 14:01:54.261  5597  5876 D Uvc     : [device.cpp:433] ...uvc_free_device_info()
+11-21 14:01:54.261  5597  5876 D Uvc     : [libuvc_internal.h:794] ...uvc_device_handle::~uvc_device_handle()
+11-21 14:01:54.261  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle: ...exit
+11-21 14:01:54.261  5597  5876 D Uvc     : [jni_devicehandle.cpp:86] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDeviceHandle_nativeReleaseRefDeviceHandle()
+11-21 14:01:54.262  5597  5876 V UvcDevice: destroy(pointer=0x77822d8b80|/dev/bus/usb/003/004)
+11-21 14:01:54.262  5597  5876 D UsbDeviceConnectionJNI: close
+11-21 14:01:54.262  5597  5876 D Uvc     : [jni_device.cpp:126] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()...
+11-21 14:01:54.262  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: enter...
+11-21 14:01:54.262  5597  5876 D Uvc     : [device.cpp:882] uvc_unref_device()...
+11-21 14:01:54.264  5597  5876 D Uvc     : [device.cpp:882] ...uvc_unref_device()
+11-21 14:01:54.264  5597  5876 V Uvc     : API: Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice: ...exit
+11-21 14:01:54.264  5597  5876 D Uvc     : [jni_device.cpp:126] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_UvcDevice_nativeReleaseRefDevice()
+11-21 14:01:54.265  5597  5876 V LibUsbDevice: destroy(pointer=0x7782336cc0)
+11-21 14:01:54.265  5597  5876 D Uvc     : [jni_libusb_device.cpp:64] Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()...
+11-21 14:01:54.265  5597  5876 D Uvc     : [jni_libusb_device.cpp:64] ...Java_org_firstinspires_ftc_robotcore_internal_camera_libuvc_nativeobject_LibUsbDevice_nativeReleaseRefDevice()
+11-21 14:01:54.265  5597  5876 D UvcDeviceHandle: ...destructor
+11-21 14:01:54.266  5597  5876 D UvcDeviceHandle: ...CameraImpl.destructor()
+11-21 14:01:54.266  5597  5876 D UsbResiliantWebcam: ...externalDestructor()
+11-21 14:01:54.266  5597  5876 V UsbResiliantWebcam: destroy(hash=0x02cae9a7)
+11-21 14:01:54.266  5597  5876 D UsbResiliantWebcam: destructor()...
+11-21 14:01:54.267  5597  5876 D UsbResiliantWebcam: ...destructor()
+11-21 14:01:54.267  5597  5876 D UsbResiliantWebcam: ...CameraImpl.destructor()
+11-21 14:01:54.268  5597  5876 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-21 14:01:54.271  5597  5876 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Main_TeleOp.txt ********************
+11-21 14:01:54.277  5597  5876 D HardwareMap: Clearing which device instances have been retrieved
+11-21 14:01:54.277  5597  6078 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Main_TeleOp.txt
+11-21 14:01:54.277  5597  6078 I RobotCore: logging command line: exec logcat -d -T '11-21 13:54:21.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Main_TeleOp.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-21 14:01:54.280  5597  6080 V RobotCore: thread: 'OpModeThread' starting...
+11-21 14:01:54.291  5597  5842 V Robocol : sending CMD_STREAM_CHANGE(46541), attempt: 0
+11-21 14:01:54.292  5597  5842 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(46546), attempt: 0
+11-21 14:01:54.293  5597  5842 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(46548), attempt: 0

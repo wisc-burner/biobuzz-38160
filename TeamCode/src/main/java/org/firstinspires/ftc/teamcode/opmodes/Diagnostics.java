@@ -5,6 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 import org.firstinspires.ftc.teamcode.Constants;
 import org.firstinspires.ftc.teamcode.Robot;
+import org.firstinspires.ftc.teamcode.ShotCam;
 import org.firstinspires.ftc.teamcode.core.Alliance;
 import org.firstinspires.ftc.teamcode.core.Field;
 import org.firstinspires.ftc.teamcode.core.Pose2d;
@@ -19,6 +20,8 @@ import org.firstinspires.ftc.teamcode.core.TagLocalizer;
  *   Left bumper     spin flywheel and feed when up to speed
  *   Right bumper    intake
  *   Dpad up / down  flywheel target +/- 10 ticks/s
+ *   Dpad left/right camera exposure -/+ 1 ms. Drive past a Cell: the shortest that still reads tags
+ *                   from across the field is best. Copy it into CAMERA_EXPOSURE_MS.
  *   X               flywheel target = what SHOT_TABLE says for the distance the camera sees
  *   A / B           poker down / up
  *   Y               zero the inches counter
@@ -31,6 +34,7 @@ public class Diagnostics extends LinearOpMode {
         robot.estimator.setPose(Field.startPose(Alliance.BLUE, true), false);
         double flywheelTarget = ShotTable.atShotSpot();
         double inchesZero = 0;
+        ShotCam shotCam = new ShotCam("diagnostics");
 
         while (opModeInInit()) {
             robot.update();
@@ -38,10 +42,13 @@ public class Diagnostics extends LinearOpMode {
         }
         while (opModeIsActive()) {
             robot.update();
+            shotCam.update(robot, getRuntime());
             robot.drive.arcade(-gamepad1.left_stick_y, -gamepad1.left_stick_x);
 
             if (gamepad1.dpadUpWasPressed()) flywheelTarget += 10;
             if (gamepad1.dpadDownWasPressed()) flywheelTarget -= 10;
+            if (gamepad1.dpadLeftWasPressed()) robot.vision.setExposureMs(robot.vision.exposureMs() - 1);
+            if (gamepad1.dpadRightWasPressed()) robot.vision.setExposureMs(robot.vision.exposureMs() + 1);
             if (gamepad1.yWasPressed()) inchesZero = robot.drive.forwardInches();
             if (gamepad1.xWasPressed() && !robot.sightings.isEmpty()) {
                 flywheelTarget = ShotTable.velocityFor(shotDistance(robot.sightings.get(0)));
@@ -69,6 +76,9 @@ public class Diagnostics extends LinearOpMode {
     private void report(Robot robot, double flywheelTarget, double inchesZero) {
         telemetry.addData("Inches driven", "%.1f", robot.drive.forwardInches() - inchesZero);
         telemetry.addData("Raw yaw (CCW +)", "%.1f deg", Math.toDegrees(robot.drive.yawRadians()));
+        // Spin in place: this should roughly follow raw yaw (a bit more, from slip). If raw yaw
+        // stays still while this moves, the IMU is stuck.
+        telemetry.addData("Wheel turn (CCW +)", "%.1f deg", Math.toDegrees(robot.drive.wheelTurnRadians()));
         telemetry.addData("Flywheel target", "%.0f", flywheelTarget);
         robot.addTelemetry(telemetry);
         for (Sighting sighting : robot.sightings) {

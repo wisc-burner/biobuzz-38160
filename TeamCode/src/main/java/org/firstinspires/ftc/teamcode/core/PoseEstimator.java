@@ -32,6 +32,9 @@ public final class PoseEstimator {
     private boolean hasReading;
 
     private boolean trusted;
+    private int contradictions;
+    /** This many camera frames in a row contradicting the heading, with none agreeing: it is wrong. */
+    private static final int CONTRADICTIONS_FOR_LOST_HEADING = 8;
     private double lastFixTime = Double.NEGATIVE_INFINITY;
     private int rejectsInARow;
 
@@ -40,7 +43,22 @@ public final class PoseEstimator {
      *
      * @param trusted false if this is only a guess, which lets the next camera fix replace it
      */
+    /**
+     * A Cell's sighting put the robot behind it while the pose says in front. One such frame can be
+     * noise; many in a row, with no fix agreeing, means the heading is wrong (Nov 21: an IMU
+     * restart left it 155 deg off, every fix was rejected, and the robot drove blind for a minute).
+     */
+    public void noteContradiction() {
+        contradictions++;
+    }
+
+    /** True when the camera keeps disagreeing with the heading. Cleared by a fix or a new heading. */
+    public boolean headingLost() {
+        return contradictions >= CONTRADICTIONS_FOR_LOST_HEADING;
+    }
+
     public void setPose(Pose2d pose, boolean trusted) {
+        contradictions = 0;
         x = pose.x;
         y = pose.y;
         setHeading(pose.heading);
@@ -51,6 +69,7 @@ public final class PoseEstimator {
     }
 
     public void setHeading(double fieldHeading) {
+        contradictions = 0;
         double change = Pose2d.wrap(fieldHeading - heading);
         heading = Pose2d.wrap(fieldHeading);
         headingOffset = heading - lastRawYaw;
@@ -120,6 +139,7 @@ public final class PoseEstimator {
         }
         trusted = true;
         rejectsInARow = 0;
+        contradictions = 0;
         lastFixTime = frameTime;
         return true;
     }

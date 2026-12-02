@@ -7,6 +7,7 @@ import static org.firstinspires.ftc.teamcode.Constants.POKER_ON_LEFT;
 import static org.firstinspires.ftc.teamcode.Constants.ROBOT_LENGTH_IN;
 import static org.firstinspires.ftc.teamcode.Constants.SHOT_BAND_IN;
 import static org.firstinspires.ftc.teamcode.Constants.SHOT_DISTANCE_IN;
+import static org.firstinspires.ftc.teamcode.Constants.SHOT_MIN_DISTANCE_IN;
 import static org.firstinspires.ftc.teamcode.Constants.SHOT_SECTOR_DEG;
 import static org.firstinspires.ftc.teamcode.Constants.TURN_COST_IN_PER_RAD;
 
@@ -27,8 +28,9 @@ public final class SnapGoals {
         Pose2d target = cell.position();
         double sector = Math.toRadians(SHOT_SECTOR_DEG);
         double robotOffAxis = offAxis(robot, cell);
+        double distance = robot.distanceTo(target);
         if (Math.abs(robotOffAxis) <= sector
-                && Math.abs(robot.distanceTo(target) - SHOT_DISTANCE_IN) <= SHOT_BAND_IN
+                && distance >= SHOT_MIN_DISTANCE_IN && distance <= SHOT_DISTANCE_IN + SHOT_BAND_IN
                 && inBounds(robot, cell, ownSideOnly)) {
             return aimedFrom(robot.x, robot.y, cell);
         }

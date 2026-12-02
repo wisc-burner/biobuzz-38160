@@ -48,8 +48,7 @@ Same as REV's starter code, plus the items marked NEW.
 | Y / X | Flywheel only / reverse flywheel |
 | Dpad up / down | Feeder forward / reverse |
 | A / B | Poker down / up |
-| Back | NEW: Hive tipped but the camera missed it, swap target Cell |
-| Right stick button | NEW: reset heading. First square the robot so it faces the audience or rear wall (either way), then show the camera a raised Cell |
+| Right stick button | NEW: reset heading. First square the robot so it faces the audience or rear wall (either way), then show the camera a raised Cell. If the screen says GYRO STUCK, this also restarts the IMU |
 
 Letting go of a self-drive button hands the wheels straight back to the driver. Holding the left
 trigger and left bumper together drives, aims and fires by itself.
@@ -85,8 +84,8 @@ Use the **Diagnostics** OpMode. Up on blocks first.
        Low means faster. If it is still rising as it reaches the opening, back up instead.
     4. Write down {distance, speed}. Repeat at least 3 distances: as close as you would shoot, the
        shot spot, and as far as you would shoot.
-    5. Put the rows in `SHOT_TABLE`, shortest first. Set `SHOT_FRONT_TO_WALL_IN` to the spot that
-       scored most reliably.
+    5. Put the rows in `SHOT_TABLE`, shortest first. Set `SHOT_DISTANCE_IN` to the spot that
+       scored most reliably, and `SHOT_MIN_DISTANCE_IN` to the closest that still scores.
 11. **Self-driving.** On the field, hold the left trigger with a finger ready to let go. Tune
     `AUTO_MIN_*` until the robot finishes moves without stalling, then `AUTO_*_KP` until it stops
     without wobbling. Raise `AUTO_MAX_DRIVE_POWER` last.

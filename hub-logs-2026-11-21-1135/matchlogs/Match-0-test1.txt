@@ -1,0 +1,54 @@
+--------- beginning of main
+11-15 09:38:56.093   980  1171 V Robocol : received command: CMD_SET_MATCH_NUMBER(11796) 0
+11-15 09:38:56.098   980  1171 V Robocol : received command: CMD_INIT_OP_MODE(11797) test1
+11-15 09:38:56.115   980  1299 V RobotCore: thread: ...terminating 'OpModeThread'
+11-15 09:38:56.119   980  1264 I RobotCore: Attempting to switch to OpMode test1
+11-15 09:38:56.121   980  1264 I RobotCore: ******************** START - OPMODE test1 ********************
+11-15 09:38:56.202   980  1264 D HardwareMap: Clearing which device instances have been retrieved
+11-15 09:38:56.205   980  1301 V RobotCore: thread: 'OpModeThread' starting...
+11-15 09:38:56.205   980  1301 I RobotCore: BlocksOpMode - "test1" - main/OpModeThread - runOpMode - start
+11-15 09:38:56.205   980  1301 I RobotCore: BlocksOpMode - "test1" - main/OpModeThread - runOpMode - before while !scriptFinished loop
+11-15 09:38:56.205   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - run1 - before loadScript
+11-15 09:38:56.206   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - loadScript - WebView user agent is "Mozilla/5.0 (Linux; Android 7.1.2; Control Hub v1.0 Build/NHG47K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/52.0.2743.100 Safari/537.36"
+11-15 09:38:56.208   980   980 I I2C     : Automatically initializing I2C device BHI260IMU (BHI260 IMU on USB (embedded); module 173; bus 0; addr7=0x28)
+11-15 09:38:56.210   980   980 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-15 09:38:56.213   980   980 V BHI260IMU: Found BHI260AP IMU
+11-15 09:38:56.226   980  1235 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(18457), attempt: 0
+11-15 09:38:56.231   980   980 D BHI260IMU: Firmware version: 20
+11-15 09:38:56.247   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "crServo". It isn't used in this Blocks OpMode.
+11-15 09:38:56.247   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "flywheel". It isn't used in this Blocks OpMode.
+11-15 09:38:56.247   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "intakeMotor". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "leftDrive". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "rightDrive". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "no". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "imu". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "Control Hub". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "pollenServo". It isn't used in this Blocks OpMode.
+11-15 09:38:56.248   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "Control Hub". It isn't used in this Blocks OpMode.
+11-15 09:38:56.249   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "Control Hub". It isn't used in this Blocks OpMode.
+11-15 09:38:56.249   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - Skipping hardware device named "Webcam 1". It isn't used in this Blocks OpMode.
+11-15 09:38:56.331   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - run1 - after loadScript
+11-15 09:38:56.356   980   980 W cr_BindingManager: Cannot call determinedVisibility() - never saw a connection for the pid: 980
+11-15 09:38:56.367   980  1280 I RobotCore: BlocksOpMode - "test1" - main/JavaBridge - scriptStarting
+11-15 09:38:56.370   980  1280 I RobotCore: BlocksOpMode - "test1" - main/JavaBridge - waitForStartForBlocks - start
+11-15 09:38:56.694   980  1171 V Robocol : received command: CMD_INIT_OP_MODE(11827) $Stop$Robot$
+11-15 09:38:56.712   980  1301 E RobotCore: BlocksOpMode - "test1" - main/OpModeThread - runOpMode - caught InterruptedException during scriptFinishedLock.wait
+11-15 09:38:56.712   980  1280 I RobotCore: BlocksOpMode - "test1" - main/JavaBridge - waitForStartForBlocks - end
+11-15 09:38:56.719   980  1280 I RobotCore: BlocksOpMode - "test1" - main/JavaBridge - scriptFinished
+11-15 09:38:56.720   980  1301 I RobotCore: BlocksOpMode - "test1" - main/OpModeThread - runOpMode - after while !scriptFinished loop
+11-15 09:38:56.720   980  1301 I RobotCore: BlocksOpMode - "test1" - main/OpModeThread - runOpMode - end - 8ms after InterruptedException
+11-15 09:38:56.720   980  1301 D RobotCore: User runOpModeMethod exited
+11-15 09:38:56.721   980  1301 V RobotCore: thread: ...terminating 'OpModeThread'
+11-15 09:38:56.721   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - run2 - before clearScript
+11-15 09:38:56.724   980  1264 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-15 09:38:56.728   980  1264 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-test1.txt ********************
+11-15 09:38:56.732   980   980 I RobotCore: BlocksOpMode - "test1" - main/main - run2 - after clearScript
+11-15 09:38:56.736   980  1264 D HardwareMap: Clearing which device instances have been retrieved
+11-15 09:38:56.738   980  1302 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-test1.txt
+11-15 09:38:56.738   980  1302 I RobotCore: logging command line: exec logcat -d -T '11-15 9:38:56.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-test1.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-15 09:38:56.741   980  1303 V RobotCore: thread: 'OpModeThread' starting...
+11-15 09:38:56.744   980  1303 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-15 09:38:56.746   980  1235 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(18579), attempt: 0
+11-15 09:38:56.747   980  1235 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(18581), attempt: 0
+11-15 09:38:56.750   980  1303 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-15 09:38:56.776   980   980 W cr_BindingManager: Cannot call determinedVisibility() - never saw a connection for the pid: 980

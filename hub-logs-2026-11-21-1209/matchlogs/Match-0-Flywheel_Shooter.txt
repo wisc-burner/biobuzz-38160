@@ -1,0 +1,24 @@
+--------- beginning of main
+11-17 16:43:03.914  1003  1153 V Robocol : received command: CMD_SET_MATCH_NUMBER(10348) 0
+11-17 16:43:03.916  1003  1153 V Robocol : received command: CMD_INIT_OP_MODE(10349) Flywheel Shooter
+11-17 16:43:03.943  1003  1199 V RobotCore: thread: ...terminating 'OpModeThread'
+11-17 16:43:03.945  1003  1183 I RobotCore: Attempting to switch to OpMode Flywheel Shooter
+11-17 16:43:03.957  1003  1183 I RobotCore: ******************** START - OPMODE Flywheel Shooter ********************
+11-17 16:43:04.057  1003  1183 D HardwareMap: Clearing which device instances have been retrieved
+11-17 16:43:04.060  1003  1202 V RobotCore: thread: 'OpModeThread' starting...
+11-17 16:43:04.077  1003  1157 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(3946), attempt: 0
+11-17 16:43:05.156  1003  1153 V Robocol : received command: CMD_INIT_OP_MODE(10372) $Stop$Robot$
+11-17 16:43:05.173  1003  1202 D RobotCore: User runOpModeMethod exited
+11-17 16:43:05.173  1003  1202 V RobotCore: thread: ...terminating 'OpModeThread'
+11-17 16:43:05.179  1003  1183 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-17 16:43:05.183  1003  1183 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Flywheel_Shooter.txt ********************
+11-17 16:43:05.193  1003  1183 D HardwareMap: Clearing which device instances have been retrieved
+11-17 16:43:05.193  1003  1203 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Flywheel_Shooter.txt
+11-17 16:43:05.193  1003  1203 I RobotCore: logging command line: exec logcat -d -T '11-17 16:43:3.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Flywheel_Shooter.txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-17 16:43:05.196  1003  1205 V RobotCore: thread: 'OpModeThread' starting...
+11-17 16:43:05.197  1003  1157 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(4293), attempt: 0
+11-17 16:43:05.214  1204  1204 I sh      : type=1400 audit(0.0:121): avc: denied { read } for name="/" dev="rootfs" ino=1 scontext=u:r:untrusted_app:s0:c512,c768 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=1
+11-17 16:43:05.214  1204  1204 I sh      : type=1400 audit(0.0:122): avc: denied { open } for path="/" dev="rootfs" ino=1 scontext=u:r:untrusted_app:s0:c512,c768 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=1
+11-17 16:43:05.216  1003  1205 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-17 16:43:05.220  1003  1205 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-17 16:43:05.237  1003  1157 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(4295), attempt: 0

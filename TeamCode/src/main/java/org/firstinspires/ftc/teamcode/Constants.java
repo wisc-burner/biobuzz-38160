@@ -1,7 +1,5 @@
 package org.firstinspires.ftc.teamcode;
 
-import org.firstinspires.ftc.teamcode.core.Field;
-
 /**
  * Every number a student should need to tune lives here.
  *
@@ -27,6 +25,8 @@ public final class Constants {
     // Robot shape.
     public static final double ROBOT_LENGTH_IN = 17;            // ESTIMATE: measure bumper to bumper.
     public static final double ROBOT_WIDTH_IN = 16;             // ESTIMATE
+    /** Left wheel center to right wheel center. ESTIMATE: only used to check the IMU is not stuck. */
+    public static final double TRACK_WIDTH_IN = 14;
     /** Inferred from REV's auto, which backs away from the wall to launch. Verify in Diagnostics. */
     public static final boolean LAUNCHER_FACES_REAR = true;
     /** REV's docs say "side", one code comment says "front". Check your robot. */
@@ -40,6 +40,12 @@ public final class Constants {
     public static final double DRIVE_TICKS_PER_IN = 47.5;
     public static final double STICK_DEADBAND = 0.05;
     public static final double DRIVER_TURN_SCALE = 0.8;
+    /**
+     * Turn power added per unit of forward power, to cancel the drivetrain's pull. Measured Nov 21:
+     * 9 ft straight with the launcher leading veered 15 in left (about 16 deg of turn). Positive
+     * turns clockwise when driving launcher-first. Tune: drive 9 ft each way, adjust until straight.
+     */
+    public static final double DRIVE_VEER_TRIM = 0.03;
     /**
      * Fastest the driver's forward power may change, per second, either way. 2.5 means stopped to
      * full in 0.4 s, and full forward to full reverse in 0.8 s. Lower it if the robot still tips.
@@ -64,15 +70,35 @@ public final class Constants {
     public static final double FINAL_APPROACH_IN = 6;
     /** Stop driving and turn on the spot when pointed this far off the path. */
     public static final double MAX_DRIVE_HEADING_ERROR_DEG = 50;
+    /**
+     * Self-driving gives up after turning this many full circles without arriving. A real drive
+     * needs at most about one. Seen at competition: SCORE driving sometimes spun in circles.
+     */
+    public static final double MAX_SPIN_TURNS = 1.5;
     /** Space kept between robot center and field obstacles when planning a route. */
     public static final double ROUTE_CLEARANCE_IN = 11;
 
     // Launcher. The +/-20 and +/-50 windows are REV's own values.
-    public static final double TELEOP_VELOCITY_TOLERANCE = 20;
-    public static final double AUTO_VELOCITY_TOLERANCE = 50;
+    public static final double TELEOP_VELOCITY_TOLERANCE = 13;
+    public static final double AUTO_VELOCITY_TOLERANCE = 30;
+    /**
+     * Feeding waits until the flywheel has stayed within tolerance this long. Spinning up, it
+     * overshoots by 200+ and takes about a second to come back; feeding as it first passed
+     * through the target sent the first Pollen over the bin.
+     */
+    public static final double FLYWHEEL_SETTLE_SECONDS = 0.25;
+    /**
+     * The hub reports flywheel speed in steps of this size (1260, 1280, ...), so a reading can be
+     * up to half a step from the true speed. Settling allows for that on top of the tolerance;
+     * without it, a target of 1274 read as 1260 (14 off) every few loops and never fed.
+     */
+    public static final double FLYWHEEL_READING_STEP = 20;
     public static final double FLYWHEEL_REVERSE_POWER = -0.55;
-    /** A drop this big from steady speed counts as a shot. ESTIMATE: check the shot log against real shots. */
-    public static final double SHOT_DIP_TICKS_PER_SEC = 60;
+    /**
+     * A drop this big from steady speed, while feeding, counts as a shot. Was 60, which missed shots:
+     * speed reads in steps of 20, so a real 50 dip can read as 40. ESTIMATE: check against real shots.
+     */
+    public static final double SHOT_DIP_TICKS_PER_SEC = 40;
     /** Time the feeder must run per Pollen in auto. ESTIMATE */
     public static final double FEED_SECONDS_PER_POLLEN = 1.0;
 
@@ -81,28 +107,34 @@ public final class Constants {
      * the Cell opening along the floor, as Diagnostics shows it. Speeds between rows are blended and
      * speeds past either end are held. Every shot uses this table, including when the robot does not
      * know where it is: then it assumes it is at SHOT_DISTANCE_IN.
-     * ESTIMATE: only the middle row (1200, the speed drivers were scoring with by hand) is from a
-     * real robot. Re-measure each row in Diagnostics.
+     * Measured Nov 21 on a competition field, after the camera pitch fix: 1246 scored 7 of 7 from
+     * 43 in, but in matches +25 above that landed 2 in under the bin's rim and +75 went over, so
+     * every row is +50. The outer rows are ESTIMATES that keep the old slope. Re-measure them.
      */
     public static final double[][] SHOT_TABLE = {
-            {30, 1120},
-            {44, 1200},
-            {56, 1280},
+            {30, 1215},
+            {43, 1290},
+            {56, 1365},
     };
 
     // Where the robot likes to shoot from.
     /**
-     * Launcher end of the robot to the wall behind the Cell. Smaller backs the robot away from the
-     * Cell, which sends the ball higher at the opening. Was 23, and auto-aligned shots came in low.
-     * Below about 17 the back bumper hits the wall.
+     * Robot center to the Cell opening, along the floor, where self-driving goes to shoot, as
+     * Diagnostics shows it. Measured Nov 21 on a competition field: nothing scores from 40 in or
+     * closer, 41 is best, and at 40 straight on the back is only a couple of inches off the wall.
+     * The window is narrow, so self-driving stops within SHOT_POSITION_TOLERANCE_IN of this.
      */
-    public static final double SHOT_FRONT_TO_WALL_IN = 20;
-    /** Robot center to the Cell opening at that spot. Follows ROBOT_LENGTH_IN, so measure that too. */
-    public static final double SHOT_DISTANCE_IN =
-            Field.HALF - SHOT_FRONT_TO_WALL_IN + ROBOT_LENGTH_IN / 2 - Field.OPENING_X;
+    public static final double SHOT_DISTANCE_IN = 42;
+    /** Closer than this, self-driving backs up to SHOT_DISTANCE_IN instead of shooting from there. */
+    public static final double SHOT_MIN_DISTANCE_IN = 41;
+    /**
+     * How close to SHOT_DISTANCE_IN self-driving must stop, along the robot. Tighter than
+     * POSITION_TOLERANCE_IN because a little short misses and a little long hits the wall.
+     */
+    public static final double SHOT_POSITION_TOLERANCE_IN = 0.75;
     /** Allowed shot positions fan out this far either side of straight-on. */
     public static final double SHOT_SECTOR_DEG = 30;
-    /** Already this close to the ideal distance: turn to aim without driving. */
+    /** Between SHOT_MIN_DISTANCE_IN and this far pasta SHOT_DISTANCE_IN: turn to aim without driving. */
     public static final double SHOT_BAND_IN = 5;
     /** How many inches of driving one radian of extra turning is worth. */
     public static final double TURN_COST_IN_PER_RAD = 8;
@@ -116,14 +148,42 @@ public final class Constants {
     public static final double FLOWER_STANDOFF_IN = 13;         // ESTIMATE: robot center to Flower center.
 
     // Camera. Faces the launcher, tilted up, because the tags are on the underside of each Cell.
-    public static final double CAMERA_FORWARD_IN = 3;           // Measured: behind robot center. Positive means ahead of center.
+    /**
+     * Positive means toward the intake. A tape said 3, but 0 is what makes the camera agree with the
+     * wall check below (it also soaks up any error in ROBOT_LENGTH_IN and the real field size).
+     */
+    public static final double CAMERA_FORWARD_IN = 0;
     public static final double CAMERA_LEFT_IN = 0;              // ESTIMATE
     public static final double CAMERA_HEIGHT_IN = 12;           // ESTIMATE: above the tiles.
-    public static final double CAMERA_PITCH_UP_DEG = 45;        // this is using the gheto mount and may change
+    /**
+     * Wall check, the way to set this and CAMERA_FORWARD_IN: in Diagnostics, back the robot against
+     * the rear wall, launcher straight on to the raised Cell. Raise or lower this until "height" reads
+     * 58.4, then set CAMERA_FORWARD_IN so "shot distance" reads about 46. At 45 the height read 63.9
+     * and distances read 9 in short, so self-driving backed into the wall (Nov 21, real field).
+     * Re-check whenever the ghetto mount gets bumped.
+     */
+    public static final double CAMERA_PITCH_UP_DEG = 37;
+    /**
+     * Twist of the camera about its own lens axis. Positive: seen from behind the camera, looking
+     * where it looks, its top leans left. Measured Nov 21 on the ghetto mount.
+     */
+    public static final double CAMERA_ROLL_DEG = 5;
     public static final double CAMERA_YAW_DEG = LAUNCHER_FACES_REAR ? 180 : 0;
-    public static final int CAMERA_EXPOSURE_MS = 15;            // Short avoids motion blur; too short is black. Tune under field light.
-    public static final int CAMERA_GAIN = 250;
+    /**
+     * Short avoids motion blur; too short is too dark to find tags far away. Tune it in
+     * Diagnostics under field light: the shortest that still sees a Cell from across the field.
+     */
+    public static final int CAMERA_EXPOSURE_MS = 10;
+    public static final int CAMERA_GAIN = 250;                  // Brightens short exposures. The C920 tops out at 255.
+    /** Fixed focus, so the C920 does not hunt (and blur) while moving. 0 is far away. ESTIMATE */
+    public static final double CAMERA_FOCUS = 0;
     public static final float TAG_DECIMATION = 2;
+
+    // Shot camera (ShotCam): a few frames of every shot, saved on the hub for review afterwards.
+    public static final boolean SHOT_CAM_ENABLED = true;          // Turn off if pose fixes slow down.
+    public static final double SHOT_CAM_DELAY_SECONDS = 0.7;      // After the feeder starts.
+    public static final double SHOT_CAM_SECONDS = 4;
+    public static final double SHOT_CAM_FPS = 4;
 
     // Trusting the camera.
     public static final double FIX_GAIN = 0.25;                 // Fraction of each correction applied.
@@ -133,11 +193,25 @@ public final class Constants {
     public static final double FIX_MAX_TURN_DEG_PER_SEC = 120;  // Blurry frames while spinning.
     public static final double FIX_HEIGHT_TOLERANCE_IN = 8;     // Sanity check on the solved tag height.
     public static final int FIX_MIN_PERCENT_VISIBLE = 50;
+    /**
+     * Ignore a Cell seen from further than this off straight out of its opening. Steep views put
+     * the robot 5-10 in out and scattered (auto, Nov 21: 75 deg off, fixes wandered 10 in).
+     */
+    public static final double FIX_MAX_OFF_AXIS_DEG = 60;
     /** Consecutive frames that must agree before believing a Hive tipped. */
     public static final int HIVE_FLIP_FRAMES = 5;
 
     // Match timing.
     public static final double TELEOP_SECONDS = 120;
     public static final double AUTO_PARK_BY_SECONDS = 24;       // Stop scoring and go park.
+    /** The long drive to park is on wheel odometry alone; slower slips less. */
+    public static final double PARK_MAX_DRIVE_POWER = 0.45;
+    /**
+     * After reaching the park spot, creep straight at the wall at this power until the wheels
+     * stop. Against the wall the robot is sure to be in the zone, whatever odometry thinks.
+     */
+    public static final double PARK_CREEP_POWER = 0.25;
+    /** Never creep further than this, in case the pose was badly wrong. */
+    public static final double PARK_CREEP_MAX_IN = 30;
     public static final double RESUME_POSE_WINDOW_SECONDS = 30; // Auto's pose expires after this.
 }

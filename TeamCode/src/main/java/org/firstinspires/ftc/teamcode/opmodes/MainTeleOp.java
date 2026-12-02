@@ -7,6 +7,8 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 import org.firstinspires.ftc.teamcode.Constants;
 import org.firstinspires.ftc.teamcode.MatchState;
 import org.firstinspires.ftc.teamcode.Robot;
+import org.firstinspires.ftc.teamcode.DriveLog;
+import org.firstinspires.ftc.teamcode.ShotCam;
 import org.firstinspires.ftc.teamcode.ShotLog;
 import org.firstinspires.ftc.teamcode.Snap;
 import org.firstinspires.ftc.teamcode.core.Alliance;
@@ -29,8 +31,8 @@ import org.firstinspires.ftc.teamcode.core.SnapGoals;
  *   Y / X           flywheel only / reverse flywheel
  *   Dpad up / down  feeder forward / reverse
  *   A / B           poker down / up
- *   Back            NEW Hive tipped but the camera missed it: swap target Cell
  *   Right stick btn NEW robot square to the audience/rear walls, either way round: reset heading
+ *                   (and restart the IMU if GYRO STUCK is showing)
  *
  * While in INIT, press B for red or X for blue. Auto's choice carries over if it ran.
  *
@@ -39,7 +41,9 @@ import org.firstinspires.ftc.teamcode.core.SnapGoals;
 @TeleOp(name = "Main TeleOp", group = "Match")
 public class MainTeleOp extends LinearOpMode {
     private Robot robot;
-    private final ShotLog shotLog = new ShotLog();
+    private final ShotLog shotLog = new ShotLog("teleop");
+    private final ShotCam shotCam = new ShotCam("teleop");
+    private final DriveLog driveLog = new DriveLog("teleop");
     private final SlewLimiter forwardLimiter = new SlewLimiter(Constants.DRIVER_MAX_ACCEL);
     private final ElapsedTime loopTimer = new ElapsedTime();
     private boolean wasReady;
@@ -84,6 +88,8 @@ public class MainTeleOp extends LinearOpMode {
             drive();
             launcherAndIntake();
             shotLog.update(robot, getRuntime());
+            shotCam.update(robot, getRuntime());
+            driveLog.update(robot, getRuntime(), robot.snap.isDriving());
             poker();
             matchCues();
             double distance = SnapGoals.shotDistance(robot.pose(), robot.targetCell());
@@ -161,7 +167,7 @@ public class MainTeleOp extends LinearOpMode {
             robot.intake.stop();
         }
 
-        boolean ready = snappingToScore && robot.snap.atGoal() && robot.shooter.atSpeed(tolerance);
+        boolean ready = snappingToScore && robot.snap.atGoal() && robot.shooter.settled(tolerance);
         if (ready && !wasReady) {
             gamepad1.rumble(200); // Tells the driver to fire without looking at the screen.
         }
@@ -174,10 +180,12 @@ public class MainTeleOp extends LinearOpMode {
         } else if (gamepad1.bWasPressed()) {
             robot.poker.up();
         }
-        if (gamepad1.backWasPressed()) {
-            robot.hive.flip(robot.alliance);
-        }
         if (gamepad1.rightStickButtonWasPressed()) {
+            if (robot.gyro.stuck()) {
+                // In qual 7 the IMU froze mid-match and stayed frozen. Restarting it is the one
+                // thing short of a power cycle worth trying; the reset below then works again.
+                robot.restartGyro();
+            }
             // Square along the long axis, either way round. The next raised Cell the camera sees
             // tells us which way, and where we are.
             Pose2d pose = robot.pose();

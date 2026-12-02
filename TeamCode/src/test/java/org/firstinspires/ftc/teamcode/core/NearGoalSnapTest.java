@@ -2,6 +2,7 @@ package org.firstinspires.ftc.teamcode.core;
 
 import static org.junit.Assert.assertTrue;
 
+import org.firstinspires.ftc.teamcode.Constants;
 import org.junit.Test;
 
 import java.util.ArrayList;
@@ -47,7 +48,8 @@ public class NearGoalSnapTest {
         estimator.setPose(start, true);
         DriveController controller = new DriveController();
         Pose2d goal = SnapGoals.bestShot(start, cell, false);
-        controller.follow(start, RoutePlanner.route(start, goal));
+        controller.followToShoot(start, RoutePlanner.route(start, goal), cell.position(),
+                goal.distanceTo(cell.position()), Constants.SHOT_MIN_DISTANCE_IN, Constants.SHOT_POSITION_TOLERANCE_IN);
 
         List<Pose2d> truthLog = new ArrayList<>();
         int framesLate = (int) Math.round(CAMERA_LATE_SEC / DT);
@@ -78,6 +80,10 @@ public class NearGoalSnapTest {
             distance += speed * DT;
         }
         assertTrue("never arrived from " + start, controller.atGoal());
+        double range = Math.hypot(cell.x() - x, cell.y() - y);
+        // Nothing scores from 40 in or closer. The far side is only reached by starting there.
+        assertTrue("stopped " + range + " in out from " + start + ": too close to score",
+                range > 40.25 && range <= Constants.SHOT_DISTANCE_IN + Constants.SHOT_BAND_IN + 0.5);
         assertTrue("turned " + Math.round(Math.toDegrees(turned)) + " degrees from " + start,
                 turned < 2 * Math.PI);
     }

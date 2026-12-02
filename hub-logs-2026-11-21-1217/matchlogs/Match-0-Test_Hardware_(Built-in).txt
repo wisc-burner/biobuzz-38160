@@ -1,0 +1,41 @@
+--------- beginning of main
+11-13 20:01:44.460  2510  2586 V Robocol : received command: CMD_SET_MATCH_NUMBER(12173) 0
+11-13 20:01:44.462  2510  2586 V Robocol : received command: CMD_INIT_OP_MODE(12174) Test Hardware (Built-in)
+11-13 20:01:44.483  2510  2769 V RobotCore: thread: ...terminating 'OpModeThread'
+11-13 20:01:44.484  2510  2721 I RobotCore: Attempting to switch to OpMode Test Hardware (Built-in)
+11-13 20:01:44.488  2510  2721 I RobotCore: ******************** START - OPMODE Test Hardware (Built-in) ********************
+11-13 20:01:44.562  2510  2721 D HardwareMap: Clearing which device instances have been retrieved
+11-13 20:01:44.564  2510  2770 V RobotCore: thread: 'OpModeThread' starting...
+11-13 20:01:44.564  2510  2770 W HardwareMap: HardwareMap iterator was used, which blindly initializes all uninitialized devices
+11-13 20:01:44.565  2510  2770 E HardwareMap: java.lang.RuntimeException
+11-13 20:01:44.567  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.hardware.HardwareMap.iterator(HardwareMap.java:574)
+11-13 20:01:44.568  2510  2770 E HardwareMap: 	at org.firstinspires.ftc.robotcontroller.external.utilities.UtilityTestHardware.init(UtilityTestHardware.java:74)
+11-13 20:01:44.569  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.eventloop.opmode.OpMode.internalRunOpMode(OpMode.java:196)
+11-13 20:01:44.571  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.eventloop.opmode.OpModeInternal.lambda$internalInit$1$com-qualcomm-robotcore-eventloop-opmode-OpModeInternal(OpModeInternal.java:186)
+11-13 20:01:44.572  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.eventloop.opmode.OpModeInternal$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-13 20:01:44.572  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.util.ThreadPool.logThreadLifeCycle(ThreadPool.java:737)
+11-13 20:01:44.573  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.eventloop.opmode.OpModeInternal.lambda$internalInit$2$com-qualcomm-robotcore-eventloop-opmode-OpModeInternal(OpModeInternal.java:184)
+11-13 20:01:44.574  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.eventloop.opmode.OpModeInternal$$ExternalSyntheticLambda1.run(D8$$SyntheticClass:0)
+11-13 20:01:44.574  2510  2770 E HardwareMap: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1133)
+11-13 20:01:44.575  2510  2770 E HardwareMap: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:607)
+11-13 20:01:44.575  2510  2770 E HardwareMap: 	at com.qualcomm.robotcore.util.ThreadPool$ThreadFactoryImpl$1.run(ThreadPool.java:793)
+11-13 20:01:44.576  2510  2770 E HardwareMap: 	at java.lang.Thread.run(Thread.java:761)
+11-13 20:01:44.576  2510  2770 I I2C     : Automatically initializing I2C device BHI260IMU (BHI260 IMU on USB (embedded); module 173; bus 0; addr7=0x28)
+11-13 20:01:44.578  2510  2770 V BHI260IMU: Suppressing I2C warnings while we check for a BHI260AP IMU
+11-13 20:01:44.580  2510  2589 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(42752), attempt: 0
+11-13 20:01:44.582  2510  2770 V BHI260IMU: Found BHI260AP IMU
+11-13 20:01:44.595  2510  2770 D BHI260IMU: Firmware version: 20
+11-13 20:01:45.221  2510  2586 V Robocol : received command: CMD_RUN_OP_MODE(12193) Test Hardware (Built-in)
+11-13 20:01:45.260  2510  2589 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(42883), attempt: 0
+11-13 20:03:22.345  2510  2586 V Robocol : received command: CMD_INIT_OP_MODE(14298) $Stop$Robot$
+11-13 20:03:22.357  2510  2770 V RobotCore: thread: ...terminating 'OpModeThread'
+11-13 20:03:22.359  2510  2721 I RobotCore: Attempting to switch to OpMode $Stop$Robot$
+11-13 20:03:22.366  2510  2721 I RobotCore: ******************** STOP - OPMODE /storage/emulated/0/FIRST/matchlogs/Match-0-Test_Hardware_(Built-in).txt ********************
+11-13 20:03:22.376  2510  2772 I RobotCore: saving match logcat to /storage/emulated/0/FIRST/matchlogs/Match-0-Test_Hardware_(Built-in).txt
+11-13 20:03:22.376  2510  2721 D HardwareMap: Clearing which device instances have been retrieved
+11-13 20:03:22.377  2510  2772 I RobotCore: logging command line: exec logcat -d -T '11-13 20:1:44.000' -f '/storage/emulated/0/FIRST/matchlogs/Match-0-Test_Hardware_(Built-in).txt' -n4 -v threadtime UsbRequestJNI:S UsbRequest:S art:W ThreadPool:W System:W ExtendedExtractor:W OMXClient:W MediaPlayer:W dalvikvm:W  *:V
+11-13 20:03:22.380  2510  2774 V RobotCore: thread: 'OpModeThread' starting...
+11-13 20:03:22.380  2510  2589 V Robocol : sending CMD_NOTIFY_INIT_OP_MODE(62632), attempt: 0
+11-13 20:03:22.381  2510  2589 V Robocol : sending CMD_NOTIFY_RUN_OP_MODE(62634), attempt: 0
+11-13 20:03:22.390  2510  2774 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259
+11-13 20:03:22.391  2510  2774 V RobotCore: nack rec'd mod=173 msg#=0 ref#=0 reason=CANCELLED_FOR_SAFETY:259

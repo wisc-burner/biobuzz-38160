@@ -7,6 +7,7 @@ import static org.junit.Assert.assertTrue;
 import org.firstinspires.ftc.teamcode.Constants;
 import org.junit.Test;
 
+import java.util.Arrays;
 import java.util.Collections;
 
 public class TagLocalizerTest {
@@ -16,8 +17,16 @@ public class TagLocalizerTest {
         double facing = robot.heading + Math.toRadians(Constants.CAMERA_YAW_DEG);
 
         double[] lens = {Math.cos(facing) * Math.cos(pitch), Math.sin(facing) * Math.cos(pitch), Math.sin(pitch)};
-        double[] right = {Math.sin(facing), -Math.cos(facing), 0};
-        double[] up = {-Math.cos(facing) * Math.sin(pitch), -Math.sin(facing) * Math.sin(pitch), Math.cos(pitch)};
+        double[] level = {Math.sin(facing), -Math.cos(facing), 0};
+        double[] tilted = {-Math.cos(facing) * Math.sin(pitch), -Math.sin(facing) * Math.sin(pitch), Math.cos(pitch)};
+        // Twisted about the lens: the top leans left by the roll.
+        double roll = Math.toRadians(Constants.CAMERA_ROLL_DEG);
+        double[] right = new double[3];
+        double[] up = new double[3];
+        for (int i = 0; i < 3; i++) {
+            right[i] = Math.cos(roll) * level[i] + Math.sin(roll) * tilted[i];
+            up[i] = Math.cos(roll) * tilted[i] - Math.sin(roll) * level[i];
+        }
 
         double cos = Math.cos(robot.heading);
         double sin = Math.sin(robot.heading);
@@ -76,10 +85,68 @@ public class TagLocalizerTest {
     }
 
     @Test
+    public void cellsSeenFromBehindAreIgnored() {
+        // Nov 21: the robot was at (-49.5, 24.2), in front of BLUE_SCORING. RED_AUDIENCE, seen from
+        // behind across the field, read raised at the right height but put the robot at (-21, -26).
+        Pose2d truth = new Pose2d(-49.5, 24.2, Math.toRadians(159));
+        Pose2d wrong = new Pose2d(-21, -26, truth.heading);
+        PoseEstimator estimator = new PoseEstimator();
+        estimator.update(0, 0, 0);
+        estimator.setPose(truth, true);
+        HiveTracker hive = new HiveTracker();
+
+        for (int i = 1; i <= Constants.FIX_REJECTS_TO_ACCEPT * 2; i++) {
+            double t = i * 0.05;
+            estimator.update(t, 0, 0);
+            Sighting raised = sightingFrom(wrong, Cell.RED_AUDIENCE, t);
+            Sighting lowered = new Sighting(raised.cell, raised.cameraX, raised.cameraY, raised.cameraZ, 178, 100, t);
+            TagLocalizer.apply(Arrays.asList(raised, lowered), estimator, hive);
+        }
+
+        assertEquals("must not teleport", truth.x, estimator.pose().x, 1e-6);
+        assertEquals(truth.y, estimator.pose().y, 1e-6);
+        assertEquals("must not fake a Tip", Cell.RED_AUDIENCE, hive.raised(Alliance.RED));
+    }
+
+    @Test
+    public void aWrongHeadingIsNoticed() {
+        // 13:46 run: after an IMU restart the heading was 155 deg off. The robot was really in front
+        // of RED_AUDIENCE, aimed at it, but every sighting then put it behind the Cell.
+        Pose2d truth = new Pose2d(58, -11, Field.launcherAimedAlong(Math.PI));
+        PoseEstimator estimator = new PoseEstimator();
+        estimator.update(0, 0, 0);
+        estimator.setPose(new Pose2d(truth.x, truth.y, truth.heading + Math.toRadians(155)), true);
+        HiveTracker hive = new HiveTracker();
+        for (int i = 1; i <= 10; i++) {
+            estimator.update(i * 0.05, 0, 0);
+            TagLocalizer.apply(Collections.singletonList(sightingFrom(truth, Cell.RED_AUDIENCE, i * 0.05)), estimator, hive);
+        }
+        assertTrue(estimator.headingLost());
+
+        // Squaring up and resetting the heading (right stick) clears it.
+        estimator.setPose(new Pose2d(truth.x, truth.y, Math.PI), false);
+        assertFalse(estimator.headingLost());
+    }
+
+    @Test
+    public void farCellsSeenFromBehindDoNotCountAgainstTheHeading() {
+        // In front of RED_AUDIENCE, seeing RED_SCORING (the far end) from behind is normal.
+        Pose2d truth = new Pose2d(58, -11, Field.launcherAimedAlong(Math.PI));
+        PoseEstimator estimator = new PoseEstimator();
+        estimator.update(0, 0, 0);
+        estimator.setPose(truth, true);
+        for (int i = 1; i <= 10; i++) {
+            estimator.update(i * 0.05, 0, 0);
+            TagLocalizer.apply(Collections.singletonList(sightingFrom(truth, Cell.RED_SCORING, i * 0.05)), estimator, new HiveTracker());
+        }
+        assertFalse(estimator.headingLost());
+    }
+
+    @Test
     public void guessedHeadingTheWrongWayRoundIsFlipped() {
-        // Blue teleop without auto guesses the robot faces the audience wall. Here it was set down
-        // on the audience side facing the rear wall, looking at the raised blue audience Cell.
-        Pose2d truth = new Pose2d(54, 12.75, Math.PI);
+        // Blue's start guess is on the rear side, launcher aimed at the audience wall. Here the Hive
+        // has tipped and the robot was set down on the audience side, aimed at the blue audience Cell.
+        Pose2d truth = new Pose2d(60, 12.75, Field.launcherAimedAlong(Math.PI));
         PoseEstimator estimator = new PoseEstimator();
         estimator.update(0, 0, 0);
         estimator.setPose(Field.startPose(Alliance.BLUE, true), false);
@@ -131,6 +198,25 @@ public class TagLocalizerTest {
         hive.observe(upsideDown);
         assertEquals(Cell.RED_SCORING, hive.raised(Alliance.RED));
         assertEquals("blue is a separate Hive", Cell.BLUE_SCORING, hive.raised(Alliance.BLUE));
+    }
+
+    @Test
+    public void startingLayoutIsOnlyAGuessUntilSeen() {
+        HiveTracker hive = new HiveTracker();
+        assertFalse(hive.isConfirmed(Alliance.RED));
+
+        // Seeing the other alliance's Hive tells us nothing about ours.
+        hive.observe(new Sighting(Cell.BLUE_SCORING, 0, 60, 0, 3, 100, 0));
+        assertFalse(hive.isConfirmed(Alliance.RED));
+        assertTrue(hive.isConfirmed(Alliance.BLUE));
+
+        // Ours turns out to be the other way round from the rulebook start.
+        Sighting upsideDown = new Sighting(Cell.RED_AUDIENCE, 0, 60, 0, 159, 100, 0);
+        for (int i = 0; i < Constants.HIVE_FLIP_FRAMES; i++) {
+            hive.observe(upsideDown);
+        }
+        assertTrue(hive.isConfirmed(Alliance.RED));
+        assertEquals(Cell.RED_SCORING, hive.raised(Alliance.RED));
     }
 
     @Test

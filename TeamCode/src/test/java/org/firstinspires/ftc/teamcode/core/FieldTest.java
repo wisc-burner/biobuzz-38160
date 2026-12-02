@@ -99,4 +99,13 @@ public class FieldTest {
         assertTrue("measure a row farther than the shot spot",
                 table[table.length - 1][0] > Constants.SHOT_DISTANCE_IN);
     }
+
+    @Test
+    public void shotSpotLeavesRoomBehindTheRobot() {
+        // A competition field can be 1.5 in short of 144 in, and auto stops anywhere within tolerance.
+        double realWall = Field.HALF - 1.5;
+        double backBumper = Field.OPENING_X + Constants.SHOT_DISTANCE_IN + Constants.ROBOT_LENGTH_IN / 2;
+        assertTrue("SHOT_DISTANCE_IN backs the robot into the wall",
+                realWall - backBumper > Constants.POSITION_TOLERANCE_IN);
+    }
 }
